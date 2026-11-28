@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-11-27T22:00:40.103260+00:00",
-  "eventCount": 366,
-  "rawFound": 271,
+  "updatedAt": "2026-11-28T20:58:08.863760+00:00",
+  "eventCount": 378,
+  "rawFound": 291,
   "duplicatesWithinFresh": 0,
   "sources": [
     {
@@ -24,7 +24,7 @@
     },
     {
       "source": "Portland Events",
-      "found": 41,
+      "found": 61,
       "ok": true,
       "candidatePages": 14,
       "pagesChecked": 14,
@@ -128,10 +128,10 @@
     },
     {
       "source": "Meetup Portland Singles",
-      "found": 25,
+      "found": 27,
       "ok": true,
-      "candidatePages": 12,
-      "pagesChecked": 12,
+      "candidatePages": 14,
+      "pagesChecked": 14,
       "rejectedNoDirectLink": 0,
       "errors": []
     },
@@ -146,7 +146,7 @@
     },
     {
       "source": "Helium Comedy Portland",
-      "found": 172,
+      "found": 170,
       "ok": true,
       "candidatePages": 14,
       "pagesChecked": 14,

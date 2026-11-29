@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-11-28T20:58:08.863760+00:00",
-  "eventCount": 378,
-  "rawFound": 291,
+  "updatedAt": "2026-11-29T21:20:35.878540+00:00",
+  "eventCount": 377,
+  "rawFound": 293,
   "duplicatesWithinFresh": 0,
   "sources": [
     {
@@ -24,7 +24,7 @@
     },
     {
       "source": "Portland Events",
-      "found": 61,
+      "found": 63,
       "ok": true,
       "candidatePages": 14,
       "pagesChecked": 14,
@@ -128,7 +128,7 @@
     },
     {
       "source": "Meetup Portland Singles",
-      "found": 27,
+      "found": 28,
       "ok": true,
       "candidatePages": 14,
       "pagesChecked": 14,
@@ -137,16 +137,18 @@
     },
     {
       "source": "FunPDX Meet People",
-      "found": 32,
+      "found": 33,
       "ok": true,
       "candidatePages": 14,
       "pagesChecked": 14,
       "rejectedNoDirectLink": 0,
-      "errors": []
+      "errors": [
+        "HTTPSConnectionPool(host='www.funpdx.com', port=443): Read timed out. (read timeout=12)"
+      ]
     },
     {
       "source": "Helium Comedy Portland",
-      "found": 170,
+      "found": 168,
       "ok": true,
       "candidatePages": 14,
       "pagesChecked": 14,
@@ -163,8 +165,8 @@
       "source": "Portland5 Events",
       "found": 0,
       "ok": true,
-      "candidatePages": 8,
-      "pagesChecked": 8,
+      "candidatePages": 13,
+      "pagesChecked": 13,
       "rejectedNoDirectLink": 0,
       "errors": []
     }

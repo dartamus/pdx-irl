@@ -1,549 +1,5 @@
 [
   {
-    "id": "comedy-night-hosted-by-brandon-lyons-20261127",
-    "title": "Comedy Night Hosted by Brandon Lyons",
-    "date": "2026-11-27",
-    "time": "10:00 PM",
-    "venue": "McMenamins Al's Den",
-    "category": "Comedy",
-    "categories": [
-      "Comedy"
-    ],
-    "adult": false,
-    "tags": [
-      "Comedy"
-    ],
-    "event_url": "",
-    "ticket_url": "https://portlandevents.org/tickets/comedy-night-hosted-by-brandon-lyons-portland-friday-november-27-2026-1000-pm/",
-    "source": "Portland Events",
-    "source_url": "https://portlandevents.org/calendar/",
-    "description": "Comedy show: Comedy Night Hosted by Brandon Lyons at McMenamins Al's Den in Portland, OR on Fri, November 27, 2026 at 10:00 PM."
-  },
-  {
-    "id": "roger-sanchez-20261127",
-    "title": "Roger Sanchez",
-    "date": "2026-11-27",
-    "time": "10:00 PM",
-    "venue": "45 East",
-    "category": "Music",
-    "categories": [
-      "Music"
-    ],
-    "adult": false,
-    "tags": [
-      "Music"
-    ],
-    "event_url": "",
-    "ticket_url": "https://portlandevents.org/tickets/roger-sanchez-portland-45-east-friday-november-27-2026-10-00-pm/",
-    "source": "Portland Events",
-    "source_url": "https://portlandevents.org/calendar/",
-    "description": "Concert: Roger Sanchez at 45 East in Portland, OR on Fri, November 27, 2026 at 10:00 PM."
-  },
-  {
-    "id": "dj-raphi-20261127",
-    "title": "DJ Raphi",
-    "date": "2026-11-27",
-    "time": "12:00 PM",
-    "venue": "Hawthorne Theatre",
-    "category": "Music",
-    "categories": [
-      "Art",
-      "Music"
-    ],
-    "adult": false,
-    "tags": [
-      "Art",
-      "Music"
-    ],
-    "event_url": "",
-    "ticket_url": "https://portlandevents.org/tickets/dj-raphi-portland-hawthorne-theatre-friday-november-27-2026-12-00-pm/",
-    "source": "Portland Events",
-    "source_url": "https://portlandevents.org/calendar/",
-    "description": "Concert: DJ Raphi at Hawthorne Theatre in Portland, OR on Fri, November 27, 2026 at 12:00 PM."
-  },
-  {
-    "id": "tigard-bike-happy-hour-20261127",
-    "title": "Tigard Bike Happy Hour",
-    "date": "2026-11-27",
-    "time": "1:30 AM",
-    "venue": "Cooper Mountain Ale Works",
-    "category": "Food + Drink",
-    "categories": [
-      "Food + Drink"
-    ],
-    "adult": false,
-    "tags": [
-      "Food + Drink"
-    ],
-    "event_url": "https://www.funpdx.com/e/tigard-bike-happy-hour-cooper-mountain-ale-works-2026-11-26/",
-    "ticket_url": "https://shift2bikes.org/calendar/event-23174",
-    "source": "FunPDX Meet People",
-    "source_url": "https://www.funpdx.com/meet-people-portland",
-    "description": "Meet up with other bikey folks in Tigard! Grab a bite or get a drink. NA options available. Let's talk about making Tigard better for everyone! 2nd and 4th Thursdays of the month. A short ride around Tigard at 6:30!"
-  },
-  {
-    "id": "thursday-night-ride-20261127",
-    "title": "Thursday Night Ride",
-    "date": "2026-11-27",
-    "time": "3:00 AM",
-    "venue": "Salmon Street Springs",
-    "category": "Social",
-    "categories": [
-      "Art",
-      "Outdoors",
-      "Social",
-      "Sports",
-      "Weird"
-    ],
-    "adult": false,
-    "tags": [
-      "Art",
-      "Outdoors",
-      "Social",
-      "Sports",
-      "Weird"
-    ],
-    "event_url": "https://www.funpdx.com/e/thursday-night-ride-salmon-street-springs-2026-11-26/",
-    "ticket_url": "https://shift2bikes.org/calendar/event-25073",
-    "source": "FunPDX Meet People",
-    "source_url": "https://www.funpdx.com/meet-people-portland",
-    "description": "Thursday Night Ride is Portlandâs longest-running weekly social ride, rolling out from Salmon Street Springs every Thursday night since 2015! Routes and ride leaders change weekly, but expect an energetic, party-paced social ride with warmth and weirdness fr"
-  },
-  {
-    "id": "can-can-s-twas-the-night-before-nutcracker-20261127",
-    "title": "Can Can's Twas The Night Before Nutcracker",
-    "date": "2026-11-27",
-    "time": "6:30 PM",
-    "venue": "Paris Theatre - Portland",
-    "category": "Art",
-    "categories": [
-      "Art"
-    ],
-    "adult": false,
-    "tags": [
-      "Art"
-    ],
-    "event_url": "https://portlandevents.org/shows/can-cans-twas-the-night-before-nutcracker/",
-    "ticket_url": "https://portlandevents.org/tickets/can-cans-twas-the-night-before-nutcracker-portland-friday-november-27-2026-630-pm/",
-    "source": "Portland Events",
-    "source_url": "https://portlandevents.org/calendar/",
-    "description": "Show: Can Can's Twas The Night Before Nutcracker at Paris Theatre - Portland in Portland, OR on Fri, November 27, 2026 at 6:30 PM."
-  },
-  {
-    "id": "nba-cup-portland-trail-blazers-vs-golden-state-warriors-20261127",
-    "title": "NBA Cup: Portland Trail Blazers vs. Golden State Warriors",
-    "date": "2026-11-27",
-    "time": "6:30 PM",
-    "venue": "Moda Center at the Rose Quarter",
-    "category": "Art",
-    "categories": [
-      "Art",
-      "Outdoors",
-      "Sports"
-    ],
-    "adult": false,
-    "tags": [
-      "Art",
-      "Outdoors",
-      "Sports"
-    ],
-    "event_url": "",
-    "ticket_url": "https://portlandevents.org/tickets/nba-cup-portland-trail-blazers-vs-golden-state-warriors-portland-moda-center-at-the-rose-quarter-friday-november-27-2026-6-30-pm/",
-    "source": "Portland Events",
-    "source_url": "https://portlandevents.org/calendar/",
-    "description": "Sports event: NBA Cup: Portland Trail Blazers vs. Golden State Warriors at Moda Center at the Rose Quarter in Portland, OR on Fri, November 27, 2026 at 6:30 PM."
-  },
-  {
-    "id": "bodysnatcher-20261127",
-    "title": "Bodysnatcher",
-    "date": "2026-11-27",
-    "time": "7:00 PM",
-    "venue": "Hawthorne Theatre",
-    "category": "Music",
-    "categories": [
-      "Art",
-      "Music"
-    ],
-    "adult": false,
-    "tags": [
-      "Art",
-      "Music"
-    ],
-    "event_url": "",
-    "ticket_url": "https://portlandevents.org/tickets/bodysnatcher-portland-hawthorne-theatre-friday-november-27-2026-7-00-pm/",
-    "source": "Portland Events",
-    "source_url": "https://portlandevents.org/calendar/",
-    "description": "Concert: Bodysnatcher at Hawthorne Theatre in Portland, OR on Fri, November 27, 2026 at 7:00 PM."
-  },
-  {
-    "id": "conversational-lube-the-first-live-comedy-dating-show-20261127",
-    "title": "Conversational Lube - The First Live Comedy Dating Show",
-    "date": "2026-11-27",
-    "time": "7:00 PM",
-    "venue": "McMenamins Al's Den",
-    "category": "Singles",
-    "categories": [
-      "Comedy",
-      "Singles",
-      "Social"
-    ],
-    "adult": false,
-    "tags": [
-      "Comedy",
-      "Singles",
-      "Social"
-    ],
-    "event_url": "",
-    "ticket_url": "https://portlandevents.org/tickets/conversational-lube-the-first-live-comedy-dating-show-portland-friday-november-27-2026-700-pm/",
-    "source": "Portland Events",
-    "source_url": "https://portlandevents.org/calendar/",
-    "description": "Live event: Conversational Lube - The First Live Comedy Dating Show at McMenamins Al's Den in Portland, OR on Fri, November 27, 2026 at 7:00 PM."
-  },
-  {
-    "id": "impact-nw-community-playgroup-20261127",
-    "title": "Impact NW Community Playgroup",
-    "date": "2026-11-27",
-    "time": "7:00 PM",
-    "venue": "Brentwood-Darlington Community Center",
-    "category": "Art",
-    "categories": [
-      "Art"
-    ],
-    "adult": false,
-    "tags": [
-      "Art"
-    ],
-    "event_url": "https://www.funpdx.com/e/impact-nw-community-playgroup-brentwood-darlington-community-2026-11-27/",
-    "ticket_url": "https://pdxparent.com/event-single/impact-nw-community-playgroup-3/2026-11-27/",
-    "source": "FunPDX Meet People",
-    "source_url": "https://www.funpdx.com/meet-people-portland",
-    "description": "ð Join Us for our Community Playgroup at Brentwood Darlington Community Center! ð We are excited to invite families to fill out the form if they are interested in attending our Community Playgroup. This fun and engaging program is designed to encourage p",
-    "endDate": "2026-11-27"
-  },
-  {
-    "id": "little-shop-of-horrors-20261127",
-    "title": "Little Shop of Horrors",
-    "date": "2026-11-27",
-    "time": "7:30 PM",
-    "venue": "Main Stage At Portland Center Stage",
-    "category": "Other",
-    "categories": [
-      "Other"
-    ],
-    "adult": false,
-    "tags": [
-      "Other"
-    ],
-    "event_url": "https://portlandevents.org/shows/little-shop-of-horrors/",
-    "ticket_url": "https://portlandevents.org/tickets/little-shop-of-horrors-portland-main-stage-at-portland-center-stage-friday-november-27-2026-7-30-pm/",
-    "source": "Portland Events",
-    "source_url": "https://portlandevents.org/calendar/",
-    "description": "Show: Little Shop of Horrors at Main Stage At Portland Center Stage in Portland, OR on Fri, November 27, 2026 at 7:30 PM."
-  },
-  {
-    "id": "lizabanks-campagna-20261127",
-    "title": "LizaBanks Campagna",
-    "date": "2026-11-27",
-    "time": "7:30 PM",
-    "venue": "Neon Room at Helium Comedy Club - Portland",
-    "category": "Comedy",
-    "categories": [
-      "Comedy",
-      "Nightlife"
-    ],
-    "adult": false,
-    "tags": [
-      "Comedy",
-      "Nightlife"
-    ],
-    "event_url": "",
-    "ticket_url": "https://portlandevents.org/tickets/lizabanks-campagna-portland-friday-november-27-2026-730-pm/",
-    "source": "Portland Events",
-    "source_url": "https://portlandevents.org/calendar/",
-    "description": "Comedy show: LizaBanks Campagna at Neon Room at Helium Comedy Club - Portland in Portland, OR on Fri, November 27, 2026 at 7:30 PM."
-  },
-  {
-    "id": "neurosis-20261127",
-    "title": "Neurosis",
-    "date": "2026-11-27",
-    "time": "7:30 PM",
-    "venue": "Revolution Hall - Portland",
-    "category": "Music",
-    "categories": [
-      "Music"
-    ],
-    "adult": false,
-    "tags": [
-      "Music"
-    ],
-    "event_url": "",
-    "ticket_url": "https://portlandevents.org/tickets/neurosis-portland-revolution-hall-portland-friday-november-27-2026-7-30-pm/",
-    "source": "Portland Events",
-    "source_url": "https://portlandevents.org/calendar/",
-    "description": "Concert: Neurosis at Revolution Hall - Portland in Portland, OR on Fri, November 27, 2026 at 7:30 PM."
-  },
-  {
-    "id": "decadent-80s-dance-party-20261127",
-    "title": "Decadent 80s Dance Party",
-    "date": "2026-11-27",
-    "time": "8:00 PM",
-    "venue": "Portland",
-    "category": "Art",
-    "categories": [
-      "Art",
-      "Nightlife",
-      "Outdoors",
-      "Sports"
-    ],
-    "adult": false,
-    "tags": [
-      "Art",
-      "Nightlife",
-      "Outdoors",
-      "Sports"
-    ],
-    "event_url": "https://www.crystalballroompdx.com/events/278681-decadent-80s-dance-party/",
-    "ticket_url": "",
-    "source": "Crystal Ballroom",
-    "source_url": "https://www.crystalballroompdx.com/",
-    "description": "Get ready for a fun night of dancing to all your favorite hits and requests from the 1980s! D80s is Portland’s longest-running 80s night, celebrating 21 consecutive years of weekly…"
-  },
-  {
-    "id": "decadent-80s-dance-party-20261127",
-    "title": "Decadent 80s Dance Party",
-    "date": "2026-11-27",
-    "time": "8:00 PM",
-    "venue": "McMenamins Crystal Ballroom",
-    "category": "Music",
-    "categories": [
-      "Art",
-      "Music",
-      "Nightlife"
-    ],
-    "adult": false,
-    "tags": [
-      "Art",
-      "Music",
-      "Nightlife"
-    ],
-    "event_url": "",
-    "ticket_url": "https://portlandevents.org/tickets/decadent-80s-dance-party-portland-mcmenamins-crystal-ballroom-friday-november-27-2026-8-00-pm/",
-    "source": "Portland Events",
-    "source_url": "https://portlandevents.org/calendar/",
-    "description": "Concert: Decadent 80s Dance Party at McMenamins Crystal Ballroom in Portland, OR on Fri, November 27, 2026 at 8:00 PM."
-  },
-  {
-    "id": "naked-karaoke-20261127",
-    "title": "Naked Karaoke",
-    "date": "2026-11-27",
-    "time": "8:00 PM",
-    "venue": "Portland",
-    "category": "Music",
-    "categories": [
-      "Music"
-    ],
-    "adult": false,
-    "tags": [
-      "Music"
-    ],
-    "event_url": "https://www.meetup.com/lovehub-pdx/events/317336261/",
-    "ticket_url": "",
-    "source": "Meetup Portland Singles",
-    "source_url": "https://www.meetup.com/find/?keywords=singles&location=us--or--portland",
-    "description": ""
-  },
-  {
-    "id": "storm-large-20261127",
-    "title": "Storm Large",
-    "date": "2026-11-27",
-    "time": "8:00 PM",
-    "venue": "Aladdin Theater",
-    "category": "Music",
-    "categories": [
-      "Art",
-      "Music"
-    ],
-    "adult": false,
-    "tags": [
-      "Art",
-      "Music"
-    ],
-    "event_url": "",
-    "ticket_url": "https://portlandevents.org/tickets/storm-large-portland-aladdin-theater-friday-november-27-2026-8-00-pm/",
-    "source": "Portland Events",
-    "source_url": "https://portlandevents.org/calendar/",
-    "description": "Concert: Storm Large at Aladdin Theater in Portland, OR on Fri, November 27, 2026 at 8:00 PM."
-  },
-  {
-    "id": "water-power-a-night-carnival-of-climate-apocalypse-20261127",
-    "title": "Water & Power: a Night Carnival of climate apocalypse",
-    "date": "2026-11-27",
-    "time": "8:00 PM",
-    "venue": "Star Theater Portland",
-    "category": "Art",
-    "categories": [
-      "Art"
-    ],
-    "adult": false,
-    "tags": [
-      "Art"
-    ],
-    "event_url": "",
-    "ticket_url": "https://portlandevents.org/tickets/water-and-power-a-night-carnival-of-climate-apocalypse-portland-star-theater-portland-friday-november-27-2026-8-00-pm/",
-    "source": "Portland Events",
-    "source_url": "https://portlandevents.org/calendar/",
-    "description": "Show: Water & Power: a Night Carnival of climate apocalypse at Star Theater Portland in Portland, OR on Fri, November 27, 2026 at 8:00 PM."
-  },
-  {
-    "id": "grand-royale-beastie-boys-tribute-20261127",
-    "title": "Grand Royale - Beastie Boys Tribute",
-    "date": "2026-11-27",
-    "time": "9:00 PM",
-    "venue": "Mississippi Studios",
-    "category": "Music",
-    "categories": [
-      "Music"
-    ],
-    "adult": false,
-    "tags": [
-      "Music"
-    ],
-    "event_url": "",
-    "ticket_url": "https://portlandevents.org/tickets/grand-royale-beastie-boys-tribute-portland-mississippi-studios-friday-november-27-2026-9-00-pm/",
-    "source": "Portland Events",
-    "source_url": "https://portlandevents.org/calendar/",
-    "description": "Concert: Grand Royale - Beastie Boys Tribute at Mississippi Studios in Portland, OR on Fri, November 27, 2026 at 9:00 PM."
-  },
-  {
-    "id": "gravagerz-20261127",
-    "title": "Gravagerz",
-    "date": "2026-11-27",
-    "time": "9:00 PM",
-    "venue": "Realm - OR",
-    "category": "Music",
-    "categories": [
-      "Music"
-    ],
-    "adult": false,
-    "tags": [
-      "Music"
-    ],
-    "event_url": "",
-    "ticket_url": "https://portlandevents.org/tickets/gravagerz-portland-realm-or-friday-november-27-2026-9-00-pm/",
-    "source": "Portland Events",
-    "source_url": "https://portlandevents.org/calendar/",
-    "description": "Concert: Gravagerz at Realm - OR in Portland, OR on Fri, November 27, 2026 at 9:00 PM."
-  },
-  {
-    "id": "miss-exotic-oregon-20261127",
-    "title": "Miss Exotic Oregon",
-    "date": "2026-11-27",
-    "time": "9:00 PM",
-    "venue": "Dante's Caffe Italiano",
-    "category": "Other",
-    "categories": [
-      "Other"
-    ],
-    "adult": false,
-    "tags": [
-      "Other"
-    ],
-    "event_url": "",
-    "ticket_url": "https://portlandevents.org/tickets/miss-exotic-oregon-portland-dantes-caffe-italiano-friday-november-27-2026-9-00-pm/",
-    "source": "Portland Events",
-    "source_url": "https://portlandevents.org/calendar/",
-    "description": "Live event: Miss Exotic Oregon at Dante's Caffe Italiano in Portland, OR on Fri, November 27, 2026 at 9:00 PM."
-  },
-  {
-    "id": "rhys-darby-20261127",
-    "title": "Rhys Darby",
-    "date": "2026-11-27",
-    "time": "9:15 PM",
-    "venue": "Helium Comedy Club - Portland",
-    "category": "Comedy",
-    "categories": [
-      "Comedy",
-      "Nightlife"
-    ],
-    "adult": false,
-    "tags": [
-      "Comedy",
-      "Nightlife"
-    ],
-    "event_url": "",
-    "ticket_url": "https://portlandevents.org/tickets/rhys-darby-portland-friday-november-27-2026-915-pm/",
-    "source": "Portland Events",
-    "source_url": "https://portlandevents.org/calendar/",
-    "description": "Comedy show: Rhys Darby at Helium Comedy Club - Portland in Portland, OR on Fri, November 27, 2026 at 9:15 PM."
-  },
-  {
-    "id": "portland-speed-dating-24-32-age-group-20261127",
-    "title": "Portland Speed Dating (24-32 age group)",
-    "date": "2026-11-27",
-    "time": "See event",
-    "venue": "Portland Online Events",
-    "category": "Singles",
-    "categories": [
-      "Singles",
-      "Social"
-    ],
-    "adult": false,
-    "tags": [
-      "Singles",
-      "Social"
-    ],
-    "event_url": "https://www.eventbrite.com/e/portland-speed-dating-24-32-age-group-tickets-1977474805375",
-    "ticket_url": "",
-    "source": "Eventbrite Portland Speed Dating",
-    "source_url": "https://www.eventbrite.com/d/or--portland/speed-dating/",
-    "description": "Meet someone special and have fun connecting with new people!",
-    "endDate": "2026-11-27"
-  },
-  {
-    "id": "portland-speed-dating-43-55-age-group-20261127",
-    "title": "Portland Speed Dating (43-55 age group)",
-    "date": "2026-11-27",
-    "time": "See event",
-    "venue": "Portland Online Events",
-    "category": "Singles",
-    "categories": [
-      "Singles",
-      "Social"
-    ],
-    "adult": false,
-    "tags": [
-      "Singles",
-      "Social"
-    ],
-    "event_url": "https://www.eventbrite.com/e/portland-speed-dating-43-55-age-group-tickets-1977474928744",
-    "ticket_url": "",
-    "source": "Eventbrite Portland Singles",
-    "source_url": "https://www.eventbrite.com/d/or--portland/singles-events/",
-    "description": "Meet someone special and have fun connecting with new people!",
-    "endDate": "2026-11-27"
-  },
-  {
-    "id": "witchy-speed-friending-20261127",
-    "title": "Witchy Speed Friending",
-    "date": "2026-11-27",
-    "time": "See event",
-    "venue": "Seagrape Apothecary",
-    "category": "Other",
-    "categories": [
-      "Other"
-    ],
-    "adult": false,
-    "tags": [
-      "Other"
-    ],
-    "event_url": "https://www.eventbrite.com/e/witchy-speed-friending-tickets-2002576608544",
-    "ticket_url": "",
-    "source": "Eventbrite Portland Speed Dating",
-    "source_url": "https://www.eventbrite.com/d/or--portland/speed-dating/",
-    "description": "Join us for a DREAMY event for magical speed friending and find a bestie or crew!",
-    "endDate": "2026-11-27"
-  },
-  {
     "id": "grabbitz-20261128",
     "title": "Grabbitz",
     "date": "2026-11-28",
@@ -1572,14 +1028,14 @@
     "category": "Art",
     "categories": [
       "Art",
-      "Sports",
-      "Outdoors"
+      "Outdoors",
+      "Sports"
     ],
     "adult": false,
     "tags": [
       "Art",
-      "Sports",
-      "Outdoors"
+      "Outdoors",
+      "Sports"
     ],
     "event_url": "",
     "ticket_url": "https://portlandevents.org/tickets/portland-trail-blazers-vs-new-orleans-pelicans-portland-moda-center-at-the-rose-quarter-sunday-november-29-2026-3-00-pm/",
@@ -1762,13 +1218,13 @@
     "venue": "Revolution Hall - Portland",
     "category": "Music",
     "categories": [
-      "Music",
-      "Art"
+      "Art",
+      "Music"
     ],
     "adult": false,
     "tags": [
-      "Music",
-      "Art"
+      "Art",
+      "Music"
     ],
     "event_url": "",
     "ticket_url": "https://portlandevents.org/tickets/pink-martini-portland-revolution-hall-portland-sunday-november-29-2026-8-00-pm/",
@@ -2065,13 +1521,13 @@
     "venue": "Newmark Theatre",
     "category": "Music",
     "categories": [
-      "Music",
-      "Art"
+      "Art",
+      "Music"
     ],
     "adult": false,
     "tags": [
-      "Music",
-      "Art"
+      "Art",
+      "Music"
     ],
     "event_url": "",
     "ticket_url": "https://portlandevents.org/tickets/jake-shimabukuro-portland-newmark-theatre-monday-november-30-2026-7-00-pm/",
@@ -2107,13 +1563,13 @@
     "venue": "Revolution Hall - Portland",
     "category": "Music",
     "categories": [
-      "Music",
-      "Art"
+      "Art",
+      "Music"
     ],
     "adult": false,
     "tags": [
-      "Music",
-      "Art"
+      "Art",
+      "Music"
     ],
     "event_url": "",
     "ticket_url": "https://portlandevents.org/tickets/pink-martini-portland-revolution-hall-portland-monday-november-30-2026-8-00-pm/",
@@ -2226,6 +1682,138 @@
     "source": "Meetup Portland Singles",
     "source_url": "https://www.meetup.com/find/?keywords=singles&location=us--or--portland",
     "description": "Our first SPC Book Club is officially happening! **Men, women, and all single parents are welcome.** No assigned reading this time — our first meetup is ab"
+  },
+  {
+    "id": "portland-trail-blazers-vs-minnesota-timberwolves-20261201",
+    "title": "Portland Trail Blazers vs. Minnesota Timberwolves",
+    "date": "2026-12-01",
+    "time": "7:00 PM",
+    "venue": "Moda Center at the Rose Quarter",
+    "category": "Art",
+    "categories": [
+      "Art",
+      "Sports",
+      "Outdoors"
+    ],
+    "adult": false,
+    "tags": [
+      "Art",
+      "Sports",
+      "Outdoors"
+    ],
+    "event_url": "",
+    "ticket_url": "https://portlandevents.org/tickets/portland-trail-blazers-vs-minnesota-timberwolves-portland-moda-center-at-the-rose-quarter-tuesday-december-1-2026-7-00-pm/",
+    "source": "Portland Events",
+    "source_url": "https://portlandevents.org/calendar/",
+    "description": "Sports event: Portland Trail Blazers vs. Minnesota Timberwolves at Moda Center at the Rose Quarter in Portland, OR on Tue, December 1, 2026 at 7:00 PM."
+  },
+  {
+    "id": "amorphis-insomnium-20261201",
+    "title": "Amorphis & Insomnium",
+    "date": "2026-12-01",
+    "time": "7:30 PM",
+    "venue": "Hawthorne Theatre",
+    "category": "Music",
+    "categories": [
+      "Music",
+      "Art"
+    ],
+    "adult": false,
+    "tags": [
+      "Music",
+      "Art"
+    ],
+    "event_url": "",
+    "ticket_url": "https://portlandevents.org/tickets/amorphis-and-insomnium-portland-hawthorne-theatre-tuesday-december-1-2026-7-30-pm/",
+    "source": "Portland Events",
+    "source_url": "https://portlandevents.org/calendar/",
+    "description": "Concert: Amorphis & Insomnium at Hawthorne Theatre in Portland, OR on Tue, December 1, 2026 at 7:30 PM."
+  },
+  {
+    "id": "jake-cornell-20261201",
+    "title": "Jake Cornell",
+    "date": "2026-12-01",
+    "time": "7:30 PM",
+    "venue": "Helium Comedy Club - Portland",
+    "category": "Comedy",
+    "categories": [
+      "Comedy",
+      "Nightlife"
+    ],
+    "adult": false,
+    "tags": [
+      "Comedy",
+      "Nightlife"
+    ],
+    "event_url": "",
+    "ticket_url": "https://portlandevents.org/tickets/jake-cornell-portland-helium-comedy-club-portland-tuesday-december-1-2026-7-30-pm/",
+    "source": "Portland Events",
+    "source_url": "https://portlandevents.org/calendar/",
+    "description": "Comedy show: Jake Cornell at Helium Comedy Club - Portland in Portland, OR on Tue, December 1, 2026 at 7:30 PM."
+  },
+  {
+    "id": "a-john-waters-christmas-20261201",
+    "title": "A John Waters Christmas",
+    "date": "2026-12-01",
+    "time": "8:00 PM",
+    "venue": "Aladdin Theater",
+    "category": "Music",
+    "categories": [
+      "Music",
+      "Art"
+    ],
+    "adult": false,
+    "tags": [
+      "Music",
+      "Art"
+    ],
+    "event_url": "",
+    "ticket_url": "https://portlandevents.org/tickets/a-john-waters-christmas-portland-tuesday-december-1-2026-800-pm/",
+    "source": "Portland Events",
+    "source_url": "https://portlandevents.org/calendar/",
+    "description": "Concert: A John Waters Christmas at Aladdin Theater in Portland, OR on Tue, December 1, 2026 at 8:00 PM."
+  },
+  {
+    "id": "jaime-garcia-20261201",
+    "title": "Jaime Garcia",
+    "date": "2026-12-01",
+    "time": "8:00 PM",
+    "venue": "Neon Room at Helium Comedy Club - Portland",
+    "category": "Comedy",
+    "categories": [
+      "Comedy",
+      "Nightlife"
+    ],
+    "adult": false,
+    "tags": [
+      "Comedy",
+      "Nightlife"
+    ],
+    "event_url": "",
+    "ticket_url": "https://portlandevents.org/tickets/jaime-garcia-portland-neon-room-at-helium-comedy-club-portland-tuesday-december-1-2026-8-00-pm/",
+    "source": "Portland Events",
+    "source_url": "https://portlandevents.org/calendar/",
+    "description": "Comedy show: Jaime Garcia at Neon Room at Helium Comedy Club - Portland in Portland, OR on Tue, December 1, 2026 at 8:00 PM."
+  },
+  {
+    "id": "silent-civilian-20261201",
+    "title": "Silent Civilian",
+    "date": "2026-12-01",
+    "time": "8:00 PM",
+    "venue": "Dante's Caffe Italiano",
+    "category": "Music",
+    "categories": [
+      "Music"
+    ],
+    "adult": false,
+    "tags": [
+      "Music"
+    ],
+    "event_url": "",
+    "ticket_url": "https://portlandevents.org/tickets/silent-civilian-portland-dantes-caffe-italiano-tuesday-december-1-2026-8-00-pm/",
+    "source": "Portland Events",
+    "source_url": "https://portlandevents.org/calendar/",
+    "description": "Concert: Silent Civilian at Dante's Caffe Italiano in Portland, OR on Tue, December 1, 2026 at 8:00 PM."
   },
   {
     "id": "sapphic-singles-at-escape-bar-grill-20261201",
@@ -2457,6 +2045,46 @@
     "description": "Meet people who like doing the things you like to do! Join us for music bingo at Tomorrow's Verse! It's like regular bingo, but with songs instead of numb"
   },
   {
+    "id": "bill-simmons-podcast-live-20261202",
+    "title": "Bill Simmons Podcast Live",
+    "date": "2026-12-02",
+    "time": "7:30 PM",
+    "venue": "Newmark Theatre",
+    "category": "Art",
+    "categories": [
+      "Art"
+    ],
+    "adult": false,
+    "tags": [
+      "Art"
+    ],
+    "event_url": "",
+    "ticket_url": "https://portlandevents.org/tickets/bill-simmons-podcast-live-portland-newmark-theatre-wednesday-december-2-2026-7-30-pm/",
+    "source": "Portland Events",
+    "source_url": "https://portlandevents.org/calendar/",
+    "description": "Live event: Bill Simmons Podcast Live at Newmark Theatre in Portland, OR on Wed, December 2, 2026 at 7:30 PM."
+  },
+  {
+    "id": "john-craigie-the-oregon-symphony-20261202",
+    "title": "John Craigie & The Oregon Symphony",
+    "date": "2026-12-02",
+    "time": "7:30 PM",
+    "venue": "Arlene Schnitzer Concert Hall",
+    "category": "Music",
+    "categories": [
+      "Music"
+    ],
+    "adult": false,
+    "tags": [
+      "Music"
+    ],
+    "event_url": "",
+    "ticket_url": "https://portlandevents.org/tickets/john-craigie-and-the-oregon-symphony-portland-wednesday-december-2-2026-730-pm/",
+    "source": "Portland Events",
+    "source_url": "https://portlandevents.org/calendar/",
+    "description": "Concert: John Craigie & The Oregon Symphony at Arlene Schnitzer Concert Hall in Portland, OR on Wed, December 2, 2026 at 7:30 PM."
+  },
+  {
     "id": "little-shop-of-horrors-20261202",
     "title": "Little Shop of Horrors",
     "date": "2026-12-02",
@@ -2475,6 +2103,113 @@
     "source": "Portland Events",
     "source_url": "https://portlandevents.org/calendar/",
     "description": "Show: Little Shop of Horrors at Main Stage At Portland Center Stage in Portland, OR on Wed, December 2, 2026 at 7:30 PM."
+  },
+  {
+    "id": "tomaseen-foley-s-a-celtic-christmas-20261202",
+    "title": "Tomaseen Foley's A Celtic Christmas",
+    "date": "2026-12-02",
+    "time": "7:30 PM",
+    "venue": "Patricia Reser Center for the Arts",
+    "category": "Music",
+    "categories": [
+      "Music",
+      "Art"
+    ],
+    "adult": false,
+    "tags": [
+      "Music",
+      "Art"
+    ],
+    "event_url": "",
+    "ticket_url": "https://portlandevents.org/tickets/tomaseen-foleys-a-celtic-christmas-beaverton-patricia-reser-center-for-the-arts-wednesday-december-2-2026-7-30-pm/",
+    "source": "Portland Events",
+    "source_url": "https://portlandevents.org/calendar/",
+    "description": "Concert: Tomaseen Foley's A Celtic Christmas at Patricia Reser Center for the Arts in Beaverton, OR on Wed, December 2, 2026 at 7:30 PM."
+  },
+  {
+    "id": "white-album-xmas-20261202",
+    "title": "White Album Xmas",
+    "date": "2026-12-02",
+    "time": "7:30 PM",
+    "venue": "Alberta Rose Theatre",
+    "category": "Music",
+    "categories": [
+      "Music",
+      "Art"
+    ],
+    "adult": false,
+    "tags": [
+      "Music",
+      "Art"
+    ],
+    "event_url": "",
+    "ticket_url": "https://portlandevents.org/tickets/white-album-xmas-portland-alberta-rose-theatre-wednesday-december-2-2026-7-30-pm/",
+    "source": "Portland Events",
+    "source_url": "https://portlandevents.org/calendar/",
+    "description": "Concert: White Album Xmas at Alberta Rose Theatre in Portland, OR on Wed, December 2, 2026 at 7:30 PM."
+  },
+  {
+    "id": "baby-only-open-gym-at-my-gym-children-s-fitness-center-20261202",
+    "title": "Baby Only Open Gym at My Gym Children's Fitness Center",
+    "date": "2026-12-02",
+    "time": "8:00 PM",
+    "venue": "My Gym SW Portland",
+    "category": "Other",
+    "categories": [
+      "Other"
+    ],
+    "adult": false,
+    "tags": [
+      "Other"
+    ],
+    "event_url": "https://www.funpdx.com/e/baby-only-open-gym-at-my-gym-childrens-fitness-center-my-gym-sw-portland-2026-12-02/",
+    "ticket_url": "https://pdxparent.com/event-single/baby-only-open-gym-at-my-gym-childrens-fitness-center/2026-12-02/",
+    "source": "FunPDX Meet People",
+    "source_url": "https://www.funpdx.com/meet-people-portland",
+    "description": "Looking for a fun and engaging way to bond with your baby while encouraging their physical and cognitive development? Come play at our Baby Only Open Gym held every Wednesday 12:10-1:00pm. Babies and their caregivers can explore our super clean and fun gym spa",
+    "endDate": "2026-12-02"
+  },
+  {
+    "id": "tommy-fleece-20261202",
+    "title": "Tommy Fleece",
+    "date": "2026-12-02",
+    "time": "8:00 PM",
+    "venue": "Holocene",
+    "category": "Music",
+    "categories": [
+      "Music"
+    ],
+    "adult": false,
+    "tags": [
+      "Music"
+    ],
+    "event_url": "",
+    "ticket_url": "https://portlandevents.org/tickets/tommy-fleece-portland-holocene-wednesday-december-2-2026-8-00-pm/",
+    "source": "Portland Events",
+    "source_url": "https://portlandevents.org/calendar/",
+    "description": "Concert: Tommy Fleece at Holocene in Portland, OR on Wed, December 2, 2026 at 8:00 PM."
+  },
+  {
+    "id": "madam-cooper-s-country-cabaret-20261202",
+    "title": "Madam Cooper's Country Cabaret",
+    "date": "2026-12-02",
+    "time": "9:00 PM",
+    "venue": "Showdown Saloon",
+    "category": "Music",
+    "categories": [
+      "Music",
+      "Nightlife"
+    ],
+    "adult": false,
+    "tags": [
+      "Music",
+      "Nightlife"
+    ],
+    "event_url": "",
+    "ticket_url": "https://portlandevents.org/tickets/madam-coopers-country-cabaret-portland-showdown-saloon-wednesday-december-2-2026-9-00-pm/",
+    "source": "Portland Events",
+    "source_url": "https://portlandevents.org/calendar/",
+    "description": "Live event: Madam Cooper's Country Cabaret at Showdown Saloon in Portland, OR on Wed, December 2, 2026 at 9:00 PM."
   },
   {
     "id": "50-speed-dating-in-north-east-cityswoon-ages-50-65-20261202",
@@ -2528,6 +2263,33 @@
     "source": "Meetup Portland Singles",
     "source_url": "https://www.meetup.com/find/?keywords=singles&location=us--or--portland",
     "description": "Meet people who like doing the things you like to do! Join us for music bingo at Tomorrow's Verse! It's like regular bingo, but with songs instead of numbers. Meet some new people, test your musical knowledge, and sing along to some old favorites. No musical e"
+  },
+  {
+    "id": "b-side-records-vintage-open-mic-all-ages-all-formats-20261203",
+    "title": "B-Side Records & Vintage Open Mic: All Ages, All Formats",
+    "date": "2026-12-03",
+    "time": "2:30 AM",
+    "venue": "B-Side Records & Vintage: Milwaukie",
+    "category": "Music",
+    "categories": [
+      "Music",
+      "Art",
+      "Comedy",
+      "Outdoors"
+    ],
+    "adult": false,
+    "tags": [
+      "Music",
+      "Art",
+      "Comedy",
+      "Outdoors"
+    ],
+    "event_url": "https://www.funpdx.com/e/b-side-records-and-vintage-open-mic-all-ages-all-2026-12-02/",
+    "ticket_url": "https://pdxparent.com/event-single/b-side-records-vintage-open-mic-all-ages-all-formats/2026-12-02/",
+    "source": "FunPDX Meet People",
+    "source_url": "https://www.funpdx.com/meet-people-portland",
+    "description": "Free! Weekly OPEN MIC for all ages and all formats. Youth musicians are encouraged to attend! Musicians, vocalists, comedians, poetry, spoken word, full bands, storytellers, and more! Join us for the B-Side Records & Vintage Open Mic at 6:30pm on Wednesdays ev",
+    "endDate": "2026-12-03"
   },
   {
     "id": "untapped-trivia-at-bye-and-bye-20261203",
@@ -2636,6 +2398,72 @@
     "description": "Show: Can Can's Twas The Night Before Nutcracker at Paris Theatre - Portland in Portland, OR on Thu, December 3, 2026 at 6:30 PM."
   },
   {
+    "id": "mel-brown-b-3-organ-group-20261203",
+    "title": "Mel Brown B-3 Organ Group",
+    "date": "2026-12-03",
+    "time": "7:00 PM",
+    "venue": "Jack London Revue",
+    "category": "Music",
+    "categories": [
+      "Music"
+    ],
+    "adult": false,
+    "tags": [
+      "Music"
+    ],
+    "event_url": "",
+    "ticket_url": "https://portlandevents.org/tickets/mel-brown-b-3-organ-group-portland-jack-london-revue-thursday-december-3-2026-7-00-pm/",
+    "source": "Portland Events",
+    "source_url": "https://portlandevents.org/calendar/",
+    "description": "Concert: Mel Brown B-3 Organ Group at Jack London Revue in Portland, OR on Thu, December 3, 2026 at 7:00 PM."
+  },
+  {
+    "id": "portland-state-vikings-vs-eastern-washington-eagles-20261203",
+    "title": "Portland State Vikings vs. Eastern Washington Eagles",
+    "date": "2026-12-03",
+    "time": "7:00 PM",
+    "venue": "Portland State's Viking Pavilion",
+    "category": "Sports",
+    "categories": [
+      "Sports"
+    ],
+    "adult": false,
+    "tags": [
+      "Sports"
+    ],
+    "event_url": "",
+    "ticket_url": "https://portlandevents.org/tickets/portland-state-vikings-vs-eastern-washington-eagles-portland-portland-states-viking-pavilion-thursday-december-3-2026-7-00-pm/",
+    "source": "Portland Events",
+    "source_url": "https://portlandevents.org/calendar/",
+    "description": "Sports event: Portland State Vikings vs. Eastern Washington Eagles at Portland State's Viking Pavilion in Portland, OR on Thu, December 3, 2026 at 7:00 PM."
+  },
+  {
+    "id": "portland-trail-blazers-vs-utah-jazz-20261203",
+    "title": "Portland Trail Blazers vs. Utah Jazz",
+    "date": "2026-12-03",
+    "time": "7:00 PM",
+    "venue": "Moda Center at the Rose Quarter",
+    "category": "Music",
+    "categories": [
+      "Music",
+      "Art",
+      "Sports",
+      "Outdoors"
+    ],
+    "adult": false,
+    "tags": [
+      "Music",
+      "Art",
+      "Sports",
+      "Outdoors"
+    ],
+    "event_url": "",
+    "ticket_url": "https://portlandevents.org/tickets/portland-trail-blazers-vs-utah-jazz-portland-moda-center-at-the-rose-quarter-thursday-december-3-2026-7-00-pm/",
+    "source": "Portland Events",
+    "source_url": "https://portlandevents.org/calendar/",
+    "description": "Sports event: Portland Trail Blazers vs. Utah Jazz at Moda Center at the Rose Quarter in Portland, OR on Thu, December 3, 2026 at 7:00 PM."
+  },
+  {
     "id": "little-shop-of-horrors-20261203",
     "title": "Little Shop of Horrors",
     "date": "2026-12-03",
@@ -2676,6 +2504,26 @@
     "description": ""
   },
   {
+    "id": "december-to-remember-dirty-heads-20261203",
+    "title": "December To Remember: Dirty Heads",
+    "date": "2026-12-03",
+    "time": "8:00 PM",
+    "venue": "McMenamins Crystal Ballroom",
+    "category": "Music",
+    "categories": [
+      "Music"
+    ],
+    "adult": false,
+    "tags": [
+      "Music"
+    ],
+    "event_url": "",
+    "ticket_url": "https://portlandevents.org/tickets/december-to-remember-dirty-heads-portland-mcmenamins-crystal-ballroom-thursday-december-3-2026-8-00-pm/",
+    "source": "Portland Events",
+    "source_url": "https://portlandevents.org/calendar/",
+    "description": "Concert: December To Remember: Dirty Heads at McMenamins Crystal Ballroom in Portland, OR on Thu, December 3, 2026 at 8:00 PM."
+  },
+  {
     "id": "dirty-heads-20261203",
     "title": "Dirty Heads",
     "date": "2026-12-03",
@@ -2694,6 +2542,28 @@
     "source": "Crystal Ballroom",
     "source_url": "https://www.crystalballroompdx.com/",
     "description": "Dirty Heads is SOLD OUT, be sure to get your tickets to the other December To Remember shows in advance!"
+  },
+  {
+    "id": "zepparella-all-female-tribute-to-led-zeppelin-20261203",
+    "title": "Zepparella - All Female Tribute To Led Zeppelin",
+    "date": "2026-12-03",
+    "time": "8:00 PM",
+    "venue": "Aladdin Theater",
+    "category": "Music",
+    "categories": [
+      "Music",
+      "Art"
+    ],
+    "adult": false,
+    "tags": [
+      "Music",
+      "Art"
+    ],
+    "event_url": "",
+    "ticket_url": "https://portlandevents.org/tickets/zepparella-all-female-tribute-to-led-zeppelin-portland-saturday-december-5-2026-800-pm/",
+    "source": "Portland Events",
+    "source_url": "https://portlandevents.org/calendar/",
+    "description": "Concert: Zepparella - All Female Tribute To Led Zeppelin at Aladdin Theater in Portland, OR on Thu, December 3, 2026 at 8:00 PM."
   },
   {
     "id": "food-truck-social-20261204",
@@ -2888,6 +2758,26 @@
     "source": "Portland Events",
     "source_url": "https://portlandevents.org/calendar/",
     "description": "Show: Little Shop of Horrors at Main Stage At Portland Center Stage in Portland, OR on Fri, December 4, 2026 at 7:30 PM."
+  },
+  {
+    "id": "naked-karaoke-20261204",
+    "title": "Naked Karaoke",
+    "date": "2026-12-04",
+    "time": "8:00 PM",
+    "venue": "Portland",
+    "category": "Music",
+    "categories": [
+      "Music"
+    ],
+    "adult": false,
+    "tags": [
+      "Music"
+    ],
+    "event_url": "https://www.meetup.com/lovehub-pdx/events/317436443/",
+    "ticket_url": "",
+    "source": "Meetup Portland Singles",
+    "source_url": "https://www.meetup.com/find/?keywords=singles&location=us--or--portland",
+    "description": ""
   },
   {
     "id": "yule-benefit-tour-2026-20261204",
@@ -3410,6 +3300,26 @@
     "endDate": "2026-12-06"
   },
   {
+    "id": "discussion-bi-sunday-coffee-honey-latte-cafe-20261206",
+    "title": "(Discussion) Bi+ Sunday Coffee @ Honey Latte Cafe",
+    "date": "2026-12-06",
+    "time": "9:00 PM",
+    "venue": "Portland",
+    "category": "Other",
+    "categories": [
+      "Other"
+    ],
+    "adult": false,
+    "tags": [
+      "Other"
+    ],
+    "event_url": "https://www.meetup.com/bi-brigade-portland-or/events/315530162/",
+    "ticket_url": "",
+    "source": "Meetup Portland Singles",
+    "source_url": "https://www.meetup.com/find/?keywords=singles&location=us--or--portland",
+    "description": ""
+  },
+  {
     "id": "40-sapphic-singles-in-beaverton-20261206",
     "title": "40+ Sapphic Singles in Beaverton",
     "date": "2026-12-06",
@@ -3559,19 +3469,19 @@
     "venue": "Devils Point",
     "category": "Music",
     "categories": [
-      "Music",
       "Art",
-      "Sports",
+      "Music",
       "Nightlife",
-      "Outdoors"
+      "Outdoors",
+      "Sports"
     ],
     "adult": false,
     "tags": [
-      "Music",
       "Art",
-      "Sports",
+      "Music",
       "Nightlife",
-      "Outdoors"
+      "Outdoors",
+      "Sports"
     ],
     "event_url": "https://www.funpdx.com/e/stripparaoke-at-devils-point-2026-12-06/",
     "ticket_url": "",
@@ -4420,6 +4330,26 @@
     "description": "Jourdain Fisher is a New York based comedian, actor, writer and content creator, who was born and raised in North Carolina. He started doing standup comedy at the age of 17 to avoid working for his family's funeral home. Jourdain has been a part of various fes"
   },
   {
+    "id": "amble-ramble-at-laurelhurst-park-20261213",
+    "title": "Amble & Ramble at Laurelhurst Park",
+    "date": "2026-12-13",
+    "time": "4:00 PM",
+    "venue": "Laurelhurst Park Comfort Station",
+    "category": "Outdoors",
+    "categories": [
+      "Outdoors"
+    ],
+    "adult": false,
+    "tags": [
+      "Outdoors"
+    ],
+    "event_url": "https://www.meetup.com/portland-amble-ramble/events/316897897/",
+    "ticket_url": "",
+    "source": "Meetup Portland Singles",
+    "source_url": "https://www.meetup.com/find/?keywords=singles&location=us--or--portland",
+    "description": "Ah, to be in the trees at Laurelhurst Park, a true gem in the Portland parks collection! I get restless and overstimulated in bars and indoor event venues"
+  },
+  {
     "id": "can-can-s-twas-the-night-before-nutcracker-20261213",
     "title": "Can Can's Twas The Night Before Nutcracker",
     "date": "2026-12-13",
@@ -4447,13 +4377,13 @@
     "venue": "Laurelhurst Park Comfort Station",
     "category": "Social",
     "categories": [
-      "Social",
-      "Outdoors"
+      "Outdoors",
+      "Social"
     ],
     "adult": false,
     "tags": [
-      "Social",
-      "Outdoors"
+      "Outdoors",
+      "Social"
     ],
     "event_url": "https://www.meetup.com/portland-amble-ramble/events/316897897/",
     "ticket_url": "",
@@ -5446,6 +5376,26 @@
     "description": "Show: Can Can's Twas The Night Before Nutcracker at Paris Theatre - Portland in Portland, OR on Sat, December 26, 2026 at 6:30 PM."
   },
   {
+    "id": "hotwax-disco-glam-metal-punk-hiphop-20261226",
+    "title": "HOTWAX disco~glam~metal~punk~hiphop",
+    "date": "2026-12-26",
+    "time": "7:55 AM",
+    "venue": "Dante's",
+    "category": "Other",
+    "categories": [
+      "Other"
+    ],
+    "adult": false,
+    "tags": [
+      "Other"
+    ],
+    "event_url": "https://www.funpdx.com/e/hotwax-disco-glam-metal-punk-hiphop-dantes-2026-12-25/",
+    "ticket_url": "https://www.ticketweb.com/event/hotwax-discoglammetalpunkhiphop-dantes-tickets/14912623",
+    "source": "FunPDX Meet People",
+    "source_url": "https://www.funpdx.com/meet-people-portland",
+    "description": ""
+  },
+  {
     "id": "helium-presents-stand-up-confidential-20261227",
     "title": "Helium Presents: Stand-Up Confidential",
     "date": "2026-12-27",
@@ -5805,6 +5755,26 @@
     "source": "Portland Events",
     "source_url": "https://portlandevents.org/calendar/",
     "description": "Show: Can Can's Twas The Night Before Nutcracker at Paris Theatre - Portland in Portland, OR on Sat, January 2, 2027 at 6:30 PM."
+  },
+  {
+    "id": "can-can-s-twas-the-night-before-nutcracker-20270103",
+    "title": "Can Can's Twas The Night Before Nutcracker",
+    "date": "2027-01-03",
+    "time": "6:30 PM",
+    "venue": "Paris Theatre - Portland",
+    "category": "Art",
+    "categories": [
+      "Art"
+    ],
+    "adult": false,
+    "tags": [
+      "Art"
+    ],
+    "event_url": "https://portlandevents.org/shows/can-cans-twas-the-night-before-nutcracker/",
+    "ticket_url": "https://portlandevents.org/tickets/can-cans-twas-the-night-before-nutcracker-portland-sunday-january-3-2027-630-pm/",
+    "source": "Portland Events",
+    "source_url": "https://portlandevents.org/calendar/",
+    "description": "Show: Can Can's Twas The Night Before Nutcracker at Paris Theatre - Portland in Portland, OR on Sun, January 3, 2027 at 6:30 PM."
   },
   {
     "id": "special-event-francisco-ramos-20270107",

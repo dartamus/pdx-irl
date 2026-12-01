@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-11-29T21:20:35.878540+00:00",
-  "eventCount": 377,
-  "rawFound": 293,
+  "updatedAt": "2026-12-01T03:54:35.434958+00:00",
+  "eventCount": 352,
+  "rawFound": 290,
   "duplicatesWithinFresh": 0,
   "sources": [
     {
@@ -24,7 +24,7 @@
     },
     {
       "source": "Portland Events",
-      "found": 63,
+      "found": 47,
       "ok": true,
       "candidatePages": 14,
       "pagesChecked": 14,
@@ -98,10 +98,10 @@
     },
     {
       "source": "Crystal Ballroom",
-      "found": 0,
+      "found": 7,
       "ok": true,
-      "candidatePages": 0,
-      "pagesChecked": 0,
+      "candidatePages": 14,
+      "pagesChecked": 14,
       "rejectedNoDirectLink": 0,
       "errors": []
     },
@@ -142,13 +142,11 @@
       "candidatePages": 14,
       "pagesChecked": 14,
       "rejectedNoDirectLink": 0,
-      "errors": [
-        "HTTPSConnectionPool(host='www.funpdx.com', port=443): Read timed out. (read timeout=12)"
-      ]
+      "errors": []
     },
     {
       "source": "Helium Comedy Portland",
-      "found": 168,
+      "found": 174,
       "ok": true,
       "candidatePages": 14,
       "pagesChecked": 14,

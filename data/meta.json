@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-01T03:54:35.434958+00:00",
-  "eventCount": 352,
-  "rawFound": 290,
+  "updatedAt": "2026-12-02T11:50:54.358254+00:00",
+  "eventCount": 366,
+  "rawFound": 309,
   "duplicatesWithinFresh": 0,
   "sources": [
     {
@@ -24,12 +24,14 @@
     },
     {
       "source": "Portland Events",
-      "found": 47,
+      "found": 62,
       "ok": true,
       "candidatePages": 14,
       "pagesChecked": 14,
       "rejectedNoDirectLink": 0,
-      "errors": []
+      "errors": [
+        "404 Client Error: Not Found for url: https://portlandevents.org/tickets/white-album-xmas-portland-alberta-rose"
+      ]
     },
     {
       "source": "PDX Pipeline",
@@ -128,7 +130,7 @@
     },
     {
       "source": "Meetup Portland Singles",
-      "found": 28,
+      "found": 30,
       "ok": true,
       "candidatePages": 14,
       "pagesChecked": 14,
@@ -146,7 +148,7 @@
     },
     {
       "source": "Helium Comedy Portland",
-      "found": 174,
+      "found": 176,
       "ok": true,
       "candidatePages": 14,
       "pagesChecked": 14,

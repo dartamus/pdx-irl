@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-02T11:50:54.358254+00:00",
-  "eventCount": 366,
-  "rawFound": 309,
-  "duplicatesWithinFresh": 0,
+  "updatedAt": "2026-12-03T15:54:58.333273+00:00",
+  "eventCount": 399,
+  "rawFound": 350,
+  "duplicatesWithinFresh": 8,
   "sources": [
     {
       "source": "Travel Portland",
@@ -24,14 +24,12 @@
     },
     {
       "source": "Portland Events",
-      "found": 62,
+      "found": 60,
       "ok": true,
       "candidatePages": 14,
       "pagesChecked": 14,
       "rejectedNoDirectLink": 0,
-      "errors": [
-        "404 Client Error: Not Found for url: https://portlandevents.org/tickets/white-album-xmas-portland-alberta-rose"
-      ]
+      "errors": []
     },
     {
       "source": "PDX Pipeline",
@@ -118,19 +116,25 @@
     },
     {
       "source": "Eventbrite Portland Singles",
-      "found": 0,
-      "ok": false,
-      "error": "405 Client Error: Not Allowed for url: https://www.eventbrite.com/d/or--portland/singles-events/"
+      "found": 22,
+      "ok": true,
+      "candidatePages": 18,
+      "pagesChecked": 18,
+      "rejectedNoDirectLink": 0,
+      "errors": []
     },
     {
       "source": "Eventbrite Portland Speed Dating",
-      "found": 0,
-      "ok": false,
-      "error": "405 Client Error: Not Allowed for url: https://www.eventbrite.com/d/or--portland/speed-dating/"
+      "found": 23,
+      "ok": true,
+      "candidatePages": 18,
+      "pagesChecked": 18,
+      "rejectedNoDirectLink": 0,
+      "errors": []
     },
     {
       "source": "Meetup Portland Singles",
-      "found": 30,
+      "found": 29,
       "ok": true,
       "candidatePages": 14,
       "pagesChecked": 14,
@@ -139,7 +143,7 @@
     },
     {
       "source": "FunPDX Meet People",
-      "found": 33,
+      "found": 32,
       "ok": true,
       "candidatePages": 14,
       "pagesChecked": 14,
@@ -165,8 +169,8 @@
       "source": "Portland5 Events",
       "found": 0,
       "ok": true,
-      "candidatePages": 13,
-      "pagesChecked": 13,
+      "candidatePages": 14,
+      "pagesChecked": 14,
       "rejectedNoDirectLink": 0,
       "errors": []
     }

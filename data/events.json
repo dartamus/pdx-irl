@@ -772,6 +772,28 @@
     "description": "Show: Little Shop of Horrors at Main Stage At Portland Center Stage in Portland, OR on Fri, December 4, 2026 at 7:30 PM."
   },
   {
+    "id": "cat-clyde-dean-johnson-20261204",
+    "title": "Cat Clyde & Dean Johnson",
+    "date": "2026-12-04",
+    "time": "8:00 PM",
+    "venue": "Aladdin Theater",
+    "category": "Music",
+    "categories": [
+      "Music",
+      "Art"
+    ],
+    "adult": false,
+    "tags": [
+      "Music",
+      "Art"
+    ],
+    "event_url": "",
+    "ticket_url": "https://portlandevents.org/tickets/cat-clyde-and-dean-johnson-portland-aladdin-theater-friday-december-4-2026-8-00-pm/",
+    "source": "Portland Events",
+    "source_url": "https://portlandevents.org/calendar/",
+    "description": "Concert: Cat Clyde & Dean Johnson at Aladdin Theater in Portland, OR on Fri, December 4, 2026 at 8:00 PM."
+  },
+  {
     "id": "harbour-20261204",
     "title": "Harbour",
     "date": "2026-12-04",
@@ -852,6 +874,26 @@
     "source": "Meetup Portland Singles",
     "source_url": "https://www.meetup.com/find/?keywords=singles&location=us--or--portland",
     "description": ""
+  },
+  {
+    "id": "new-constellations-20261204",
+    "title": "New Constellations",
+    "date": "2026-12-04",
+    "time": "8:00 PM",
+    "venue": "Wonder Ballroom",
+    "category": "Music",
+    "categories": [
+      "Music"
+    ],
+    "adult": false,
+    "tags": [
+      "Music"
+    ],
+    "event_url": "",
+    "ticket_url": "https://portlandevents.org/tickets/new-constellations-portland-wonder-ballroom-friday-december-4-2026-8-00-pm/",
+    "source": "Portland Events",
+    "source_url": "https://portlandevents.org/calendar/",
+    "description": "Concert: New Constellations at Wonder Ballroom in Portland, OR on Fri, December 4, 2026 at 8:00 PM."
   },
   {
     "id": "the-bad-plus-20261204",
@@ -1332,13 +1374,13 @@
     "venue": "Roseland Theater",
     "category": "Music",
     "categories": [
-      "Music",
-      "Art"
+      "Art",
+      "Music"
     ],
     "adult": false,
     "tags": [
-      "Music",
-      "Art"
+      "Art",
+      "Music"
     ],
     "event_url": "",
     "ticket_url": "https://portlandevents.org/tickets/frankie-and-the-witch-fingers-portland-roseland-theater-saturday-december-5-2026-7-00-pm/",
@@ -1355,20 +1397,42 @@
     "category": "Art",
     "categories": [
       "Art",
-      "Sports",
-      "Outdoors"
+      "Outdoors",
+      "Sports"
     ],
     "adult": false,
     "tags": [
       "Art",
-      "Sports",
-      "Outdoors"
+      "Outdoors",
+      "Sports"
     ],
     "event_url": "",
     "ticket_url": "https://portlandevents.org/tickets/portland-trail-blazers-vs-tbd-if-necessary-portland-moda-center-at-the-rose-quarter-friday-december-4-2026-tba/",
     "source": "Portland Events",
     "source_url": "https://portlandevents.org/calendar/",
     "description": "Sports event: NBA Cup: West Quarterfinals - Portland Trail Blazers vs. Memphis Grizzlies at Moda Center at the Rose Quarter in Portland, OR on Sat, December 5, 2026 at 7:00 PM."
+  },
+  {
+    "id": "david-jolly-20261205",
+    "title": "David Jolly",
+    "date": "2026-12-05",
+    "time": "7:30 PM",
+    "venue": "Neon Room at Helium Comedy Club - Portland",
+    "category": "Comedy",
+    "categories": [
+      "Comedy",
+      "Nightlife"
+    ],
+    "adult": false,
+    "tags": [
+      "Comedy",
+      "Nightlife"
+    ],
+    "event_url": "",
+    "ticket_url": "https://portlandevents.org/tickets/david-jolly-portland-saturday-december-5-2026-730-pm/",
+    "source": "Portland Events",
+    "source_url": "https://portlandevents.org/calendar/",
+    "description": "Comedy show: David Jolly at Neon Room at Helium Comedy Club - Portland in Portland, OR on Sat, December 5, 2026 at 7:30 PM."
   },
   {
     "id": "oregon-symphony-charles-floyd-northwest-community-gospel-chorus-gospel-20261205",
@@ -1409,6 +1473,70 @@
     "source": "FunPDX Meet People",
     "source_url": "https://www.funpdx.com/meet-people-portland",
     "description": ""
+  },
+  {
+    "id": "feeble-little-horse-20261205",
+    "title": "Feeble Little Horse",
+    "date": "2026-12-05",
+    "time": "8:00 PM",
+    "venue": "Wonder Ballroom",
+    "category": "Music",
+    "categories": [
+      "Music"
+    ],
+    "adult": false,
+    "tags": [
+      "Music"
+    ],
+    "event_url": "",
+    "ticket_url": "https://portlandevents.org/tickets/feeble-little-horse-portland-saturday-december-5-2026-800-pm/",
+    "source": "Portland Events",
+    "source_url": "https://portlandevents.org/calendar/",
+    "description": "Concert: Feeble Little Horse at Wonder Ballroom in Portland, OR on Sat, December 5, 2026 at 8:00 PM."
+  },
+  {
+    "id": "how-the-grouch-stole-christmas-the-grouch-eligh-20261205",
+    "title": "How The Grouch Stole Christmas: The Grouch & Eligh",
+    "date": "2026-12-05",
+    "time": "8:00 PM",
+    "venue": "Hawthorne Theatre",
+    "category": "Music",
+    "categories": [
+      "Music",
+      "Art"
+    ],
+    "adult": false,
+    "tags": [
+      "Music",
+      "Art"
+    ],
+    "event_url": "",
+    "ticket_url": "https://portlandevents.org/tickets/how-the-grouch-stole-christmas-the-grouch-and-eligh-portland-hawthorne-theatre-saturday-december-5-2026-8-00-pm/",
+    "source": "Portland Events",
+    "source_url": "https://portlandevents.org/calendar/",
+    "description": "Concert: How The Grouch Stole Christmas: The Grouch & Eligh at Hawthorne Theatre in Portland, OR on Sat, December 5, 2026 at 8:00 PM."
+  },
+  {
+    "id": "matt-rogers-comedian-20261205",
+    "title": "Matt Rogers - Comedian",
+    "date": "2026-12-05",
+    "time": "8:00 PM",
+    "venue": "Aladdin Theater",
+    "category": "Art",
+    "categories": [
+      "Art",
+      "Comedy"
+    ],
+    "adult": false,
+    "tags": [
+      "Art",
+      "Comedy"
+    ],
+    "event_url": "",
+    "ticket_url": "https://portlandevents.org/tickets/matt-rogers-comedian-portland-aladdin-theater-saturday-december-5-2026-8-00-pm/",
+    "source": "Portland Events",
+    "source_url": "https://portlandevents.org/calendar/",
+    "description": "Comedy show: Matt Rogers - Comedian at Aladdin Theater in Portland, OR on Sat, December 5, 2026 at 8:00 PM."
   },
   {
     "id": "earth-temple-retreat-grounding-protection-embodiment-1-day-retreat-20261205",
@@ -2004,6 +2132,30 @@
     "description": "Voted by BURLESQUE MAGAZINE as one of the Top 10 Burlesque shows in the USA! A sinful circus of burlesque, fire-dancing, DJs & debauchery. Every Sunday night for 20 years...the longest-running weekly cabaret show on the west coast! SEATING IS LIMITED and is fi"
   },
   {
+    "id": "one-male-ticket-left-12-7-singles-speed-dating-sherwood-ages-35-45-20261207",
+    "title": "*ONE MALE TICKET LEFT!* 12/7 Singles Speed Dating Sherwood!  (Ages 35-45)",
+    "date": "2026-12-07",
+    "time": "6:30 PM",
+    "venue": "503uncorked",
+    "category": "Singles",
+    "categories": [
+      "Singles",
+      "Social",
+      "Sports"
+    ],
+    "adult": false,
+    "tags": [
+      "Singles",
+      "Sports",
+      "Social"
+    ],
+    "event_url": "https://www.meetup.com/epiphany-match-pdx-singles-events/events/317472308/",
+    "ticket_url": "",
+    "source": "Meetup Portland Singles",
+    "source_url": "https://www.meetup.com/find/?keywords=singles&location=us--or--portland",
+    "description": "This event is for singles ages 35-45. To create the best possible matches and experience for everyone attending, registrations are limited to this age rang"
+  },
+  {
     "id": "12-7-singles-speed-dating-sherwood-ages-35-45-20261207",
     "title": "12/7 Singles Speed Dating Sherwood!  (Ages 35-45)",
     "date": "2026-12-07",
@@ -2091,6 +2243,32 @@
     "source_url": "https://www.eventbrite.com/d/or--portland/singles-events/",
     "description": "Speed Dating for singles 35-45! Fun, laughter & meaningful connections in a warm, welcoming space. Hosted by Epiphany Match—save your spot!",
     "endDate": "2026-12-07"
+  },
+  {
+    "id": "one-male-ticket-left-12-7-singles-speed-dating-sherwood-ages-35-45-20261208",
+    "title": "*ONE MALE TICKET LEFT!* 12/7 Singles Speed Dating Sherwood!  (Ages 35-45)",
+    "date": "2026-12-08",
+    "time": "2:30 AM",
+    "venue": "503uncorked",
+    "category": "Singles",
+    "categories": [
+      "Singles",
+      "Social",
+      "Art",
+      "Sports"
+    ],
+    "adult": false,
+    "tags": [
+      "Social",
+      "Singles",
+      "Art",
+      "Sports"
+    ],
+    "event_url": "https://www.meetup.com/epiphany-match-pdx-singles-events/events/317472308/",
+    "ticket_url": "",
+    "source": "Meetup Portland Singles",
+    "source_url": "https://www.meetup.com/find/?keywords=singles&location=us--or--portland",
+    "description": "This event is for singles ages 35-45. To create the best possible matches and experience for everyone attending, registrations are limited to this age range. Tickets purchased by those outside the age range may be canceled and refunded at the organizer’s discr"
   },
   {
     "id": "12-7-singles-speed-dating-sherwood-ages-35-45-20261208",
@@ -2375,13 +2553,13 @@
     "venue": "Bye and Bye",
     "category": "Social",
     "categories": [
-      "Social",
-      "Food + Drink"
+      "Food + Drink",
+      "Social"
     ],
     "adult": false,
     "tags": [
-      "Social",
-      "Food + Drink"
+      "Food + Drink",
+      "Social"
     ],
     "event_url": "https://www.meetup.com/pdx-single-30-and-40-somethings/events/317695552/",
     "ticket_url": "",
@@ -2427,7 +2605,7 @@
     "ticket_url": "",
     "source": "Crystal Ballroom",
     "source_url": "https://www.crystalballroompdx.com/",
-    "description": "Wednesday, December 9th at Crystal Ballroom in Portland, OR"
+    "description": "This performance has been Moved to the Wonder Ballroom – 128 NE Russell Street, Portland, OR 97212. All previously purchased Spike and the Gimme Gimmes tickets purchased at the Crystal…"
   },
   {
     "id": "little-shop-of-horrors-20261210",
@@ -2483,13 +2661,13 @@
     "venue": "Bye and Bye",
     "category": "Social",
     "categories": [
-      "Social",
-      "Food + Drink"
+      "Food + Drink",
+      "Social"
     ],
     "adult": false,
     "tags": [
-      "Social",
-      "Food + Drink"
+      "Food + Drink",
+      "Social"
     ],
     "event_url": "https://www.meetup.com/pdx-single-30-and-40-somethings/events/317695552/",
     "ticket_url": "",
@@ -2898,17 +3076,17 @@
     "venue": "Leikam Brewing",
     "category": "Singles",
     "categories": [
-      "Singles",
-      "Social",
       "Art",
-      "Nightlife"
+      "Nightlife",
+      "Singles",
+      "Social"
     ],
     "adult": false,
     "tags": [
-      "Social",
-      "Singles",
       "Art",
-      "Nightlife"
+      "Nightlife",
+      "Singles",
+      "Social"
     ],
     "event_url": "https://www.meetup.com/meetsies-pdx/events/317599005/",
     "ticket_url": "",
@@ -2988,13 +3166,13 @@
     "venue": "Portland",
     "category": "Music",
     "categories": [
-      "Music",
-      "Art"
+      "Art",
+      "Music"
     ],
     "adult": false,
     "tags": [
-      "Music",
-      "Art"
+      "Art",
+      "Music"
     ],
     "event_url": "https://www.crystalballroompdx.com/events/276842-angine-de-poitrine/",
     "ticket_url": "",
@@ -3079,23 +3257,23 @@
     "venue": "Leikam Brewing",
     "category": "Singles",
     "categories": [
-      "Singles",
-      "Social",
-      "Music",
       "Art",
       "Food + Drink",
+      "Music",
       "Nightlife",
-      "Outdoors"
+      "Outdoors",
+      "Singles",
+      "Social"
     ],
     "adult": false,
     "tags": [
-      "Music",
-      "Social",
-      "Singles",
       "Art",
       "Food + Drink",
+      "Music",
       "Nightlife",
-      "Outdoors"
+      "Outdoors",
+      "Singles",
+      "Social"
     ],
     "event_url": "https://www.meetup.com/meetsies-pdx/events/317599005/",
     "ticket_url": "",
@@ -3707,6 +3885,53 @@
     "source": "Helium Comedy Portland",
     "source_url": "https://portland.heliumcomedy.com/",
     "description": "Dave Attell is one of the most influential and flat-out funniest stand-ups alive, and 2024 proved it yet again. His new Netflix special, HOT CROSS BUNS, premiered in March to huge numbers and rave reviews, reminding everyone why he’s a comedian’s comedian and "
+  },
+  {
+    "id": "sunday-night-open-mic-at-laurelthirst-20261214",
+    "title": "Sunday Night Open Mic at LaurelThirst",
+    "date": "2026-12-14",
+    "time": "4:00 AM",
+    "venue": "LaurelThirst Public House",
+    "category": "Music",
+    "categories": [
+      "Music",
+      "Sports",
+      "Outdoors"
+    ],
+    "adult": false,
+    "tags": [
+      "Music",
+      "Sports",
+      "Outdoors"
+    ],
+    "event_url": "https://www.funpdx.com/e/sunday-night-open-mic-at-laurelthirst-laurelthirst-public-house-2026-12-13/",
+    "ticket_url": "",
+    "source": "FunPDX Meet People",
+    "source_url": "https://www.funpdx.com/meet-people-portland",
+    "description": "A Portland songwriter institution: sign up at 8pm, music runs 9 to 11:30pm at this NE Glisan roadhouse. Famously supportive room for first-timers and regulars alike. Free.",
+    "endDate": "2026-12-14"
+  },
+  {
+    "id": "church-of-hive-20261214",
+    "title": "Church of Hive",
+    "date": "2026-12-14",
+    "time": "5:00 AM",
+    "venue": "Star Theater",
+    "category": "Art",
+    "categories": [
+      "Art",
+      "Nightlife"
+    ],
+    "adult": false,
+    "tags": [
+      "Art",
+      "Nightlife"
+    ],
+    "event_url": "https://www.funpdx.com/e/church-of-hive-star-theater-2026-12-13/",
+    "ticket_url": "https://www.ticketweb.com/event/church-of-hive-star-theater-tickets/14971853",
+    "source": "FunPDX Meet People",
+    "source_url": "https://www.funpdx.com/meet-people-portland",
+    "description": "CHURCH OF HIVEgothic - industrial - darkwave - dance party 9pm : $5 : 21+"
   },
   {
     "id": "only-male-tickets-left-12-14-singles-speed-dating-sherwood-ages-45-55-20261214",
@@ -6559,19 +6784,19 @@
     "venue": "Helium Comedy Club",
     "category": "Social",
     "categories": [
-      "Social",
       "Art",
       "Comedy",
       "Food + Drink",
-      "Nightlife"
+      "Nightlife",
+      "Social"
     ],
     "adult": false,
     "tags": [
-      "Social",
       "Art",
       "Comedy",
       "Food + Drink",
-      "Nightlife"
+      "Nightlife",
+      "Social"
     ],
     "event_url": "https://portland.heliumcomedy.com/shows/398358",
     "ticket_url": "",

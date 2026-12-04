@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-03T15:54:58.333273+00:00",
-  "eventCount": 399,
-  "rawFound": 350,
-  "duplicatesWithinFresh": 8,
+  "updatedAt": "2026-12-04T11:03:49.515840+00:00",
+  "eventCount": 396,
+  "rawFound": 302,
+  "duplicatesWithinFresh": 0,
   "sources": [
     {
       "source": "Travel Portland",
@@ -24,7 +24,7 @@
     },
     {
       "source": "Portland Events",
-      "found": 60,
+      "found": 55,
       "ok": true,
       "candidatePages": 14,
       "pagesChecked": 14,
@@ -98,7 +98,7 @@
     },
     {
       "source": "Crystal Ballroom",
-      "found": 7,
+      "found": 8,
       "ok": true,
       "candidatePages": 14,
       "pagesChecked": 14,
@@ -116,21 +116,15 @@
     },
     {
       "source": "Eventbrite Portland Singles",
-      "found": 22,
-      "ok": true,
-      "candidatePages": 18,
-      "pagesChecked": 18,
-      "rejectedNoDirectLink": 0,
-      "errors": []
+      "found": 0,
+      "ok": false,
+      "error": "405 Client Error: Not Allowed for url: https://www.eventbrite.com/d/or--portland/singles-events/"
     },
     {
       "source": "Eventbrite Portland Speed Dating",
-      "found": 23,
-      "ok": true,
-      "candidatePages": 18,
-      "pagesChecked": 18,
-      "rejectedNoDirectLink": 0,
-      "errors": []
+      "found": 0,
+      "ok": false,
+      "error": "405 Client Error: Not Allowed for url: https://www.eventbrite.com/d/or--portland/speed-dating/"
     },
     {
       "source": "Meetup Portland Singles",
@@ -152,7 +146,7 @@
     },
     {
       "source": "Helium Comedy Portland",
-      "found": 176,
+      "found": 177,
       "ok": true,
       "candidatePages": 14,
       "pagesChecked": 14,

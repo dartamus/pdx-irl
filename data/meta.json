@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-04T21:30:34.636919+00:00",
-  "eventCount": 406,
-  "rawFound": 284,
+  "updatedAt": "2026-12-05T21:19:33.964925+00:00",
+  "eventCount": 421,
+  "rawFound": 291,
   "duplicatesWithinFresh": 0,
   "sources": [
     {
@@ -24,15 +24,12 @@
     },
     {
       "source": "Portland Events",
-      "found": 38,
+      "found": 49,
       "ok": true,
       "candidatePages": 14,
       "pagesChecked": 14,
       "rejectedNoDirectLink": 0,
-      "errors": [
-        "404 Client Error: Not Found for url: https://portlandevents.org/tickets/sabai-x-hoang-portland-realm-or-friday",
-        "404 Client Error: Not Found for url: https://portlandevents.org/tickets/pdx-rated-portland-nova-pdx-friday-dec"
-      ]
+      "errors": []
     },
     {
       "source": "PDX Pipeline",
@@ -40,7 +37,7 @@
       "ok": true,
       "candidatePages": 3,
       "pagesChecked": 3,
-      "rejectedNoDirectLink": 2,
+      "rejectedNoDirectLink": 1,
       "errors": [
         "404 Client Error: Not Found for url: https://www.portland5.com/arlene-schnitzer-concert-hall/events/moth-mains"
       ]
@@ -131,7 +128,7 @@
     },
     {
       "source": "Meetup Portland Singles",
-      "found": 28,
+      "found": 29,
       "ok": true,
       "candidatePages": 14,
       "pagesChecked": 14,
@@ -149,7 +146,7 @@
     },
     {
       "source": "Helium Comedy Portland",
-      "found": 177,
+      "found": 172,
       "ok": true,
       "candidatePages": 14,
       "pagesChecked": 14,

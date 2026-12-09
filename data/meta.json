@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-08T03:00:36.722365+00:00",
-  "eventCount": 387,
-  "rawFound": 271,
+  "updatedAt": "2026-12-09T00:08:37.134594+00:00",
+  "eventCount": 386,
+  "rawFound": 288,
   "duplicatesWithinFresh": 0,
   "sources": [
     {
@@ -24,12 +24,16 @@
     },
     {
       "source": "Portland Events",
-      "found": 29,
+      "found": 40,
       "ok": true,
       "candidatePages": 14,
       "pagesChecked": 14,
       "rejectedNoDirectLink": 0,
-      "errors": []
+      "errors": [
+        "404 Client Error: Not Found for url: https://portlandevents.org/tickets/glenn-miller-orchestra-in-the-christma",
+        "404 Client Error: Not Found for url: https://portlandevents.org/tickets/born-of-osiris-and-miss-may-i-portland",
+        "404 Client Error: Not Found for url: https://portlandevents.org/tickets/strawberry-guy-portland-tuesday-decemb"
+      ]
     },
     {
       "source": "PDX Pipeline",
@@ -128,7 +132,7 @@
     },
     {
       "source": "Meetup Portland Singles",
-      "found": 30,
+      "found": 29,
       "ok": true,
       "candidatePages": 14,
       "pagesChecked": 14,
@@ -146,27 +150,12 @@
     },
     {
       "source": "Helium Comedy Portland",
-      "found": 171,
+      "found": 178,
       "ok": true,
       "candidatePages": 14,
       "pagesChecked": 14,
       "rejectedNoDirectLink": 0,
-      "errors": [
-        "500 Server Error: Internal Server Error for url: https://portland.heliumcomedy.com/events/143597",
-        "500 Server Error: Internal Server Error for url: https://portland.heliumcomedy.com/events/143560",
-        "500 Server Error: Internal Server Error for url: https://portland.heliumcomedy.com/events/141409",
-        "500 Server Error: Internal Server Error for url: https://portland.heliumcomedy.com/events/145179",
-        "500 Server Error: Internal Server Error for url: https://portland.heliumcomedy.com/events/148188",
-        "500 Server Error: Internal Server Error for url: https://portland.heliumcomedy.com/events/138314",
-        "500 Server Error: Internal Server Error for url: https://portland.heliumcomedy.com/events/143477",
-        "500 Server Error: Internal Server Error for url: https://portland.heliumcomedy.com/events/146356",
-        "500 Server Error: Internal Server Error for url: https://portland.heliumcomedy.com/events/144029",
-        "500 Server Error: Internal Server Error for url: https://portland.heliumcomedy.com/events/146353",
-        "500 Server Error: Internal Server Error for url: https://portland.heliumcomedy.com/events/137237",
-        "500 Server Error: Internal Server Error for url: https://portland.heliumcomedy.com/shows/395316",
-        "500 Server Error: Internal Server Error for url: https://portland.heliumcomedy.com/events/147193",
-        "500 Server Error: Internal Server Error for url: https://portland.heliumcomedy.com/shows/395784"
-      ]
+      "errors": []
     },
     {
       "source": "Portland Art Museum",

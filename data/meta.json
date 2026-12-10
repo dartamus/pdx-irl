@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-09T00:08:37.134594+00:00",
-  "eventCount": 386,
-  "rawFound": 288,
+  "updatedAt": "2026-12-10T04:13:45.849616+00:00",
+  "eventCount": 404,
+  "rawFound": 307,
   "duplicatesWithinFresh": 0,
   "sources": [
     {
@@ -24,16 +24,12 @@
     },
     {
       "source": "Portland Events",
-      "found": 40,
+      "found": 49,
       "ok": true,
       "candidatePages": 14,
       "pagesChecked": 14,
       "rejectedNoDirectLink": 0,
-      "errors": [
-        "404 Client Error: Not Found for url: https://portlandevents.org/tickets/glenn-miller-orchestra-in-the-christma",
-        "404 Client Error: Not Found for url: https://portlandevents.org/tickets/born-of-osiris-and-miss-may-i-portland",
-        "404 Client Error: Not Found for url: https://portlandevents.org/tickets/strawberry-guy-portland-tuesday-decemb"
-      ]
+      "errors": []
     },
     {
       "source": "PDX Pipeline",
@@ -132,7 +128,7 @@
     },
     {
       "source": "Meetup Portland Singles",
-      "found": 29,
+      "found": 32,
       "ok": true,
       "candidatePages": 14,
       "pagesChecked": 14,
@@ -150,7 +146,7 @@
     },
     {
       "source": "Helium Comedy Portland",
-      "found": 178,
+      "found": 185,
       "ok": true,
       "candidatePages": 14,
       "pagesChecked": 14,

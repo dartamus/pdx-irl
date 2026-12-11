@@ -825,6 +825,26 @@
     "description": "Jourdain Fisher is a New York based comedian, actor, writer and content creator, who was born and raised in North Carolina. He started doing standup comedy at the age of 17 to avoid working for his family's funeral home. Jourdain has been a part of various fes"
   },
   {
+    "id": "breakfast-at-new-deal-cafe-20261211",
+    "title": "Breakfast at New Deal Cafe",
+    "date": "2026-12-11",
+    "time": "6:00 PM",
+    "venue": "Portland",
+    "category": "Other",
+    "categories": [
+      "Other"
+    ],
+    "adult": false,
+    "tags": [
+      "Other"
+    ],
+    "event_url": "https://www.meetup.com/60-social-meetup-group/events/317490632/",
+    "ticket_url": "",
+    "source": "Meetup Portland Singles",
+    "source_url": "https://www.meetup.com/find/?keywords=singles&location=us--or--portland",
+    "description": ""
+  },
+  {
     "id": "meetsies-singles-social-light-up-the-night-dance-party-20261211",
     "title": "Meetsies Singles Social:  Light Up The Night Dance Party",
     "date": "2026-12-11",
@@ -1678,13 +1698,13 @@
     "venue": "Hawthorne Theatre",
     "category": "Music",
     "categories": [
-      "Music",
-      "Art"
+      "Art",
+      "Music"
     ],
     "adult": false,
     "tags": [
-      "Music",
-      "Art"
+      "Art",
+      "Music"
     ],
     "event_url": "",
     "ticket_url": "https://portlandevents.org/tickets/eyes-set-to-kill-portland-hawthorne-theatre-saturday-december-12-2026-7-00-pm/",
@@ -1701,14 +1721,14 @@
     "category": "Art",
     "categories": [
       "Art",
-      "Sports",
-      "Outdoors"
+      "Outdoors",
+      "Sports"
     ],
     "adult": false,
     "tags": [
       "Art",
-      "Sports",
-      "Outdoors"
+      "Outdoors",
+      "Sports"
     ],
     "event_url": "",
     "ticket_url": "https://portlandevents.org/tickets/portland-trail-blazers-vs-atlanta-hawks-portland-moda-center-at-the-rose-quarter-saturday-december-12-2026-7-00-pm/",
@@ -3997,14 +4017,14 @@
     "venue": "Portland",
     "category": "Singles",
     "categories": [
+      "Art",
       "Singles",
-      "Social",
-      "Art"
+      "Social"
     ],
     "adult": false,
     "tags": [
-      "Singles",
       "Art",
+      "Singles",
       "Social"
     ],
     "event_url": "https://www.meetup.com/conscious-women-manifesting-abundance-portland/events/317745249/",
@@ -4047,14 +4067,14 @@
     "venue": "Clinton Street Theater",
     "category": "Music",
     "categories": [
-      "Music",
       "Art",
+      "Music",
       "Nightlife"
     ],
     "adult": false,
     "tags": [
-      "Music",
       "Art",
+      "Music",
       "Nightlife"
     ],
     "event_url": "https://www.funpdx.com/e/the-rocky-horror-picture-show-with-the-clinton-street-clinton-street-theater-2026-12-19/",
@@ -4137,17 +4157,17 @@
     "venue": "Portland",
     "category": "Singles",
     "categories": [
+      "Art",
       "Singles",
       "Social",
-      "Art",
       "Sports"
     ],
     "adult": false,
     "tags": [
-      "Singles",
       "Art",
-      "Sports",
-      "Social"
+      "Singles",
+      "Social",
+      "Sports"
     ],
     "event_url": "https://www.meetup.com/conscious-women-manifesting-abundance-portland/events/317745249/",
     "ticket_url": "",
@@ -9585,19 +9605,19 @@
     "venue": "Helium Comedy Club",
     "category": "Music",
     "categories": [
-      "Music",
-      "Sports",
       "Comedy",
       "Food + Drink",
-      "Nightlife"
+      "Music",
+      "Nightlife",
+      "Sports"
     ],
     "adult": false,
     "tags": [
-      "Music",
-      "Sports",
       "Comedy",
       "Food + Drink",
-      "Nightlife"
+      "Music",
+      "Nightlife",
+      "Sports"
     ],
     "event_url": "https://portland.heliumcomedy.com/shows/389948",
     "ticket_url": "",
@@ -9639,19 +9659,19 @@
     "venue": "Helium Comedy Club",
     "category": "Music",
     "categories": [
-      "Music",
-      "Sports",
       "Comedy",
       "Food + Drink",
-      "Nightlife"
+      "Music",
+      "Nightlife",
+      "Sports"
     ],
     "adult": false,
     "tags": [
-      "Music",
-      "Sports",
       "Comedy",
       "Food + Drink",
-      "Nightlife"
+      "Music",
+      "Nightlife",
+      "Sports"
     ],
     "event_url": "https://portland.heliumcomedy.com/shows/389947",
     "ticket_url": "",
@@ -9693,19 +9713,19 @@
     "venue": "Helium Comedy Club",
     "category": "Music",
     "categories": [
-      "Music",
-      "Sports",
       "Comedy",
       "Food + Drink",
-      "Nightlife"
+      "Music",
+      "Nightlife",
+      "Sports"
     ],
     "adult": false,
     "tags": [
-      "Music",
-      "Sports",
       "Comedy",
       "Food + Drink",
-      "Nightlife"
+      "Music",
+      "Nightlife",
+      "Sports"
     ],
     "event_url": "https://portland.heliumcomedy.com/shows/389951",
     "ticket_url": "",

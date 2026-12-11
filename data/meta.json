@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-11T06:38:51.328529+00:00",
-  "eventCount": 417,
-  "rawFound": 349,
-  "duplicatesWithinFresh": 13,
+  "updatedAt": "2026-12-11T11:34:56.622455+00:00",
+  "eventCount": 418,
+  "rawFound": 308,
+  "duplicatesWithinFresh": 0,
   "sources": [
     {
       "source": "Travel Portland",
@@ -116,21 +116,15 @@
     },
     {
       "source": "Eventbrite Portland Singles",
-      "found": 21,
-      "ok": true,
-      "candidatePages": 18,
-      "pagesChecked": 18,
-      "rejectedNoDirectLink": 0,
-      "errors": []
+      "found": 0,
+      "ok": false,
+      "error": "405 Client Error: Not Allowed for url: https://www.eventbrite.com/d/or--portland/singles-events/"
     },
     {
       "source": "Eventbrite Portland Speed Dating",
-      "found": 20,
-      "ok": true,
-      "candidatePages": 18,
-      "pagesChecked": 18,
-      "rejectedNoDirectLink": 0,
-      "errors": []
+      "found": 0,
+      "ok": false,
+      "error": "405 Client Error: Not Allowed for url: https://www.eventbrite.com/d/or--portland/speed-dating/"
     },
     {
       "source": "Meetup Portland Singles",
@@ -172,7 +166,9 @@
       "candidatePages": 14,
       "pagesChecked": 14,
       "rejectedNoDirectLink": 0,
-      "errors": []
+      "errors": [
+        "403 Client Error: Forbidden for url: https://portland5.evenue.net/events/DELA"
+      ]
     }
   ]
 }

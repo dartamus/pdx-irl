@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-11T11:34:56.622455+00:00",
-  "eventCount": 418,
-  "rawFound": 308,
-  "duplicatesWithinFresh": 0,
+  "updatedAt": "2026-12-12T06:36:07.230616+00:00",
+  "eventCount": 424,
+  "rawFound": 334,
+  "duplicatesWithinFresh": 16,
   "sources": [
     {
       "source": "Travel Portland",
@@ -24,7 +24,7 @@
     },
     {
       "source": "Portland Events",
-      "found": 54,
+      "found": 40,
       "ok": true,
       "candidatePages": 14,
       "pagesChecked": 14,
@@ -98,12 +98,17 @@
     },
     {
       "source": "Crystal Ballroom",
-      "found": 7,
+      "found": 3,
       "ok": true,
       "candidatePages": 14,
       "pagesChecked": 14,
       "rejectedNoDirectLink": 0,
-      "errors": []
+      "errors": [
+        "HTTPSConnectionPool(host='www.crystalballroompdx.com', port=443): Read timed out. (read timeout=12)",
+        "HTTPSConnectionPool(host='www.crystalballroompdx.com', port=443): Read timed out. (read timeout=12)",
+        "HTTPSConnectionPool(host='www.crystalballroompdx.com', port=443): Read timed out. (read timeout=12)",
+        "HTTPSConnectionPool(host='www.crystalballroompdx.com', port=443): Read timed out. (read timeout=12)"
+      ]
     },
     {
       "source": "45 East",
@@ -116,15 +121,21 @@
     },
     {
       "source": "Eventbrite Portland Singles",
-      "found": 0,
-      "ok": false,
-      "error": "405 Client Error: Not Allowed for url: https://www.eventbrite.com/d/or--portland/singles-events/"
+      "found": 20,
+      "ok": true,
+      "candidatePages": 18,
+      "pagesChecked": 18,
+      "rejectedNoDirectLink": 0,
+      "errors": []
     },
     {
       "source": "Eventbrite Portland Speed Dating",
-      "found": 0,
-      "ok": false,
-      "error": "405 Client Error: Not Allowed for url: https://www.eventbrite.com/d/or--portland/speed-dating/"
+      "found": 20,
+      "ok": true,
+      "candidatePages": 18,
+      "pagesChecked": 18,
+      "rejectedNoDirectLink": 0,
+      "errors": []
     },
     {
       "source": "Meetup Portland Singles",
@@ -146,7 +157,7 @@
     },
     {
       "source": "Helium Comedy Portland",
-      "found": 183,
+      "found": 187,
       "ok": true,
       "candidatePages": 13,
       "pagesChecked": 13,

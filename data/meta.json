@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-14T04:25:47.740582+00:00",
-  "eventCount": 393,
-  "rawFound": 297,
+  "updatedAt": "2026-12-15T10:52:05.585487+00:00",
+  "eventCount": 376,
+  "rawFound": 295,
   "duplicatesWithinFresh": 0,
   "sources": [
     {
@@ -24,7 +24,7 @@
     },
     {
       "source": "Portland Events",
-      "found": 43,
+      "found": 42,
       "ok": true,
       "candidatePages": 14,
       "pagesChecked": 14,
@@ -146,7 +146,7 @@
     },
     {
       "source": "Helium Comedy Portland",
-      "found": 183,
+      "found": 182,
       "ok": true,
       "candidatePages": 13,
       "pagesChecked": 13,

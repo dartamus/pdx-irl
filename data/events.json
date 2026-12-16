@@ -1,336 +1,5 @@
 [
   {
-    "id": "amble-ramble-at-laurelhurst-park-20261214",
-    "title": "Amble & Ramble at Laurelhurst Park",
-    "date": "2026-12-14",
-    "time": "12:00 AM",
-    "venue": "Laurelhurst Park Comfort Station",
-    "category": "Social",
-    "categories": [
-      "Outdoors",
-      "Social"
-    ],
-    "adult": false,
-    "tags": [
-      "Outdoors",
-      "Social"
-    ],
-    "event_url": "https://www.meetup.com/portland-amble-ramble/events/316897897/",
-    "ticket_url": "",
-    "source": "Meetup Portland Singles",
-    "source_url": "https://www.meetup.com/find/?keywords=singles&location=us--or--portland",
-    "description": "Ah, to be in the trees at Laurelhurst Park, a true gem in the Portland parks collection! I get restless and overstimulated in bars and indoor event venues—I'd much rather be in nature! Let’s take our conversation for a walk outdoors. **Amble & Ramble builds au"
-  },
-  {
-    "id": "special-event-dave-attell-20261214",
-    "title": "Special Event: Dave Attell",
-    "date": "2026-12-14",
-    "time": "3:00 AM",
-    "venue": "Helium Comedy Club",
-    "category": "Music",
-    "categories": [
-      "Art",
-      "Comedy",
-      "Food + Drink",
-      "Music",
-      "Nightlife"
-    ],
-    "adult": false,
-    "tags": [
-      "Art",
-      "Comedy",
-      "Food + Drink",
-      "Music",
-      "Nightlife"
-    ],
-    "event_url": "https://portland.heliumcomedy.com/shows/382249",
-    "ticket_url": "",
-    "source": "Helium Comedy Portland",
-    "source_url": "https://portland.heliumcomedy.com/",
-    "description": "Dave Attell is one of the most influential and flat-out funniest stand-ups alive, and 2024 proved it yet again. His new Netflix special, HOT CROSS BUNS, premiered in March to huge numbers and rave reviews, reminding everyone why he’s a comedian’s comedian and "
-  },
-  {
-    "id": "sunday-night-open-mic-at-laurelthirst-20261214",
-    "title": "Sunday Night Open Mic at LaurelThirst",
-    "date": "2026-12-14",
-    "time": "4:00 AM",
-    "venue": "LaurelThirst Public House",
-    "category": "Music",
-    "categories": [
-      "Music",
-      "Outdoors",
-      "Sports"
-    ],
-    "adult": false,
-    "tags": [
-      "Music",
-      "Outdoors",
-      "Sports"
-    ],
-    "event_url": "https://www.funpdx.com/e/sunday-night-open-mic-at-laurelthirst-laurelthirst-public-house-2026-12-13/",
-    "ticket_url": "",
-    "source": "FunPDX Meet People",
-    "source_url": "https://www.funpdx.com/meet-people-portland",
-    "description": "A Portland songwriter institution: sign up at 8pm, music runs 9 to 11:30pm at this NE Glisan roadhouse. Famously supportive room for first-timers and regulars alike. Free.",
-    "endDate": "2026-12-14"
-  },
-  {
-    "id": "church-of-hive-20261214",
-    "title": "Church of Hive",
-    "date": "2026-12-14",
-    "time": "5:00 AM",
-    "venue": "Star Theater",
-    "category": "Art",
-    "categories": [
-      "Art",
-      "Nightlife"
-    ],
-    "adult": false,
-    "tags": [
-      "Art",
-      "Nightlife"
-    ],
-    "event_url": "https://www.funpdx.com/e/church-of-hive-star-theater-2026-12-13/",
-    "ticket_url": "https://www.ticketweb.com/event/church-of-hive-star-theater-tickets/14971853",
-    "source": "FunPDX Meet People",
-    "source_url": "https://www.funpdx.com/meet-people-portland",
-    "description": "CHURCH OF HIVE gothic - industrial - darkwave - dance party OWEN 9pm : $5 : 21+"
-  },
-  {
-    "id": "drag-aoke-at-suki-s-bar-20261214",
-    "title": "Drag-aoke at Suki's Bar",
-    "date": "2026-12-14",
-    "time": "5:00 AM",
-    "venue": "Suki's Bar",
-    "category": "Music",
-    "categories": [
-      "Art",
-      "Music",
-      "Nightlife"
-    ],
-    "adult": false,
-    "tags": [
-      "Art",
-      "Music",
-      "Nightlife"
-    ],
-    "event_url": "https://www.funpdx.com/e/drag-aoke-at-sukis-bar-2026-12-13/",
-    "ticket_url": "",
-    "source": "FunPDX Meet People",
-    "source_url": "https://www.funpdx.com/meet-people-portland",
-    "description": "Suki's beloved karaoke night gets a drag twist every Sunday at the Hawthorne location â sing your heart out alongside the house queens. 21+.",
-    "endDate": "2026-12-14"
-  },
-  {
-    "id": "stripparaoke-at-devils-point-20261214",
-    "title": "Stripparaoke at Devils Point",
-    "date": "2026-12-14",
-    "time": "5:00 AM",
-    "venue": "Devils Point",
-    "category": "Music",
-    "categories": [
-      "Art",
-      "Music",
-      "Nightlife",
-      "Outdoors",
-      "Sports"
-    ],
-    "adult": false,
-    "tags": [
-      "Art",
-      "Music",
-      "Nightlife",
-      "Outdoors",
-      "Sports"
-    ],
-    "event_url": "https://www.funpdx.com/e/stripparaoke-at-devils-point-2026-12-13/",
-    "ticket_url": "",
-    "source": "FunPDX Meet People",
-    "source_url": "https://www.funpdx.com/meet-people-portland",
-    "description": "The only-in-Portland original: karaoke shared with the stage's dancers, running since 2005 at this Foster-Powell punk dive/strip club. $5 cover. 21+.",
-    "endDate": "2026-12-14"
-  },
-  {
-    "id": "sinferno-cabaret-20261214",
-    "title": "Sinferno Cabaret",
-    "date": "2026-12-14",
-    "time": "6:00 AM",
-    "venue": "Dante's",
-    "category": "Music",
-    "categories": [
-      "Art",
-      "Music",
-      "Nightlife",
-      "Outdoors",
-      "Sports"
-    ],
-    "adult": false,
-    "tags": [
-      "Art",
-      "Music",
-      "Nightlife",
-      "Outdoors",
-      "Sports"
-    ],
-    "event_url": "https://www.funpdx.com/e/sinferno-cabaret-dantes-2026-12-13/",
-    "ticket_url": "https://www.ticketweb.com/event/sinferno-cabaret-dantes-tickets/14230904",
-    "source": "FunPDX Meet People",
-    "source_url": "https://www.funpdx.com/meet-people-portland",
-    "description": "Voted by BURLESQUE MAGAZINE as one of the Top 10 Burlesque shows in the USA! A sinful circus of burlesque, fire-dancing, DJs & debauchery. Every Sunday night for 20 years...the longest-running weekly cabaret show on the west coast! SEATING IS LIMITED and is fi"
-  },
-  {
-    "id": "a-date-for-the-holidays-singles-soir-e-20261214",
-    "title": "A Date for the Holidays - Singles Soirée",
-    "date": "2026-12-14",
-    "time": "6:00 PM",
-    "venue": "5003 North Lombard Street",
-    "category": "Singles",
-    "categories": [
-      "Singles",
-      "Social"
-    ],
-    "adult": false,
-    "tags": [
-      "Singles",
-      "Social"
-    ],
-    "event_url": "https://www.meetup.com/singles-soirees-socials-wa-or/events/317715933/",
-    "ticket_url": "",
-    "source": "Meetup Portland Singles",
-    "source_url": "https://www.meetup.com/find/?keywords=singles&location=us--or--portland",
-    "description": "Hello, fabulous singles! I'm delighted to invite you to an elegant holiday soirée where we can get to know one another, expand our social circles, and cele"
-  },
-  {
-    "id": "only-male-tickets-left-12-14-singles-speed-dating-sherwood-ages-45-55-20261214",
-    "title": "*ONLY MALE TICKETS LEFT!* 12/14 Singles Speed Dating Sherwood!  (Ages 45-55)",
-    "date": "2026-12-14",
-    "time": "6:30 PM",
-    "venue": "503uncorked",
-    "category": "Singles",
-    "categories": [
-      "Singles",
-      "Social",
-      "Sports"
-    ],
-    "adult": false,
-    "tags": [
-      "Singles",
-      "Social",
-      "Sports"
-    ],
-    "event_url": "https://www.meetup.com/epiphany-match-pdx-singles-events/events/317472322/",
-    "ticket_url": "",
-    "source": "Meetup Portland Singles",
-    "source_url": "https://www.meetup.com/find/?keywords=singles&location=us--or--portland",
-    "description": "This event is for singles ages 45-55. To create the best possible matches and experience for everyone attending, registrations are limited to this age rang"
-  },
-  {
-    "id": "before-you-say-i-do-your-spiritual-gps-to-mr-mrs-20261214",
-    "title": "Before You Say I Do, \"Your Spiritual GPS to Mr. & Mrs.\"",
-    "date": "2026-12-14",
-    "time": "6:30 PM",
-    "venue": "Portland",
-    "category": "Art",
-    "categories": [
-      "Art"
-    ],
-    "adult": false,
-    "tags": [
-      "Art"
-    ],
-    "event_url": "https://www.eventbrite.com/e/before-you-say-i-do-your-spiritual-gps-to-mr-mrs-tickets-2004855332268",
-    "ticket_url": "https://www.eventbrite.com/e/before-you-say-i-do-your-spiritual-gps-to-mr-mrs-tickets-2004855332268",
-    "source": "Eventbrite Portland Singles",
-    "source_url": "https://www.eventbrite.com/d/or--portland/singles-events/",
-    "description": "Prepare for a lasting, God-centered marriage through biblical guidance, stronger communication, compatibility, and relationship wisdom."
-  },
-  {
-    "id": "foodies-new-friends-beaverton-giving-back-edition-20261214",
-    "title": "Foodies + New Friends: Beaverton | Giving Back Edition",
-    "date": "2026-12-14",
-    "time": "7:00 PM",
-    "venue": "Flora",
-    "category": "Food + Drink",
-    "categories": [
-      "Food + Drink"
-    ],
-    "adult": false,
-    "tags": [
-      "Food + Drink"
-    ],
-    "event_url": "https://www.funpdx.com/e/foodies-new-friends-beaverton-giving-back-edition-flora-2026-12-14/",
-    "ticket_url": "",
-    "source": "FunPDX Meet People",
-    "source_url": "https://www.funpdx.com/meet-people-portland",
-    "description": "Life can get lonely, especially when youâre always working. Make new friends, support a local business, and give back!"
-  },
-  {
-    "id": "graham-hunt-9million-20261214",
-    "title": "Graham Hunt & 9Million",
-    "date": "2026-12-14",
-    "time": "8:00 PM",
-    "venue": "Polaris Hall",
-    "category": "Music",
-    "categories": [
-      "Music"
-    ],
-    "adult": false,
-    "tags": [
-      "Music"
-    ],
-    "event_url": "",
-    "ticket_url": "https://portlandevents.org/tickets/graham-hunt-and-9million-portland-polaris-hall-monday-december-14-2026-8-00-pm/",
-    "source": "Portland Events",
-    "source_url": "https://portlandevents.org/calendar/",
-    "description": "Concert: Graham Hunt & 9Million at Polaris Hall in Portland, OR on Mon, December 14, 2026 at 8:00 PM."
-  },
-  {
-    "id": "12-14-26-speed-dating-sherwood-ages-45-55-20261214",
-    "title": "12/14/26 Speed Dating Sherwood (Ages 45-55)",
-    "date": "2026-12-14",
-    "time": "See event",
-    "venue": "503 Uncorked",
-    "category": "Singles",
-    "categories": [
-      "Singles",
-      "Social",
-      "Sports"
-    ],
-    "adult": false,
-    "tags": [
-      "Singles",
-      "Social",
-      "Sports"
-    ],
-    "event_url": "https://www.eventbrite.com/e/121426-speed-dating-sherwood-ages-45-55-tickets-2004967062456",
-    "ticket_url": "",
-    "source": "Eventbrite Portland Speed Dating",
-    "source_url": "https://www.eventbrite.com/d/or--portland/speed-dating/",
-    "description": "Speed Dating for singles 45-55! Fun, laughter & meaningful connections in a warm, welcoming space. Hosted by Epiphany Match—save your spot!",
-    "endDate": "2026-12-14"
-  },
-  {
-    "id": "skip-the-small-talk-night-at-migration-brewing-glisan-20261214",
-    "title": "Skip the Small Talk Night at Migration Brewing - Glisan",
-    "date": "2026-12-14",
-    "time": "See event",
-    "venue": "Migration Brewing - Glisan",
-    "category": "Outdoors",
-    "categories": [
-      "Outdoors"
-    ],
-    "adult": false,
-    "tags": [
-      "Outdoors"
-    ],
-    "event_url": "https://www.eventbrite.com/e/skip-the-small-talk-night-at-migration-brewing-glisan-tickets-2005099103394",
-    "ticket_url": "",
-    "source": "Eventbrite Portland Speed Dating",
-    "source_url": "https://www.eventbrite.com/d/or--portland/speed-dating/",
-    "description": "Meaningful conversations with strangers that don't leave you drained. We use question prompts to spark unique convos.",
-    "endDate": "2026-12-14"
-  },
-  {
     "id": "beaverton-bike-happy-hour-20261215",
     "title": "Beaverton Bike Happy Hour",
     "date": "2026-12-15",
@@ -1920,6 +1589,50 @@
     "description": "Comedy show: Timmy No Brakes at Helium Comedy Club - Portland in Portland, OR on Fri, December 18, 2026 at 7:00 PM."
   },
   {
+    "id": "aaron-meyer-20261218",
+    "title": "Aaron Meyer",
+    "date": "2026-12-18",
+    "time": "7:30 PM",
+    "venue": "Patricia Reser Center for the Arts",
+    "category": "Music",
+    "categories": [
+      "Music",
+      "Art"
+    ],
+    "adult": false,
+    "tags": [
+      "Music",
+      "Art"
+    ],
+    "event_url": "",
+    "ticket_url": "https://portlandevents.org/tickets/aaron-meyer-beaverton-patricia-reser-center-for-the-arts-friday-december-18-2026-7-30-pm/",
+    "source": "Portland Events",
+    "source_url": "https://portlandevents.org/calendar/",
+    "description": "Concert: Aaron Meyer at Patricia Reser Center for the Arts in Beaverton, OR on Fri, December 18, 2026 at 7:30 PM."
+  },
+  {
+    "id": "eddie-pepitone-20261218",
+    "title": "Eddie Pepitone",
+    "date": "2026-12-18",
+    "time": "7:30 PM",
+    "venue": "Neon Room at Helium Comedy Club - Portland",
+    "category": "Comedy",
+    "categories": [
+      "Comedy",
+      "Nightlife"
+    ],
+    "adult": false,
+    "tags": [
+      "Comedy",
+      "Nightlife"
+    ],
+    "event_url": "",
+    "ticket_url": "https://portlandevents.org/tickets/eddie-pepitone-portland-neon-room-at-helium-comedy-club-portland-friday-december-18-2026-7-30-pm/",
+    "source": "Portland Events",
+    "source_url": "https://portlandevents.org/calendar/",
+    "description": "Comedy show: Eddie Pepitone at Neon Room at Helium Comedy Club - Portland in Portland, OR on Fri, December 18, 2026 at 7:30 PM."
+  },
+  {
     "id": "little-shop-of-horrors-20261218",
     "title": "Little Shop of Horrors",
     "date": "2026-12-18",
@@ -1938,6 +1651,88 @@
     "source": "Portland Events",
     "source_url": "https://portlandevents.org/calendar/",
     "description": "Show: Little Shop of Horrors at Main Stage At Portland Center Stage in Portland, OR on Fri, December 18, 2026 at 7:30 PM."
+  },
+  {
+    "id": "mohanad-elshieky-20261218",
+    "title": "Mohanad Elshieky",
+    "date": "2026-12-18",
+    "time": "8:00 PM",
+    "venue": "Revolution Hall - Portland",
+    "category": "Comedy",
+    "categories": [
+      "Comedy"
+    ],
+    "adult": false,
+    "tags": [
+      "Comedy"
+    ],
+    "event_url": "",
+    "ticket_url": "https://portlandevents.org/tickets/mohanad-elshieky-portland-friday-december-18-2026-800-pm/",
+    "source": "Portland Events",
+    "source_url": "https://portlandevents.org/calendar/",
+    "description": "Comedy show: Mohanad Elshieky at Revolution Hall - Portland in Portland, OR on Fri, December 18, 2026 at 8:00 PM."
+  },
+  {
+    "id": "nasalrod-20261218",
+    "title": "Nasalrod",
+    "date": "2026-12-18",
+    "time": "8:00 PM",
+    "venue": "Mississippi Studios",
+    "category": "Music",
+    "categories": [
+      "Music"
+    ],
+    "adult": false,
+    "tags": [
+      "Music"
+    ],
+    "event_url": "",
+    "ticket_url": "https://portlandevents.org/tickets/nasalrod-portland-mississippi-studios-friday-december-18-2026-8-00-pm/",
+    "source": "Portland Events",
+    "source_url": "https://portlandevents.org/calendar/",
+    "description": "Concert: Nasalrod at Mississippi Studios in Portland, OR on Fri, December 18, 2026 at 8:00 PM."
+  },
+  {
+    "id": "the-prixies-20261218",
+    "title": "The Prixies",
+    "date": "2026-12-18",
+    "time": "8:30 PM",
+    "venue": "Dante's Caffe Italiano",
+    "category": "Music",
+    "categories": [
+      "Music"
+    ],
+    "adult": false,
+    "tags": [
+      "Music"
+    ],
+    "event_url": "",
+    "ticket_url": "https://portlandevents.org/tickets/the-prixies-portland-dantes-caffe-italiano-friday-december-18-2026-8-30-pm/",
+    "source": "Portland Events",
+    "source_url": "https://portlandevents.org/calendar/",
+    "description": "Concert: The Prixies at Dante's Caffe Italiano in Portland, OR on Fri, December 18, 2026 at 8:30 PM."
+  },
+  {
+    "id": "taylor-fest-20261218",
+    "title": "Taylor Fest",
+    "date": "2026-12-18",
+    "time": "9:00 PM",
+    "venue": "Hawthorne Theatre",
+    "category": "Music",
+    "categories": [
+      "Music",
+      "Art"
+    ],
+    "adult": false,
+    "tags": [
+      "Music",
+      "Art"
+    ],
+    "event_url": "",
+    "ticket_url": "https://portlandevents.org/tickets/taylor-fest-portland-hawthorne-theatre-friday-december-18-2026-9-00-pm/",
+    "source": "Portland Events",
+    "source_url": "https://portlandevents.org/calendar/",
+    "description": "Concert: Taylor Fest at Hawthorne Theatre in Portland, OR on Fri, December 18, 2026 at 9:00 PM."
   },
   {
     "id": "a-date-for-the-holidays-singles-soir-e-20261218",
@@ -2893,6 +2688,26 @@
     "description": "This event is for singles ages 55-65. To create the best possible matches and experience for everyone attending, registrations are limited to this age rang"
   },
   {
+    "id": "foodies-new-friends-beaverton-giving-back-edition-20261221",
+    "title": "Foodies + New Friends: Beaverton | Giving Back Edition",
+    "date": "2026-12-21",
+    "time": "7:00 PM",
+    "venue": "Flora",
+    "category": "Food + Drink",
+    "categories": [
+      "Food + Drink"
+    ],
+    "adult": false,
+    "tags": [
+      "Food + Drink"
+    ],
+    "event_url": "https://www.funpdx.com/e/foodies-new-friends-beaverton-giving-back-edition-flora-2026-12-21/",
+    "ticket_url": "",
+    "source": "FunPDX Meet People",
+    "source_url": "https://www.funpdx.com/meet-people-portland",
+    "description": "Life can get lonely, especially when youâre always working. Make new friends, support a local business, and give back!"
+  },
+  {
     "id": "12-21-26-speed-dating-sherwood-ages-55-65-20261221",
     "title": "12/21/26 Speed Dating Sherwood (Ages 55-65)",
     "date": "2026-12-21",
@@ -3288,18 +3103,18 @@
     "venue": "Salmon Street Springs",
     "category": "Social",
     "categories": [
-      "Social",
       "Art",
-      "Sports",
       "Outdoors",
+      "Social",
+      "Sports",
       "Weird"
     ],
     "adult": false,
     "tags": [
-      "Social",
       "Art",
-      "Sports",
       "Outdoors",
+      "Social",
+      "Sports",
       "Weird"
     ],
     "event_url": "https://www.funpdx.com/e/thursday-night-ride-salmon-street-springs-2026-12-24/",
@@ -3307,6 +3122,58 @@
     "source": "FunPDX Meet People",
     "source_url": "https://www.funpdx.com/meet-people-portland",
     "description": "Thursday Night Ride is Portlandâs longest-running weekly social ride, rolling out from Salmon Street Springs every Thursday night since 2015! Routes and ride leaders change weekly, but expect an energetic, party-paced social ride with warmth and weirdness fr"
+  },
+  {
+    "id": "free-trivia-fridays-at-wonderwood-springs-20261226",
+    "title": "Free Trivia Fridays at Wonderwood Springs",
+    "date": "2026-12-26",
+    "time": "2:00 AM",
+    "venue": "Wonderwood Springs",
+    "category": "Social",
+    "categories": [
+      "Social",
+      "Art"
+    ],
+    "adult": false,
+    "tags": [
+      "Social",
+      "Art"
+    ],
+    "event_url": "https://www.funpdx.com/e/free-trivia-fridays-at-wonderwood-springs-2026-12-25/",
+    "ticket_url": "",
+    "source": "FunPDX Meet People",
+    "source_url": "https://www.funpdx.com/meet-people-portland",
+    "description": "Old-school pen-and-paper trivia every Friday at Wonderwood Springs, the fantasy-themed cartoon tavern in St. Johns. Four rounds, prizes for the top 3 teams, always free.",
+    "endDate": "2026-12-26"
+  },
+  {
+    "id": "stripparaoke-at-devils-point-20261226",
+    "title": "Stripparaoke at Devils Point",
+    "date": "2026-12-26",
+    "time": "5:00 AM",
+    "venue": "Devils Point",
+    "category": "Music",
+    "categories": [
+      "Music",
+      "Art",
+      "Sports",
+      "Nightlife",
+      "Outdoors"
+    ],
+    "adult": false,
+    "tags": [
+      "Music",
+      "Art",
+      "Sports",
+      "Nightlife",
+      "Outdoors"
+    ],
+    "event_url": "https://www.funpdx.com/e/stripparaoke-at-devils-point-2026-12-25/",
+    "ticket_url": "",
+    "source": "FunPDX Meet People",
+    "source_url": "https://www.funpdx.com/meet-people-portland",
+    "description": "The only-in-Portland original: karaoke shared with the stage's dancers, running since 2005 at this Foster-Powell punk dive/strip club. $5 cover. 21+.",
+    "endDate": "2026-12-26"
   },
   {
     "id": "holidays-at-the-pittock-20261226",
@@ -3545,6 +3412,100 @@
     "description": "With a home base at the legendary Hollywood Improv and a coveted spot as a Paid Regular at The Comedy Store, Kelly has cemented her status as one of the best acts in the industry. This past year, Kelly featured for Anthony Jeselnik all over the globe, from Eur"
   },
   {
+    "id": "cribbage-lucky-lab-hawthorne-20261229",
+    "title": "Cribbage @ Lucky Lab Hawthorne!",
+    "date": "2026-12-29",
+    "time": "6:00 PM",
+    "venue": "Portland",
+    "category": "Other",
+    "categories": [
+      "Other"
+    ],
+    "adult": false,
+    "tags": [
+      "Other"
+    ],
+    "event_url": "https://www.meetup.com/40plus-singles-portland-vancouver/events/316397050/",
+    "ticket_url": "",
+    "source": "Meetup Portland Singles",
+    "source_url": "https://www.meetup.com/find/?keywords=singles&location=us--or--portland",
+    "description": ""
+  },
+  {
+    "id": "learn-grow-spc-book-club-20261229",
+    "title": "Learn & Grow: SPC Book Club!",
+    "date": "2026-12-29",
+    "time": "6:30 PM",
+    "venue": "Portland",
+    "category": "Singles",
+    "categories": [
+      "Singles",
+      "Social",
+      "Art",
+      "Nightlife"
+    ],
+    "adult": false,
+    "tags": [
+      "Social",
+      "Singles",
+      "Art",
+      "Nightlife"
+    ],
+    "event_url": "https://www.meetup.com/single-parents-collective/events/316789395/",
+    "ticket_url": "",
+    "source": "Meetup Portland Singles",
+    "source_url": "https://www.meetup.com/find/?keywords=singles&location=us--or--portland",
+    "description": "Our first SPC Book Club is officially happening! **Men, women, and all single parents are welcome.** No assigned reading this time — our first meetup is ab"
+  },
+  {
+    "id": "cribbage-lucky-lab-hawthorne-20261230",
+    "title": "Cribbage @ Lucky Lab Hawthorne!",
+    "date": "2026-12-30",
+    "time": "2:00 AM",
+    "venue": "Portland",
+    "category": "Other",
+    "categories": [
+      "Other"
+    ],
+    "adult": false,
+    "tags": [
+      "Other"
+    ],
+    "event_url": "https://www.meetup.com/40plus-singles-portland-vancouver/events/316397050/",
+    "ticket_url": "",
+    "source": "Meetup Portland Singles",
+    "source_url": "https://www.meetup.com/find/?keywords=singles&location=us--or--portland",
+    "description": ""
+  },
+  {
+    "id": "learn-grow-spc-book-club-20261230",
+    "title": "Learn & Grow: SPC Book Club!",
+    "date": "2026-12-30",
+    "time": "2:30 AM",
+    "venue": "Portland",
+    "category": "Singles",
+    "categories": [
+      "Singles",
+      "Social",
+      "Art",
+      "Sports",
+      "Nightlife"
+    ],
+    "adult": false,
+    "tags": [
+      "Social",
+      "Singles",
+      "Art",
+      "Sports",
+      "Nightlife"
+    ],
+    "event_url": "https://www.meetup.com/single-parents-collective/events/316789395/",
+    "ticket_url": "",
+    "source": "Meetup Portland Singles",
+    "source_url": "https://www.meetup.com/find/?keywords=singles&location=us--or--portland",
+    "description": "Our first SPC Book Club is officially happening! **Men, women, and all single parents are welcome.** No assigned reading this time — our first meetup is about meeting each other, swapping ideas, and choosing our very first book together. Bring a book (or a few"
+  },
+  {
     "id": "special-event-janine-harouni-20261230",
     "title": "Special Event: Janine Harouni",
     "date": "2026-12-30",
@@ -3666,14 +3627,14 @@
     "venue": "Rhinestone",
     "category": "Singles",
     "categories": [
+      "Art",
       "Singles",
-      "Social",
-      "Art"
+      "Social"
     ],
     "adult": false,
     "tags": [
-      "Singles",
       "Art",
+      "Singles",
       "Social"
     ],
     "event_url": "https://www.meetup.com/thursday-portland/events/317547492/",
@@ -3882,15 +3843,15 @@
     "venue": "Paymaster Lounge",
     "category": "Social",
     "categories": [
+      "Food + Drink",
       "Social",
-      "Sports",
-      "Food + Drink"
+      "Sports"
     ],
     "adult": false,
     "tags": [
+      "Food + Drink",
       "Social",
-      "Sports",
-      "Food + Drink"
+      "Sports"
     ],
     "event_url": "https://www.meetup.com/mixandminglepdx/events/317584865/",
     "ticket_url": "",
@@ -3982,19 +3943,19 @@
     "venue": "Rhinestone",
     "category": "Singles",
     "categories": [
+      "Art",
+      "Outdoors",
       "Singles",
       "Social",
-      "Art",
-      "Sports",
-      "Outdoors"
+      "Sports"
     ],
     "adult": false,
     "tags": [
-      "Singles",
       "Art",
-      "Sports",
       "Outdoors",
-      "Social"
+      "Singles",
+      "Social",
+      "Sports"
     ],
     "event_url": "https://www.meetup.com/thursday-portland/events/317547492/",
     "ticket_url": "",
@@ -4355,6 +4316,36 @@
     "description": "Jack Shaw is a comedian and actor who, since winning a golden ticket on Kill Tony, has been touring the country performing stand-up comedy at The Comedy Mothership, The Comedy Store, Bridgestone Arena, and many more. He has appeared in national commercials for"
   },
   {
+    "id": "the-neon-room-at-helium-martin-urbano-20270109",
+    "title": "The Neon Room at Helium: Martin Urbano",
+    "date": "2027-01-09",
+    "time": "3:30 AM",
+    "venue": "Helium Comedy Club",
+    "category": "Art",
+    "categories": [
+      "Art",
+      "Sports",
+      "Comedy",
+      "Food + Drink",
+      "Nightlife",
+      "Outdoors"
+    ],
+    "adult": false,
+    "tags": [
+      "Art",
+      "Sports",
+      "Comedy",
+      "Food + Drink",
+      "Nightlife",
+      "Outdoors"
+    ],
+    "event_url": "https://portland.heliumcomedy.com/shows/400441",
+    "ticket_url": "",
+    "source": "Helium Comedy Portland",
+    "source_url": "https://portland.heliumcomedy.com/",
+    "description": "Martin Urbano is a Mexican-American writer and stand-up comedian. He has written for THE TONIGHT SHOW WITH JIMMY FALLON, DANNY BROWN’S HOUSE (Viceland), and the NATIONAL LAMPOON COMEDY HOUR. His stand-up special, The Apology Comeback Tour—filmed in Austin, Tex"
+  },
+  {
     "id": "special-event-kennedy-20270110",
     "title": "Special Event: Kennedy",
     "date": "2027-01-10",
@@ -4437,6 +4428,36 @@
     "source": "Helium Comedy Portland",
     "source_url": "https://portland.heliumcomedy.com/",
     "description": "Jack Shaw is a comedian and actor who, since winning a golden ticket on Kill Tony, has been touring the country performing stand-up comedy at The Comedy Mothership, The Comedy Store, Bridgestone Arena, and many more. He has appeared in national commercials for"
+  },
+  {
+    "id": "the-neon-room-at-helium-martin-urbano-20270110",
+    "title": "The Neon Room at Helium: Martin Urbano",
+    "date": "2027-01-10",
+    "time": "3:30 AM",
+    "venue": "Helium Comedy Club",
+    "category": "Art",
+    "categories": [
+      "Art",
+      "Sports",
+      "Comedy",
+      "Food + Drink",
+      "Nightlife",
+      "Outdoors"
+    ],
+    "adult": false,
+    "tags": [
+      "Art",
+      "Sports",
+      "Comedy",
+      "Food + Drink",
+      "Nightlife",
+      "Outdoors"
+    ],
+    "event_url": "https://portland.heliumcomedy.com/shows/400444",
+    "ticket_url": "",
+    "source": "Helium Comedy Portland",
+    "source_url": "https://portland.heliumcomedy.com/",
+    "description": "Martin Urbano is a Mexican-American writer and stand-up comedian. He has written for THE TONIGHT SHOW WITH JIMMY FALLON, DANNY BROWN’S HOUSE (Viceland), and the NATIONAL LAMPOON COMEDY HOUR. His stand-up special, The Apology Comeback Tour—filmed in Austin, Tex"
   },
   {
     "id": "drag-brunch-bar-cala-sunday-january-10-20270110",
@@ -4546,6 +4567,36 @@
     "source": "Helium Comedy Portland",
     "source_url": "https://portland.heliumcomedy.com/",
     "description": "Jack Shaw is a comedian and actor who, since winning a golden ticket on Kill Tony, has been touring the country performing stand-up comedy at The Comedy Mothership, The Comedy Store, Bridgestone Arena, and many more. He has appeared in national commercials for"
+  },
+  {
+    "id": "the-neon-room-at-helium-martin-urbano-20270111",
+    "title": "The Neon Room at Helium: Martin Urbano",
+    "date": "2027-01-11",
+    "time": "3:30 AM",
+    "venue": "Helium Comedy Club",
+    "category": "Art",
+    "categories": [
+      "Art",
+      "Sports",
+      "Comedy",
+      "Food + Drink",
+      "Nightlife",
+      "Outdoors"
+    ],
+    "adult": false,
+    "tags": [
+      "Art",
+      "Sports",
+      "Comedy",
+      "Food + Drink",
+      "Nightlife",
+      "Outdoors"
+    ],
+    "event_url": "https://portland.heliumcomedy.com/shows/400443",
+    "ticket_url": "",
+    "source": "Helium Comedy Portland",
+    "source_url": "https://portland.heliumcomedy.com/",
+    "description": "Martin Urbano is a Mexican-American writer and stand-up comedian. He has written for THE TONIGHT SHOW WITH JIMMY FALLON, DANNY BROWN’S HOUSE (Viceland), and the NATIONAL LAMPOON COMEDY HOUR. His stand-up special, The Apology Comeback Tour—filmed in Austin, Tex"
   },
   {
     "id": "special-event-olga-namer-20270113",
@@ -4797,6 +4848,28 @@
     "description": "Cactus Tate is a fearless performer who tackles taboo topics with wit and charm, winning over audiences with her refreshing honesty and undeniable charisma. Known for her bold approach and unique perspective, she effortlessly navigates through sensitive subjec"
   },
   {
+    "id": "decadent-80s-dance-party-20270116",
+    "title": "Decadent 80s Dance Party",
+    "date": "2027-01-16",
+    "time": "8:00 PM",
+    "venue": "Portland",
+    "category": "Art",
+    "categories": [
+      "Art",
+      "Nightlife"
+    ],
+    "adult": false,
+    "tags": [
+      "Art",
+      "Nightlife"
+    ],
+    "event_url": "https://www.crystalballroompdx.com/events/281002-decadent-80s-dance-party/",
+    "ticket_url": "",
+    "source": "Crystal Ballroom",
+    "source_url": "https://www.crystalballroompdx.com/",
+    "description": "Saturday, January 16th at Crystal Ballroom in Portland, OR"
+  },
+  {
     "id": "sapphic-singles-in-beaverton-20270116",
     "title": "Sapphic Singles in Beaverton",
     "date": "2027-01-16",
@@ -4898,6 +4971,34 @@
     "source": "Helium Comedy Portland",
     "source_url": "https://portland.heliumcomedy.com/",
     "description": "Cactus Tate is a fearless performer who tackles taboo topics with wit and charm, winning over audiences with her refreshing honesty and undeniable charisma. Known for her bold approach and unique perspective, she effortlessly navigates through sensitive subjec"
+  },
+  {
+    "id": "special-event-hunger-games-drag-brunch-20270117",
+    "title": "Special Event: Hunger Games Drag Brunch",
+    "date": "2027-01-17",
+    "time": "8:00 PM",
+    "venue": "Helium Comedy Club",
+    "category": "Sports",
+    "categories": [
+      "Sports",
+      "Comedy",
+      "Food + Drink",
+      "Nightlife",
+      "Outdoors"
+    ],
+    "adult": false,
+    "tags": [
+      "Sports",
+      "Comedy",
+      "Food + Drink",
+      "Nightlife",
+      "Outdoors"
+    ],
+    "event_url": "https://portland.heliumcomedy.com/shows/400415",
+    "ticket_url": "",
+    "source": "Helium Comedy Portland",
+    "source_url": "https://portland.heliumcomedy.com/",
+    "description": "May the odds be ever in your favor! The arena is serving looks, drama, and fierce performances. Get ready for bold tributes, rebellious glamour, and a little Capitol-worthy mischief. Gather your allies and prepare for a drag brunch packed with fashion, fierce "
   },
   {
     "id": "1-17-27-speed-dating-karaoke-at-the-triple-nickel-pub-ages-30-50-20270117",
@@ -5141,6 +5242,36 @@
     "description": "Nate Jackson is one of the fastest-rising stars in comedy, with over 4.5 million TikTok followers and 700 million global views. Known for his viral content and electric stage presence, he’s currently selling out theaters across the U.S. and kicked off his BIG "
   },
   {
+    "id": "the-neon-room-at-helium-sureni-weerasekera-20270123",
+    "title": "The Neon Room at Helium: Sureni Weerasekera",
+    "date": "2027-01-23",
+    "time": "3:30 AM",
+    "venue": "Helium Comedy Club",
+    "category": "Art",
+    "categories": [
+      "Art",
+      "Sports",
+      "Comedy",
+      "Food + Drink",
+      "Nightlife",
+      "Outdoors"
+    ],
+    "adult": false,
+    "tags": [
+      "Art",
+      "Sports",
+      "Comedy",
+      "Food + Drink",
+      "Nightlife",
+      "Outdoors"
+    ],
+    "event_url": "https://portland.heliumcomedy.com/shows/400446",
+    "ticket_url": "",
+    "source": "Helium Comedy Portland",
+    "source_url": "https://portland.heliumcomedy.com/",
+    "description": "Sureni Weerasekera is a Sri Lankan-born, San Diego-raised, & New York-based stand-up comedian, actor, and writer. She was recently announced as a performer on 2024 Netflix is a Joke “Introducing…” showcase. She is known for her lighthearted, conversational ban"
+  },
+  {
     "id": "super-diamond-8211-the-neil-diamond-tribute-20270123",
     "title": "Super Diamond – The Neil Diamond Tribute",
     "date": "2027-01-23",
@@ -5246,6 +5377,36 @@
     "description": "Nate Jackson is one of the fastest-rising stars in comedy, with over 4.5 million TikTok followers and 700 million global views. Known for his viral content and electric stage presence, he’s currently selling out theaters across the U.S. and kicked off his BIG "
   },
   {
+    "id": "the-neon-room-at-helium-sureni-weerasekera-20270124",
+    "title": "The Neon Room at Helium: Sureni Weerasekera",
+    "date": "2027-01-24",
+    "time": "3:30 AM",
+    "venue": "Helium Comedy Club",
+    "category": "Art",
+    "categories": [
+      "Art",
+      "Sports",
+      "Comedy",
+      "Food + Drink",
+      "Nightlife",
+      "Outdoors"
+    ],
+    "adult": false,
+    "tags": [
+      "Art",
+      "Sports",
+      "Comedy",
+      "Food + Drink",
+      "Nightlife",
+      "Outdoors"
+    ],
+    "event_url": "https://portland.heliumcomedy.com/shows/400449",
+    "ticket_url": "",
+    "source": "Helium Comedy Portland",
+    "source_url": "https://portland.heliumcomedy.com/",
+    "description": "Sureni Weerasekera is a Sri Lankan-born, San Diego-raised, & New York-based stand-up comedian, actor, and writer. She was recently announced as a performer on 2024 Netflix is a Joke “Introducing…” showcase. She is known for her lighthearted, conversational ban"
+  },
+  {
     "id": "special-event-eric-eaton-20270125",
     "title": "Special Event: Eric Eaton",
     "date": "2027-01-25",
@@ -5272,6 +5433,36 @@
     "source": "Helium Comedy Portland",
     "source_url": "https://portland.heliumcomedy.com/",
     "description": "Eric Eaton has performed all over the United States and can be seen on the hit TV Show Masters of Illusion. Eric has won a Merlin Award (Oscars of Magic) for Outstanding Comedy and Magic. Eric has had the opportunity to amaze celebrities such as; George Lopez,"
+  },
+  {
+    "id": "the-neon-room-at-helium-sureni-weerasekera-20270125",
+    "title": "The Neon Room at Helium: Sureni Weerasekera",
+    "date": "2027-01-25",
+    "time": "3:30 AM",
+    "venue": "Helium Comedy Club",
+    "category": "Art",
+    "categories": [
+      "Art",
+      "Sports",
+      "Comedy",
+      "Food + Drink",
+      "Nightlife",
+      "Outdoors"
+    ],
+    "adult": false,
+    "tags": [
+      "Art",
+      "Sports",
+      "Comedy",
+      "Food + Drink",
+      "Nightlife",
+      "Outdoors"
+    ],
+    "event_url": "https://portland.heliumcomedy.com/shows/400447",
+    "ticket_url": "",
+    "source": "Helium Comedy Portland",
+    "source_url": "https://portland.heliumcomedy.com/",
+    "description": "Sureni Weerasekera is a Sri Lankan-born, San Diego-raised, & New York-based stand-up comedian, actor, and writer. She was recently announced as a performer on 2024 Netflix is a Joke “Introducing…” showcase. She is known for her lighthearted, conversational ban"
   },
   {
     "id": "special-event-nate-jackson-20270125",
@@ -6179,6 +6370,38 @@
     "source": "Helium Comedy Portland",
     "source_url": "https://portland.heliumcomedy.com/",
     "description": "Gareth Reynolds is an internationally touring stand-up comedian whose brilliantly clever quips perfectly offset Dave Anthony’s hilarious snark on their smash-hit podcast \"The Dollop.\" Gareth has written for \"Arrested Development,\" and previous to that he wrote"
+  },
+  {
+    "id": "special-event-valeria-vulpe-20270218",
+    "title": "Special Event: Valeria Vulpe",
+    "date": "2027-02-18",
+    "time": "3:30 AM",
+    "venue": "Helium Comedy Club",
+    "category": "Singles",
+    "categories": [
+      "Singles",
+      "Art",
+      "Sports",
+      "Comedy",
+      "Food + Drink",
+      "Nightlife",
+      "Outdoors"
+    ],
+    "adult": false,
+    "tags": [
+      "Singles",
+      "Art",
+      "Sports",
+      "Comedy",
+      "Food + Drink",
+      "Nightlife",
+      "Outdoors"
+    ],
+    "event_url": "https://portland.heliumcomedy.com/shows/400555",
+    "ticket_url": "",
+    "source": "Helium Comedy Portland",
+    "source_url": "https://portland.heliumcomedy.com/",
+    "description": "Valeria Vulpe is a Moldovan-born, London-based stand-up comedian making her U.S. West Coast headlining debut in February 2027. After earning degrees in mathematics from Grinnell College and the London School of Economics and spending a decade as a Data Scienti"
   },
   {
     "id": "special-event-yurie-collins-20270219",
@@ -7376,6 +7599,36 @@
     "description": "Shafi Hossain is a New York City-based stand-up comedian, writer, and producer. Originally from Bangladesh, he moved to the United States to study chemical engineering before falling in love with standup comedy. Now a regular performer at the prestigious Comed"
   },
   {
+    "id": "special-event-mike-goodwin-20270320",
+    "title": "Special Event: Mike Goodwin",
+    "date": "2027-03-20",
+    "time": "11:00 PM",
+    "venue": "Helium Comedy Club",
+    "category": "Music",
+    "categories": [
+      "Music",
+      "Art",
+      "Comedy",
+      "Food + Drink",
+      "Nightlife",
+      "Outdoors"
+    ],
+    "adult": false,
+    "tags": [
+      "Music",
+      "Art",
+      "Comedy",
+      "Food + Drink",
+      "Nightlife",
+      "Outdoors"
+    ],
+    "event_url": "https://portland.heliumcomedy.com/shows/400526",
+    "ticket_url": "",
+    "source": "Helium Comedy Portland",
+    "source_url": "https://portland.heliumcomedy.com/",
+    "description": "Mike Goodwin is a refreshingly funny comedian. A southern gentleman with a curious mind, love for people, and heart for God, Mike Goodwin is in a class all his own. His signature bowtie represents his expectation-defying brand of comedy that leaves a variety o"
+  },
+  {
     "id": "special-event-craig-conant-20270320",
     "title": "Special Event: Craig Conant",
     "date": "2027-03-20",
@@ -7428,6 +7681,36 @@
     "description": "Shafi Hossain is a New York City-based stand-up comedian, writer, and producer. Originally from Bangladesh, he moved to the United States to study chemical engineering before falling in love with standup comedy. Now a regular performer at the prestigious Comed"
   },
   {
+    "id": "special-event-mike-goodwin-20270321",
+    "title": "Special Event: Mike Goodwin",
+    "date": "2027-03-21",
+    "time": "11:00 PM",
+    "venue": "Helium Comedy Club",
+    "category": "Music",
+    "categories": [
+      "Music",
+      "Art",
+      "Comedy",
+      "Food + Drink",
+      "Nightlife",
+      "Outdoors"
+    ],
+    "adult": false,
+    "tags": [
+      "Music",
+      "Art",
+      "Comedy",
+      "Food + Drink",
+      "Nightlife",
+      "Outdoors"
+    ],
+    "event_url": "https://portland.heliumcomedy.com/shows/400527",
+    "ticket_url": "",
+    "source": "Helium Comedy Portland",
+    "source_url": "https://portland.heliumcomedy.com/",
+    "description": "Mike Goodwin is a refreshingly funny comedian. A southern gentleman with a curious mind, love for people, and heart for God, Mike Goodwin is in a class all his own. His signature bowtie represents his expectation-defying brand of comedy that leaves a variety o"
+  },
+  {
     "id": "special-event-craig-conant-20270321",
     "title": "Special Event: Craig Conant",
     "date": "2027-03-21",
@@ -7478,6 +7761,36 @@
     "source": "Helium Comedy Portland",
     "source_url": "https://portland.heliumcomedy.com/",
     "description": "Shafi Hossain is a New York City-based stand-up comedian, writer, and producer. Originally from Bangladesh, he moved to the United States to study chemical engineering before falling in love with standup comedy. Now a regular performer at the prestigious Comed"
+  },
+  {
+    "id": "special-event-mike-goodwin-20270322",
+    "title": "Special Event: Mike Goodwin",
+    "date": "2027-03-22",
+    "time": "11:00 PM",
+    "venue": "Helium Comedy Club",
+    "category": "Music",
+    "categories": [
+      "Music",
+      "Art",
+      "Comedy",
+      "Food + Drink",
+      "Nightlife",
+      "Outdoors"
+    ],
+    "adult": false,
+    "tags": [
+      "Music",
+      "Art",
+      "Comedy",
+      "Food + Drink",
+      "Nightlife",
+      "Outdoors"
+    ],
+    "event_url": "https://portland.heliumcomedy.com/shows/400528",
+    "ticket_url": "",
+    "source": "Helium Comedy Portland",
+    "source_url": "https://portland.heliumcomedy.com/",
+    "description": "Mike Goodwin is a refreshingly funny comedian. A southern gentleman with a curious mind, love for people, and heart for God, Mike Goodwin is in a class all his own. His signature bowtie represents his expectation-defying brand of comedy that leaves a variety o"
   },
   {
     "id": "the-neon-room-faith-ladzinski-20270322",
@@ -8062,6 +8375,32 @@
     "description": "Felipe Esparza is a Mexican-American comedian, actor, and podcaster known for his irreverent, working class, “everyman” style of stand-up comedy, his laid-back attitude and his familiar phrase, “what’s up fool?”. Despite his self-proclaimed laziness, over the "
   },
   {
+    "id": "the-neon-room-liz-zagone-20270409",
+    "title": "The Neon Room: Liz Zagone",
+    "date": "2027-04-09",
+    "time": "3:00 AM",
+    "venue": "Helium Comedy Club",
+    "category": "Sports",
+    "categories": [
+      "Sports",
+      "Comedy",
+      "Food + Drink",
+      "Nightlife"
+    ],
+    "adult": false,
+    "tags": [
+      "Sports",
+      "Comedy",
+      "Food + Drink",
+      "Nightlife"
+    ],
+    "event_url": "https://portland.heliumcomedy.com/shows/400545",
+    "ticket_url": "",
+    "source": "Helium Comedy Portland",
+    "source_url": "https://portland.heliumcomedy.com/",
+    "description": "Liz Zagone is a Chicago-born, LA-based stand-up comedian, actor, and writer known for her sharp wit and unfiltered honesty. Her debut YouTube special, Sick Lil Freak, is a bold, vulnerable, and hilarious hour that fully embraces her lack of decorum. She is als"
+  },
+  {
     "id": "special-event-felipe-esparza-20270410",
     "title": "Special Event: Felipe Esparza",
     "date": "2027-04-10",
@@ -8566,6 +8905,36 @@
     "description": "With over a billion streams across his 8 albums, Chad Daniels is one of the most listened-to comedians of all time. A Minnesota native, Chad has spent over 20 years touring the country, bringing his sharp wit to audiences nationwide. He’s made 6 late-night app"
   },
   {
+    "id": "the-neon-room-at-helium-jon-rudnitsky-20270430",
+    "title": "The Neon Room at Helium: Jon Rudnitsky",
+    "date": "2027-04-30",
+    "time": "3:00 AM",
+    "venue": "Helium Comedy Club",
+    "category": "Music",
+    "categories": [
+      "Music",
+      "Art",
+      "Comedy",
+      "Food + Drink",
+      "Nightlife",
+      "Outdoors"
+    ],
+    "adult": false,
+    "tags": [
+      "Music",
+      "Art",
+      "Comedy",
+      "Food + Drink",
+      "Nightlife",
+      "Outdoors"
+    ],
+    "event_url": "https://portland.heliumcomedy.com/shows/400530",
+    "ticket_url": "",
+    "source": "Helium Comedy Portland",
+    "source_url": "https://portland.heliumcomedy.com/",
+    "description": "Jon Rudnitsky is a prolific comedian, actor and writer whose recent film credits include \"I Love You Forever\" (Hulu), \"Our Little Secret\" (Netflix), and \"The Red One\" (Amazon). Past credits include the Nancy Meyers produced film \"Home Again\" opposite Reese Wit"
+  },
+  {
     "id": "special-event-chad-daniels-20270501",
     "title": "Special Event: Chad Daniels",
     "date": "2027-05-01",
@@ -8592,6 +8961,36 @@
     "description": "With over a billion streams across his 8 albums, Chad Daniels is one of the most listened-to comedians of all time. A Minnesota native, Chad has spent over 20 years touring the country, bringing his sharp wit to audiences nationwide. He’s made 6 late-night app"
   },
   {
+    "id": "the-neon-room-at-helium-jon-rudnitsky-20270501",
+    "title": "The Neon Room at Helium: Jon Rudnitsky",
+    "date": "2027-05-01",
+    "time": "2:30 AM",
+    "venue": "Helium Comedy Club",
+    "category": "Music",
+    "categories": [
+      "Music",
+      "Art",
+      "Comedy",
+      "Food + Drink",
+      "Nightlife",
+      "Outdoors"
+    ],
+    "adult": false,
+    "tags": [
+      "Music",
+      "Art",
+      "Comedy",
+      "Food + Drink",
+      "Nightlife",
+      "Outdoors"
+    ],
+    "event_url": "https://portland.heliumcomedy.com/shows/400531",
+    "ticket_url": "",
+    "source": "Helium Comedy Portland",
+    "source_url": "https://portland.heliumcomedy.com/",
+    "description": "Jon Rudnitsky is a prolific comedian, actor and writer whose recent film credits include \"I Love You Forever\" (Hulu), \"Our Little Secret\" (Netflix), and \"The Red One\" (Amazon). Past credits include the Nancy Meyers produced film \"Home Again\" opposite Reese Wit"
+  },
+  {
     "id": "special-event-chad-daniels-20270502",
     "title": "Special Event: Chad Daniels",
     "date": "2027-05-02",
@@ -8616,6 +9015,36 @@
     "source": "Helium Comedy Portland",
     "source_url": "https://portland.heliumcomedy.com/",
     "description": "With over a billion streams across his 8 albums, Chad Daniels is one of the most listened-to comedians of all time. A Minnesota native, Chad has spent over 20 years touring the country, bringing his sharp wit to audiences nationwide. He’s made 6 late-night app"
+  },
+  {
+    "id": "the-neon-room-at-helium-jon-rudnitsky-20270502",
+    "title": "The Neon Room at Helium: Jon Rudnitsky",
+    "date": "2027-05-02",
+    "time": "2:30 AM",
+    "venue": "Helium Comedy Club",
+    "category": "Music",
+    "categories": [
+      "Music",
+      "Art",
+      "Comedy",
+      "Food + Drink",
+      "Nightlife",
+      "Outdoors"
+    ],
+    "adult": false,
+    "tags": [
+      "Music",
+      "Art",
+      "Comedy",
+      "Food + Drink",
+      "Nightlife",
+      "Outdoors"
+    ],
+    "event_url": "https://portland.heliumcomedy.com/shows/400533",
+    "ticket_url": "",
+    "source": "Helium Comedy Portland",
+    "source_url": "https://portland.heliumcomedy.com/",
+    "description": "Jon Rudnitsky is a prolific comedian, actor and writer whose recent film credits include \"I Love You Forever\" (Hulu), \"Our Little Secret\" (Netflix), and \"The Red One\" (Amazon). Past credits include the Nancy Meyers produced film \"Home Again\" opposite Reese Wit"
   },
   {
     "id": "the-neon-room-at-helium-the-neon-room-jordan-jesse-go-podcast-20270506",
@@ -9420,6 +9849,54 @@
     "source": "Helium Comedy Portland",
     "source_url": "https://portland.heliumcomedy.com/",
     "description": "At 19, Aidan McCluskey left his associate's degree to pursue comedy. Four months after his first open mic, he won Acme's Funniest Person Contest, becoming the youngest winner in contest history. After a stint in a Las Vegas based pyramid scheme, he returned to"
+  },
+  {
+    "id": "special-event-fern-brady-20270925",
+    "title": "Special Event: Fern Brady",
+    "date": "2027-09-25",
+    "time": "2:00 AM",
+    "venue": "Helium Comedy Club",
+    "category": "Comedy",
+    "categories": [
+      "Comedy",
+      "Food + Drink",
+      "Nightlife"
+    ],
+    "adult": false,
+    "tags": [
+      "Comedy",
+      "Food + Drink",
+      "Nightlife"
+    ],
+    "event_url": "https://portland.heliumcomedy.com/shows/400405",
+    "ticket_url": "",
+    "source": "Helium Comedy Portland",
+    "source_url": "https://portland.heliumcomedy.com/",
+    "description": "Scotland's unfiltered queen of comedy is coming to America. Taskmaster favorite, Netflix special star and bestselling author Fern Brady brings her brand-new stand-up show stateside: brutally honest, deadpan and jaw-droppingly funny. Don't miss one of the sharp"
+  },
+  {
+    "id": "special-event-fern-brady-20270926",
+    "title": "Special Event: Fern Brady",
+    "date": "2027-09-26",
+    "time": "2:00 AM",
+    "venue": "Helium Comedy Club",
+    "category": "Comedy",
+    "categories": [
+      "Comedy",
+      "Food + Drink",
+      "Nightlife"
+    ],
+    "adult": false,
+    "tags": [
+      "Comedy",
+      "Food + Drink",
+      "Nightlife"
+    ],
+    "event_url": "https://portland.heliumcomedy.com/shows/400407",
+    "ticket_url": "",
+    "source": "Helium Comedy Portland",
+    "source_url": "https://portland.heliumcomedy.com/",
+    "description": "Scotland's unfiltered queen of comedy is coming to America. Taskmaster favorite, Netflix special star and bestselling author Fern Brady brings her brand-new stand-up show stateside: brutally honest, deadpan and jaw-droppingly funny. Don't miss one of the sharp"
   },
   {
     "id": "portland-coordinating-council-single-adult-new-year-s-dance-20271231",

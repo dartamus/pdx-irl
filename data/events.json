@@ -1214,6 +1214,26 @@
     "description": "Find free podcasts on any topic you love and listen on your phone, tablet, or computer, with a few easy taps."
   },
   {
+    "id": "hedex-20261218",
+    "title": "Hedex",
+    "date": "2026-12-18",
+    "time": "10:00 PM",
+    "venue": "Realm - OR",
+    "category": "Music",
+    "categories": [
+      "Music"
+    ],
+    "adult": false,
+    "tags": [
+      "Music"
+    ],
+    "event_url": "",
+    "ticket_url": "https://portlandevents.org/tickets/hedex-portland-realm-or-friday-december-18-2026-10-00-pm/",
+    "source": "Portland Events",
+    "source_url": "https://portlandevents.org/calendar/",
+    "description": "Concert: Hedex at Realm - OR in Portland, OR on Fri, December 18, 2026 at 10:00 PM."
+  },
+  {
     "id": "let-s-dance-portland-holiday-dance-party-20261218",
     "title": "Let's Dance Portland – Holiday Dance Party!",
     "date": "2026-12-18",
@@ -1596,13 +1616,13 @@
     "venue": "Patricia Reser Center for the Arts",
     "category": "Music",
     "categories": [
-      "Music",
-      "Art"
+      "Art",
+      "Music"
     ],
     "adult": false,
     "tags": [
-      "Music",
-      "Art"
+      "Art",
+      "Music"
     ],
     "event_url": "",
     "ticket_url": "https://portlandevents.org/tickets/aaron-meyer-beaverton-patricia-reser-center-for-the-arts-friday-december-18-2026-7-30-pm/",
@@ -1720,13 +1740,13 @@
     "venue": "Hawthorne Theatre",
     "category": "Music",
     "categories": [
-      "Music",
-      "Art"
+      "Art",
+      "Music"
     ],
     "adult": false,
     "tags": [
-      "Music",
-      "Art"
+      "Art",
+      "Music"
     ],
     "event_url": "",
     "ticket_url": "https://portlandevents.org/tickets/taylor-fest-portland-hawthorne-theatre-friday-december-18-2026-9-00-pm/",
@@ -2758,6 +2778,26 @@
     "endDate": "2026-12-21"
   },
   {
+    "id": "cribbage-lucky-lab-hawthorne-20261222",
+    "title": "Cribbage @ Lucky Lab Hawthorne!",
+    "date": "2026-12-22",
+    "time": "2:00 AM",
+    "venue": "Portland",
+    "category": "Other",
+    "categories": [
+      "Other"
+    ],
+    "adult": false,
+    "tags": [
+      "Other"
+    ],
+    "event_url": "https://www.meetup.com/40plus-singles-portland-vancouver/events/316397047/",
+    "ticket_url": "",
+    "source": "Meetup Portland Singles",
+    "source_url": "https://www.meetup.com/find/?keywords=singles&location=us--or--portland",
+    "description": ""
+  },
+  {
     "id": "george-balanchine-s-the-nutcracker-20261222",
     "title": "George Balanchine's The Nutcracker",
     "date": "2026-12-22",
@@ -3131,13 +3171,13 @@
     "venue": "Wonderwood Springs",
     "category": "Social",
     "categories": [
-      "Social",
-      "Art"
+      "Art",
+      "Social"
     ],
     "adult": false,
     "tags": [
-      "Social",
-      "Art"
+      "Art",
+      "Social"
     ],
     "event_url": "https://www.funpdx.com/e/free-trivia-fridays-at-wonderwood-springs-2026-12-25/",
     "ticket_url": "",
@@ -3154,19 +3194,19 @@
     "venue": "Devils Point",
     "category": "Music",
     "categories": [
-      "Music",
       "Art",
-      "Sports",
+      "Music",
       "Nightlife",
-      "Outdoors"
+      "Outdoors",
+      "Sports"
     ],
     "adult": false,
     "tags": [
-      "Music",
       "Art",
-      "Sports",
+      "Music",
       "Nightlife",
-      "Outdoors"
+      "Outdoors",
+      "Sports"
     ],
     "event_url": "https://www.funpdx.com/e/stripparaoke-at-devils-point-2026-12-25/",
     "ticket_url": "",
@@ -3439,17 +3479,17 @@
     "venue": "Portland",
     "category": "Singles",
     "categories": [
-      "Singles",
-      "Social",
       "Art",
-      "Nightlife"
+      "Nightlife",
+      "Singles",
+      "Social"
     ],
     "adult": false,
     "tags": [
-      "Social",
-      "Singles",
       "Art",
-      "Nightlife"
+      "Nightlife",
+      "Singles",
+      "Social"
     ],
     "event_url": "https://www.meetup.com/single-parents-collective/events/316789395/",
     "ticket_url": "",
@@ -3485,19 +3525,19 @@
     "venue": "Portland",
     "category": "Singles",
     "categories": [
+      "Art",
+      "Nightlife",
       "Singles",
       "Social",
-      "Art",
-      "Sports",
-      "Nightlife"
+      "Sports"
     ],
     "adult": false,
     "tags": [
-      "Social",
-      "Singles",
       "Art",
-      "Sports",
-      "Nightlife"
+      "Nightlife",
+      "Singles",
+      "Social",
+      "Sports"
     ],
     "event_url": "https://www.meetup.com/single-parents-collective/events/316789395/",
     "ticket_url": "",
@@ -3594,6 +3634,26 @@
     "source": "Meetup Portland Singles",
     "source_url": "https://www.meetup.com/find/?keywords=singles&location=us--or--portland",
     "description": ""
+  },
+  {
+    "id": "thursday-mix-mingle-paymaster-lounge-20261231",
+    "title": "Thursday Mix & Mingle @ Paymaster Lounge",
+    "date": "2026-12-31",
+    "time": "6:30 PM",
+    "venue": "Paymaster Lounge",
+    "category": "Other",
+    "categories": [
+      "Other"
+    ],
+    "adult": false,
+    "tags": [
+      "Other"
+    ],
+    "event_url": "https://www.meetup.com/mixandminglepdx/events/317584865/",
+    "ticket_url": "",
+    "source": "Meetup Portland Singles",
+    "source_url": "https://www.meetup.com/find/?keywords=singles&location=us--or--portland",
+    "description": "**Follow us on IG @mixandminglepdx for event updates and stories!** **\\* Sponsorship requests: mixandminglegroup@gmail.com \\*** Find friends to build your"
   },
   {
     "id": "singles-nye-party-21-20261231",
@@ -4259,7 +4319,7 @@
     "ticket_url": "",
     "source": "Crystal Ballroom",
     "source_url": "https://www.crystalballroompdx.com/",
-    "description": "Friday, January 8th at Crystal Ballroom in Portland, OR"
+    "description": "Six McMenamins bands battle it out to see which one will take home the gold and which location will earn bragging rights. Your vote counts, so don’t miss out on…"
   },
   {
     "id": "special-event-beth-stelling-20270109",
@@ -4324,20 +4384,20 @@
     "category": "Art",
     "categories": [
       "Art",
-      "Sports",
       "Comedy",
       "Food + Drink",
       "Nightlife",
-      "Outdoors"
+      "Outdoors",
+      "Sports"
     ],
     "adult": false,
     "tags": [
       "Art",
-      "Sports",
       "Comedy",
       "Food + Drink",
       "Nightlife",
-      "Outdoors"
+      "Outdoors",
+      "Sports"
     ],
     "event_url": "https://portland.heliumcomedy.com/shows/400441",
     "ticket_url": "",
@@ -4438,20 +4498,20 @@
     "category": "Art",
     "categories": [
       "Art",
-      "Sports",
       "Comedy",
       "Food + Drink",
       "Nightlife",
-      "Outdoors"
+      "Outdoors",
+      "Sports"
     ],
     "adult": false,
     "tags": [
       "Art",
-      "Sports",
       "Comedy",
       "Food + Drink",
       "Nightlife",
-      "Outdoors"
+      "Outdoors",
+      "Sports"
     ],
     "event_url": "https://portland.heliumcomedy.com/shows/400444",
     "ticket_url": "",
@@ -4577,20 +4637,20 @@
     "category": "Art",
     "categories": [
       "Art",
-      "Sports",
       "Comedy",
       "Food + Drink",
       "Nightlife",
-      "Outdoors"
+      "Outdoors",
+      "Sports"
     ],
     "adult": false,
     "tags": [
       "Art",
-      "Sports",
       "Comedy",
       "Food + Drink",
       "Nightlife",
-      "Outdoors"
+      "Outdoors",
+      "Sports"
     ],
     "event_url": "https://portland.heliumcomedy.com/shows/400443",
     "ticket_url": "",
@@ -4980,19 +5040,19 @@
     "venue": "Helium Comedy Club",
     "category": "Sports",
     "categories": [
-      "Sports",
       "Comedy",
       "Food + Drink",
       "Nightlife",
-      "Outdoors"
+      "Outdoors",
+      "Sports"
     ],
     "adult": false,
     "tags": [
-      "Sports",
       "Comedy",
       "Food + Drink",
       "Nightlife",
-      "Outdoors"
+      "Outdoors",
+      "Sports"
     ],
     "event_url": "https://portland.heliumcomedy.com/shows/400415",
     "ticket_url": "",
@@ -5250,20 +5310,20 @@
     "category": "Art",
     "categories": [
       "Art",
-      "Sports",
       "Comedy",
       "Food + Drink",
       "Nightlife",
-      "Outdoors"
+      "Outdoors",
+      "Sports"
     ],
     "adult": false,
     "tags": [
       "Art",
-      "Sports",
       "Comedy",
       "Food + Drink",
       "Nightlife",
-      "Outdoors"
+      "Outdoors",
+      "Sports"
     ],
     "event_url": "https://portland.heliumcomedy.com/shows/400446",
     "ticket_url": "",
@@ -5385,20 +5445,20 @@
     "category": "Art",
     "categories": [
       "Art",
-      "Sports",
       "Comedy",
       "Food + Drink",
       "Nightlife",
-      "Outdoors"
+      "Outdoors",
+      "Sports"
     ],
     "adult": false,
     "tags": [
       "Art",
-      "Sports",
       "Comedy",
       "Food + Drink",
       "Nightlife",
-      "Outdoors"
+      "Outdoors",
+      "Sports"
     ],
     "event_url": "https://portland.heliumcomedy.com/shows/400449",
     "ticket_url": "",
@@ -5443,20 +5503,20 @@
     "category": "Art",
     "categories": [
       "Art",
-      "Sports",
       "Comedy",
       "Food + Drink",
       "Nightlife",
-      "Outdoors"
+      "Outdoors",
+      "Sports"
     ],
     "adult": false,
     "tags": [
       "Art",
-      "Sports",
       "Comedy",
       "Food + Drink",
       "Nightlife",
-      "Outdoors"
+      "Outdoors",
+      "Sports"
     ],
     "event_url": "https://portland.heliumcomedy.com/shows/400447",
     "ticket_url": "",
@@ -6379,23 +6439,23 @@
     "venue": "Helium Comedy Club",
     "category": "Singles",
     "categories": [
-      "Singles",
       "Art",
-      "Sports",
       "Comedy",
       "Food + Drink",
       "Nightlife",
-      "Outdoors"
+      "Outdoors",
+      "Singles",
+      "Sports"
     ],
     "adult": false,
     "tags": [
-      "Singles",
       "Art",
-      "Sports",
       "Comedy",
       "Food + Drink",
       "Nightlife",
-      "Outdoors"
+      "Outdoors",
+      "Singles",
+      "Sports"
     ],
     "event_url": "https://portland.heliumcomedy.com/shows/400555",
     "ticket_url": "",
@@ -6955,6 +7015,32 @@
     "description": "Comedian John Achkar takes you on a heartfelt and hilarious journey through the chaos of life in his thirties. While the world seems to have it all figured out (HA!), John is still just Tryin’. From navigating life's absurdities to giving marriage another shot"
   },
   {
+    "id": "the-neon-room-at-helium-mike-rice-20270303",
+    "title": "The Neon Room at Helium: Mike Rice",
+    "date": "2027-03-03",
+    "time": "4:00 AM",
+    "venue": "Helium Comedy Club",
+    "category": "Art",
+    "categories": [
+      "Art",
+      "Comedy",
+      "Food + Drink",
+      "Nightlife"
+    ],
+    "adult": false,
+    "tags": [
+      "Art",
+      "Comedy",
+      "Food + Drink",
+      "Nightlife"
+    ],
+    "event_url": "https://portland.heliumcomedy.com/shows/400680",
+    "ticket_url": "",
+    "source": "Helium Comedy Portland",
+    "source_url": "https://portland.heliumcomedy.com/",
+    "description": "There's a cruelty to Mike Rice, a wickedness. In this show Mike talks about doing psychedelics with his brother, an entanglement with a Spanish Sausage Dog named Nino, and many other such rotten adventures. 'A phenomenal wordsmith, and world class raconteur' ★"
+  },
+  {
     "id": "special-event-maggie-hughes-depalo-20270304",
     "title": "Special Event: Maggie Hughes DePalo",
     "date": "2027-03-04",
@@ -6981,6 +7067,34 @@
     "source": "Helium Comedy Portland",
     "source_url": "https://portland.heliumcomedy.com/",
     "description": "Maggie Hughes DePalo is a Chicago comedian, born and raised on the city’s southside. After getting married and starting a family, Maggie pursued stand-up comedy when she realized it’s a lot more fun than ‘book club’. Her deadpan style and sarcastic storytellin"
+  },
+  {
+    "id": "the-neon-room-martin-phillips-20270304",
+    "title": "The Neon Room: Martin Phillips",
+    "date": "2027-03-04",
+    "time": "4:00 AM",
+    "venue": "Helium Comedy Club",
+    "category": "Music",
+    "categories": [
+      "Music",
+      "Art",
+      "Comedy",
+      "Food + Drink",
+      "Nightlife"
+    ],
+    "adult": false,
+    "tags": [
+      "Music",
+      "Art",
+      "Comedy",
+      "Food + Drink",
+      "Nightlife"
+    ],
+    "event_url": "https://portland.heliumcomedy.com/shows/400663",
+    "ticket_url": "",
+    "source": "Helium Comedy Portland",
+    "source_url": "https://portland.heliumcomedy.com/",
+    "description": "Martin Phillips is a nationally touring comedian and fan favorite from Kill Tony, currently based in Austin, TX. A former “Golden Ticket” winner on Kill Tony, Martin has become one of the show’s most recognizable recurring performers and is currently touring t"
   },
   {
     "id": "the-neon-room-at-helium-caitlin-peluffo-20270305",
@@ -7243,6 +7357,30 @@
     "source": "Helium Comedy Portland",
     "source_url": "https://portland.heliumcomedy.com/",
     "description": "Born and raised in Turkey, now lost in the madness of America. Sarper brings his sharp, hilarious takes on marriage, jealousy, and the wild cultural differences between Turkish and American life. With fresh observations about living in the U.S., he’s here to p"
+  },
+  {
+    "id": "the-neon-room-raye-schiller-20270311",
+    "title": "The Neon Room: Raye Schiller",
+    "date": "2027-03-11",
+    "time": "4:00 AM",
+    "venue": "Helium Comedy Club",
+    "category": "Comedy",
+    "categories": [
+      "Comedy",
+      "Food + Drink",
+      "Nightlife"
+    ],
+    "adult": false,
+    "tags": [
+      "Comedy",
+      "Food + Drink",
+      "Nightlife"
+    ],
+    "event_url": "https://portland.heliumcomedy.com/shows/400679",
+    "ticket_url": "",
+    "source": "Helium Comedy Portland",
+    "source_url": "https://portland.heliumcomedy.com/",
+    "description": "Raye Schiller is a comedian from New York, based in Los Angeles. Raised Orthodox Jewish, Raye found a home in stand-up, where the forbidden is suddenly rewarded (hot!). Raye's perspective on religion, family, and relationships has been praised by audiences aro"
   },
   {
     "id": "special-event-usama-siddiquee-20270312",
@@ -7573,6 +7711,32 @@
     "description": "This past summer, Craig Conant was the standout “Unrepped New Face” at the prestigious Just For Laughs Festival in Montreal. He was born in Los Angeles to a Mexican mother and an angry white father growing up with a lot of baseball and illegal fireworks. Conan"
   },
   {
+    "id": "the-neon-room-at-helium-andrea-jin-20270319",
+    "title": "The Neon Room at Helium: Andrea Jin",
+    "date": "2027-03-19",
+    "time": "3:00 AM",
+    "venue": "Helium Comedy Club",
+    "category": "Art",
+    "categories": [
+      "Art",
+      "Comedy",
+      "Food + Drink",
+      "Nightlife"
+    ],
+    "adult": false,
+    "tags": [
+      "Art",
+      "Comedy",
+      "Food + Drink",
+      "Nightlife"
+    ],
+    "event_url": "https://portland.heliumcomedy.com/shows/400698",
+    "ticket_url": "",
+    "source": "Helium Comedy Portland",
+    "source_url": "https://portland.heliumcomedy.com/",
+    "description": "Andrea Jin is a stand-up comedian and writer born in Shanghai, relocated to Canada, and currently based in Los Angeles. She gained recognition in the comedy scene after winning Comedy Album of the Year in 2021 at the Juno Awards from the Canadian Academy of Re"
+  },
+  {
     "id": "the-neon-room-shafi-hossain-20270319",
     "title": "The Neon Room: Shafi Hossain",
     "date": "2027-03-19",
@@ -7606,19 +7770,19 @@
     "venue": "Helium Comedy Club",
     "category": "Music",
     "categories": [
-      "Music",
       "Art",
       "Comedy",
       "Food + Drink",
+      "Music",
       "Nightlife",
       "Outdoors"
     ],
     "adult": false,
     "tags": [
-      "Music",
       "Art",
       "Comedy",
       "Food + Drink",
+      "Music",
       "Nightlife",
       "Outdoors"
     ],
@@ -7655,6 +7819,32 @@
     "description": "This past summer, Craig Conant was the standout “Unrepped New Face” at the prestigious Just For Laughs Festival in Montreal. He was born in Los Angeles to a Mexican mother and an angry white father growing up with a lot of baseball and illegal fireworks. Conan"
   },
   {
+    "id": "the-neon-room-at-helium-andrea-jin-20270320",
+    "title": "The Neon Room at Helium: Andrea Jin",
+    "date": "2027-03-20",
+    "time": "2:30 AM",
+    "venue": "Helium Comedy Club",
+    "category": "Art",
+    "categories": [
+      "Art",
+      "Comedy",
+      "Food + Drink",
+      "Nightlife"
+    ],
+    "adult": false,
+    "tags": [
+      "Art",
+      "Comedy",
+      "Food + Drink",
+      "Nightlife"
+    ],
+    "event_url": "https://portland.heliumcomedy.com/shows/400699",
+    "ticket_url": "",
+    "source": "Helium Comedy Portland",
+    "source_url": "https://portland.heliumcomedy.com/",
+    "description": "Andrea Jin is a stand-up comedian and writer born in Shanghai, relocated to Canada, and currently based in Los Angeles. She gained recognition in the comedy scene after winning Comedy Album of the Year in 2021 at the Juno Awards from the Canadian Academy of Re"
+  },
+  {
     "id": "the-neon-room-shafi-hossain-20270320",
     "title": "The Neon Room: Shafi Hossain",
     "date": "2027-03-20",
@@ -7688,19 +7878,19 @@
     "venue": "Helium Comedy Club",
     "category": "Music",
     "categories": [
-      "Music",
       "Art",
       "Comedy",
       "Food + Drink",
+      "Music",
       "Nightlife",
       "Outdoors"
     ],
     "adult": false,
     "tags": [
-      "Music",
       "Art",
       "Comedy",
       "Food + Drink",
+      "Music",
       "Nightlife",
       "Outdoors"
     ],
@@ -7737,6 +7927,32 @@
     "description": "This past summer, Craig Conant was the standout “Unrepped New Face” at the prestigious Just For Laughs Festival in Montreal. He was born in Los Angeles to a Mexican mother and an angry white father growing up with a lot of baseball and illegal fireworks. Conan"
   },
   {
+    "id": "the-neon-room-at-helium-andrea-jin-20270321",
+    "title": "The Neon Room at Helium: Andrea Jin",
+    "date": "2027-03-21",
+    "time": "2:30 AM",
+    "venue": "Helium Comedy Club",
+    "category": "Art",
+    "categories": [
+      "Art",
+      "Comedy",
+      "Food + Drink",
+      "Nightlife"
+    ],
+    "adult": false,
+    "tags": [
+      "Art",
+      "Comedy",
+      "Food + Drink",
+      "Nightlife"
+    ],
+    "event_url": "https://portland.heliumcomedy.com/shows/400701",
+    "ticket_url": "",
+    "source": "Helium Comedy Portland",
+    "source_url": "https://portland.heliumcomedy.com/",
+    "description": "Andrea Jin is a stand-up comedian and writer born in Shanghai, relocated to Canada, and currently based in Los Angeles. She gained recognition in the comedy scene after winning Comedy Album of the Year in 2021 at the Juno Awards from the Canadian Academy of Re"
+  },
+  {
     "id": "the-neon-room-shafi-hossain-20270321",
     "title": "The Neon Room: Shafi Hossain",
     "date": "2027-03-21",
@@ -7770,19 +7986,19 @@
     "venue": "Helium Comedy Club",
     "category": "Music",
     "categories": [
-      "Music",
       "Art",
       "Comedy",
       "Food + Drink",
+      "Music",
       "Nightlife",
       "Outdoors"
     ],
     "adult": false,
     "tags": [
-      "Music",
       "Art",
       "Comedy",
       "Food + Drink",
+      "Music",
       "Nightlife",
       "Outdoors"
     ],
@@ -7847,6 +8063,40 @@
     "description": "Known For: \"Saturday Night Live\" & \"Weeds\" Kevin Nealon hits the stage like your favorite uncle telling a story at Thanksgiving: casual, relatable, and with the perfect amount of dry wit and deadpan humor. Nealon has a personality and a conversational style th"
   },
   {
+    "id": "special-event-nicole-byer-20270326",
+    "title": "Special Event: Nicole Byer",
+    "date": "2027-03-26",
+    "time": "2:30 AM",
+    "venue": "Helium Comedy Club",
+    "category": "Music",
+    "categories": [
+      "Music",
+      "Singles",
+      "Art",
+      "Sports",
+      "Comedy",
+      "Food + Drink",
+      "Nightlife",
+      "Weird"
+    ],
+    "adult": false,
+    "tags": [
+      "Music",
+      "Singles",
+      "Art",
+      "Sports",
+      "Comedy",
+      "Food + Drink",
+      "Nightlife",
+      "Weird"
+    ],
+    "event_url": "https://portland.heliumcomedy.com/shows/400703",
+    "ticket_url": "",
+    "source": "Helium Comedy Portland",
+    "source_url": "https://portland.heliumcomedy.com/",
+    "description": "Nicole Byer is one of the most versatile voices in the comedy landscape today. An actress, comedian, writer, author and podcaster, she is perhaps most well-known as the host of Netflix’s Emmy-nominated competition baking series Nailed It!, which has gained a c"
+  },
+  {
     "id": "the-neon-room-francesco-de-carlo-20270326",
     "title": "The Neon Room: Francesco De Carlo",
     "date": "2027-03-26",
@@ -7901,6 +8151,40 @@
     "description": "Known For: \"Saturday Night Live\" & \"Weeds\" Kevin Nealon hits the stage like your favorite uncle telling a story at Thanksgiving: casual, relatable, and with the perfect amount of dry wit and deadpan humor. Nealon has a personality and a conversational style th"
   },
   {
+    "id": "special-event-nicole-byer-20270327",
+    "title": "Special Event: Nicole Byer",
+    "date": "2027-03-27",
+    "time": "2:00 AM",
+    "venue": "Helium Comedy Club",
+    "category": "Music",
+    "categories": [
+      "Music",
+      "Singles",
+      "Art",
+      "Sports",
+      "Comedy",
+      "Food + Drink",
+      "Nightlife",
+      "Weird"
+    ],
+    "adult": false,
+    "tags": [
+      "Music",
+      "Singles",
+      "Art",
+      "Sports",
+      "Comedy",
+      "Food + Drink",
+      "Nightlife",
+      "Weird"
+    ],
+    "event_url": "https://portland.heliumcomedy.com/shows/400704",
+    "ticket_url": "",
+    "source": "Helium Comedy Portland",
+    "source_url": "https://portland.heliumcomedy.com/",
+    "description": "Nicole Byer is one of the most versatile voices in the comedy landscape today. An actress, comedian, writer, author and podcaster, she is perhaps most well-known as the host of Netflix’s Emmy-nominated competition baking series Nailed It!, which has gained a c"
+  },
+  {
     "id": "the-neon-room-francesco-de-carlo-20270327",
     "title": "The Neon Room: Francesco De Carlo",
     "date": "2027-03-27",
@@ -7953,6 +8237,40 @@
     "source": "Helium Comedy Portland",
     "source_url": "https://portland.heliumcomedy.com/",
     "description": "Known For: \"Saturday Night Live\" & \"Weeds\" Kevin Nealon hits the stage like your favorite uncle telling a story at Thanksgiving: casual, relatable, and with the perfect amount of dry wit and deadpan humor. Nealon has a personality and a conversational style th"
+  },
+  {
+    "id": "special-event-nicole-byer-20270328",
+    "title": "Special Event: Nicole Byer",
+    "date": "2027-03-28",
+    "time": "2:00 AM",
+    "venue": "Helium Comedy Club",
+    "category": "Music",
+    "categories": [
+      "Music",
+      "Singles",
+      "Art",
+      "Sports",
+      "Comedy",
+      "Food + Drink",
+      "Nightlife",
+      "Weird"
+    ],
+    "adult": false,
+    "tags": [
+      "Music",
+      "Singles",
+      "Art",
+      "Sports",
+      "Comedy",
+      "Food + Drink",
+      "Nightlife",
+      "Weird"
+    ],
+    "event_url": "https://portland.heliumcomedy.com/shows/400706",
+    "ticket_url": "",
+    "source": "Helium Comedy Portland",
+    "source_url": "https://portland.heliumcomedy.com/",
+    "description": "Nicole Byer is one of the most versatile voices in the comedy landscape today. An actress, comedian, writer, author and podcaster, she is perhaps most well-known as the host of Netflix’s Emmy-nominated competition baking series Nailed It!, which has gained a c"
   },
   {
     "id": "the-neon-room-francesco-de-carlo-20270328",
@@ -8101,6 +8419,30 @@
     "description": "JIMBO is a multi-disciplinary performance artist and designer, most known for his drag persona JIMBO the Drag Clown! JIMBO has been featured on three seasons of Rupaul's Drag Race and is the head of his successful design house, House of JIMBO, a clothing brand"
   },
   {
+    "id": "the-neon-room-at-helium-milan-patel-20270401",
+    "title": "The Neon Room at Helium: Milan Patel",
+    "date": "2027-04-01",
+    "time": "3:00 AM",
+    "venue": "Helium Comedy Club",
+    "category": "Comedy",
+    "categories": [
+      "Comedy",
+      "Food + Drink",
+      "Nightlife"
+    ],
+    "adult": false,
+    "tags": [
+      "Comedy",
+      "Food + Drink",
+      "Nightlife"
+    ],
+    "event_url": "https://portland.heliumcomedy.com/shows/400708",
+    "ticket_url": "",
+    "source": "Helium Comedy Portland",
+    "source_url": "https://portland.heliumcomedy.com/",
+    "description": "Recently featured in Vulture’s Comedians You Should and Will Know of 2026 and Netflix’s 2025 Introducing …Stand-Up Showcase, Milan has parlayed an impressive stand-up career onto the screen as an actor. Most recently he can be seen guest starring in season 2 o"
+  },
+  {
     "id": "special-event-jimbo-s-joan-can-we-laugh-tour-a-parody-20270402",
     "title": "Special Event: JIMBO's JOAN! Can We Laugh?! TOUR (A Parody)",
     "date": "2027-04-02",
@@ -8197,6 +8539,30 @@
     "source": "Helium Comedy Portland",
     "source_url": "https://portland.heliumcomedy.com/",
     "description": "With equal parts confident social observation and cutting self-deprecation, New York City-based comedian Brendan Sagalow has deftly and defiantly owned the stage for over 10 years. His debut full-hour comedy special, Thin Lips, was released in August 2024 on Y"
+  },
+  {
+    "id": "special-event-reem-edan-20270403",
+    "title": "Special Event: Reem Edan",
+    "date": "2027-04-03",
+    "time": "11:00 PM",
+    "venue": "Helium Comedy Club",
+    "category": "Comedy",
+    "categories": [
+      "Comedy",
+      "Food + Drink",
+      "Nightlife"
+    ],
+    "adult": false,
+    "tags": [
+      "Comedy",
+      "Food + Drink",
+      "Nightlife"
+    ],
+    "event_url": "https://portland.heliumcomedy.com/shows/400681",
+    "ticket_url": "",
+    "source": "Helium Comedy Portland",
+    "source_url": "https://portland.heliumcomedy.com/",
+    "description": "Reem Edan is a stand-up comedian, actress, and content creator whose work has amassed tens of millions of views online. A Colorado native and first-generation Arab American, she’s known for her witty stand-up and character-driven sketches that blend a cross-cu"
   },
   {
     "id": "the-neon-room-brendan-sagalow-20270403",
@@ -8382,17 +8748,17 @@
     "venue": "Helium Comedy Club",
     "category": "Sports",
     "categories": [
-      "Sports",
       "Comedy",
       "Food + Drink",
-      "Nightlife"
+      "Nightlife",
+      "Sports"
     ],
     "adult": false,
     "tags": [
-      "Sports",
       "Comedy",
       "Food + Drink",
-      "Nightlife"
+      "Nightlife",
+      "Sports"
     ],
     "event_url": "https://portland.heliumcomedy.com/shows/400545",
     "ticket_url": "",
@@ -8573,6 +8939,32 @@
     "source": "Helium Comedy Portland",
     "source_url": "https://portland.heliumcomedy.com/",
     "description": "Felipe Esparza is a Mexican-American comedian, actor, and podcaster known for his irreverent, working class, “everyman” style of stand-up comedy, his laid-back attitude and his familiar phrase, “what’s up fool?”. Despite his self-proclaimed laziness, over the "
+  },
+  {
+    "id": "special-event-catherine-mccafferty-20270414",
+    "title": "Special Event: Catherine McCafferty",
+    "date": "2027-04-14",
+    "time": "2:30 AM",
+    "venue": "Helium Comedy Club",
+    "category": "Art",
+    "categories": [
+      "Art",
+      "Comedy",
+      "Food + Drink",
+      "Nightlife"
+    ],
+    "adult": false,
+    "tags": [
+      "Art",
+      "Comedy",
+      "Food + Drink",
+      "Nightlife"
+    ],
+    "event_url": "https://portland.heliumcomedy.com/shows/400709",
+    "ticket_url": "",
+    "source": "Helium Comedy Portland",
+    "source_url": "https://portland.heliumcomedy.com/",
+    "description": "Catherine McCafferty is an actor, writer, comedian, and the host of viral digital series, PRETTY GAY, exclusivity on Patreon and produced by Sam Reich (DropOut TV) and Elaine Carroll (Very Mary-Kate). Catherine can be seen in the queer high school rom-com CRUS"
   },
   {
     "id": "special-event-julian-cross-20270415",
@@ -8912,19 +9304,19 @@
     "venue": "Helium Comedy Club",
     "category": "Music",
     "categories": [
-      "Music",
       "Art",
       "Comedy",
       "Food + Drink",
+      "Music",
       "Nightlife",
       "Outdoors"
     ],
     "adult": false,
     "tags": [
-      "Music",
       "Art",
       "Comedy",
       "Food + Drink",
+      "Music",
       "Nightlife",
       "Outdoors"
     ],
@@ -8968,19 +9360,19 @@
     "venue": "Helium Comedy Club",
     "category": "Music",
     "categories": [
-      "Music",
       "Art",
       "Comedy",
       "Food + Drink",
+      "Music",
       "Nightlife",
       "Outdoors"
     ],
     "adult": false,
     "tags": [
-      "Music",
       "Art",
       "Comedy",
       "Food + Drink",
+      "Music",
       "Nightlife",
       "Outdoors"
     ],
@@ -9024,19 +9416,19 @@
     "venue": "Helium Comedy Club",
     "category": "Music",
     "categories": [
-      "Music",
       "Art",
       "Comedy",
       "Food + Drink",
+      "Music",
       "Nightlife",
       "Outdoors"
     ],
     "adult": false,
     "tags": [
-      "Music",
       "Art",
       "Comedy",
       "Food + Drink",
+      "Music",
       "Nightlife",
       "Outdoors"
     ],

@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-16T06:36:43.493131+00:00",
-  "eventCount": 393,
-  "rawFound": 310,
+  "updatedAt": "2026-12-16T21:47:12.629705+00:00",
+  "eventCount": 408,
+  "rawFound": 317,
   "duplicatesWithinFresh": 1,
   "sources": [
     {
@@ -24,7 +24,7 @@
     },
     {
       "source": "Portland Events",
-      "found": 40,
+      "found": 39,
       "ok": true,
       "candidatePages": 14,
       "pagesChecked": 14,
@@ -37,7 +37,7 @@
       "ok": true,
       "candidatePages": 4,
       "pagesChecked": 4,
-      "rejectedNoDirectLink": 1,
+      "rejectedNoDirectLink": 2,
       "errors": [
         "404 Client Error: Not Found for url: https://www.portland5.com/arlene-schnitzer-concert-hall/events/moth-mains"
       ]
@@ -82,8 +82,8 @@
       "source": "Wonder Ballroom",
       "found": 0,
       "ok": true,
-      "candidatePages": 1,
-      "pagesChecked": 1,
+      "candidatePages": 14,
+      "pagesChecked": 14,
       "rejectedNoDirectLink": 0,
       "errors": []
     },
@@ -128,7 +128,7 @@
     },
     {
       "source": "Meetup Portland Singles",
-      "found": 32,
+      "found": 30,
       "ok": true,
       "candidatePages": 14,
       "pagesChecked": 14,
@@ -146,7 +146,7 @@
     },
     {
       "source": "Helium Comedy Portland",
-      "found": 199,
+      "found": 209,
       "ok": true,
       "candidatePages": 13,
       "pagesChecked": 13,
@@ -167,8 +167,8 @@
       "pagesChecked": 14,
       "rejectedNoDirectLink": 0,
       "errors": [
-        "403 Client Error: Forbidden for url: https://portland5.evenue.net/events/STANNIE",
-        "403 Client Error: Forbidden for url: https://portland5.evenue.net/events/DELA"
+        "403 Client Error: Forbidden for url: https://portland5.evenue.net/events/DELA",
+        "403 Client Error: Forbidden for url: https://portland5.evenue.net/events/STANNIE"
       ]
     }
   ]

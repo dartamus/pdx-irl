@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-16T21:47:12.629705+00:00",
-  "eventCount": 408,
-  "rawFound": 317,
-  "duplicatesWithinFresh": 1,
+  "updatedAt": "2026-12-17T18:28:55.971031+00:00",
+  "eventCount": 430,
+  "rawFound": 324,
+  "duplicatesWithinFresh": 10,
   "sources": [
     {
       "source": "Travel Portland",
@@ -33,11 +33,11 @@
     },
     {
       "source": "PDX Pipeline",
-      "found": 1,
+      "found": 0,
       "ok": true,
       "candidatePages": 4,
       "pagesChecked": 4,
-      "rejectedNoDirectLink": 2,
+      "rejectedNoDirectLink": 1,
       "errors": [
         "404 Client Error: Not Found for url: https://www.portland5.com/arlene-schnitzer-concert-hall/events/moth-mains"
       ]
@@ -46,8 +46,8 @@
       "source": "Shuffle Dating Portland",
       "found": 0,
       "ok": true,
-      "candidatePages": 1,
-      "pagesChecked": 1,
+      "candidatePages": 6,
+      "pagesChecked": 6,
       "rejectedNoDirectLink": 0,
       "errors": []
     },
@@ -98,10 +98,10 @@
     },
     {
       "source": "Crystal Ballroom",
-      "found": 7,
+      "found": 0,
       "ok": true,
-      "candidatePages": 14,
-      "pagesChecked": 14,
+      "candidatePages": 0,
+      "pagesChecked": 0,
       "rejectedNoDirectLink": 0,
       "errors": []
     },
@@ -116,15 +116,21 @@
     },
     {
       "source": "Eventbrite Portland Singles",
-      "found": 0,
-      "ok": false,
-      "error": "405 Client Error: Not Allowed for url: https://www.eventbrite.com/d/or--portland/singles-events/"
+      "found": 20,
+      "ok": true,
+      "candidatePages": 18,
+      "pagesChecked": 18,
+      "rejectedNoDirectLink": 0,
+      "errors": []
     },
     {
       "source": "Eventbrite Portland Speed Dating",
-      "found": 0,
-      "ok": false,
-      "error": "405 Client Error: Not Allowed for url: https://www.eventbrite.com/d/or--portland/speed-dating/"
+      "found": 21,
+      "ok": true,
+      "candidatePages": 18,
+      "pagesChecked": 18,
+      "rejectedNoDirectLink": 0,
+      "errors": []
     },
     {
       "source": "Meetup Portland Singles",
@@ -137,19 +143,19 @@
     },
     {
       "source": "FunPDX Meet People",
-      "found": 30,
+      "found": 0,
       "ok": true,
-      "candidatePages": 14,
-      "pagesChecked": 14,
+      "candidatePages": 0,
+      "pagesChecked": 0,
       "rejectedNoDirectLink": 0,
       "errors": []
     },
     {
       "source": "Helium Comedy Portland",
-      "found": 209,
+      "found": 213,
       "ok": true,
-      "candidatePages": 13,
-      "pagesChecked": 13,
+      "candidatePages": 12,
+      "pagesChecked": 12,
       "rejectedNoDirectLink": 0,
       "errors": []
     },
@@ -167,8 +173,8 @@
       "pagesChecked": 14,
       "rejectedNoDirectLink": 0,
       "errors": [
-        "403 Client Error: Forbidden for url: https://portland5.evenue.net/events/DELA",
-        "403 Client Error: Forbidden for url: https://portland5.evenue.net/events/STANNIE"
+        "403 Client Error: Forbidden for url: https://portland5.evenue.net/events/STANNIE",
+        "403 Client Error: Forbidden for url: https://portland5.evenue.net/events/DELA"
       ]
     }
   ]

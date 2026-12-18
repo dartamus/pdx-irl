@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-17T18:28:55.971031+00:00",
-  "eventCount": 430,
-  "rawFound": 324,
-  "duplicatesWithinFresh": 10,
+  "updatedAt": "2026-12-18T01:29:58.170448+00:00",
+  "eventCount": 426,
+  "rawFound": 319,
+  "duplicatesWithinFresh": 1,
   "sources": [
     {
       "source": "Travel Portland",
@@ -24,16 +24,18 @@
     },
     {
       "source": "Portland Events",
-      "found": 39,
+      "found": 37,
       "ok": true,
       "candidatePages": 14,
       "pagesChecked": 14,
       "rejectedNoDirectLink": 0,
-      "errors": []
+      "errors": [
+        "404 Client Error: Not Found for url: https://portlandevents.org/tickets/eddie-pepitone-portland-neon-room-at-h"
+      ]
     },
     {
       "source": "PDX Pipeline",
-      "found": 0,
+      "found": 1,
       "ok": true,
       "candidatePages": 4,
       "pagesChecked": 4,
@@ -98,10 +100,10 @@
     },
     {
       "source": "Crystal Ballroom",
-      "found": 0,
+      "found": 7,
       "ok": true,
-      "candidatePages": 0,
-      "pagesChecked": 0,
+      "candidatePages": 14,
+      "pagesChecked": 14,
       "rejectedNoDirectLink": 0,
       "errors": []
     },
@@ -116,21 +118,15 @@
     },
     {
       "source": "Eventbrite Portland Singles",
-      "found": 20,
-      "ok": true,
-      "candidatePages": 18,
-      "pagesChecked": 18,
-      "rejectedNoDirectLink": 0,
-      "errors": []
+      "found": 0,
+      "ok": false,
+      "error": "405 Client Error: Not Allowed for url: https://www.eventbrite.com/d/or--portland/singles-events/"
     },
     {
       "source": "Eventbrite Portland Speed Dating",
-      "found": 21,
-      "ok": true,
-      "candidatePages": 18,
-      "pagesChecked": 18,
-      "rejectedNoDirectLink": 0,
-      "errors": []
+      "found": 0,
+      "ok": false,
+      "error": "405 Client Error: Not Allowed for url: https://www.eventbrite.com/d/or--portland/speed-dating/"
     },
     {
       "source": "Meetup Portland Singles",
@@ -143,10 +139,10 @@
     },
     {
       "source": "FunPDX Meet People",
-      "found": 0,
+      "found": 30,
       "ok": true,
-      "candidatePages": 0,
-      "pagesChecked": 0,
+      "candidatePages": 14,
+      "pagesChecked": 14,
       "rejectedNoDirectLink": 0,
       "errors": []
     },
@@ -173,8 +169,8 @@
       "pagesChecked": 14,
       "rejectedNoDirectLink": 0,
       "errors": [
-        "403 Client Error: Forbidden for url: https://portland5.evenue.net/events/STANNIE",
-        "403 Client Error: Forbidden for url: https://portland5.evenue.net/events/DELA"
+        "403 Client Error: Forbidden for url: https://portland5.evenue.net/events/DELA",
+        "403 Client Error: Forbidden for url: https://portland5.evenue.net/events/STANNIE"
       ]
     }
   ]

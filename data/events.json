@@ -1,390 +1,5 @@
 [
   {
-    "id": "cribbage-lucky-lab-hawthorne-20261216",
-    "title": "Cribbage @ Lucky Lab Hawthorne!",
-    "date": "2026-12-16",
-    "time": "2:00 AM",
-    "venue": "Portland",
-    "category": "Other",
-    "categories": [
-      "Other"
-    ],
-    "adult": false,
-    "tags": [
-      "Other"
-    ],
-    "event_url": "https://www.meetup.com/40plus-singles-portland-vancouver/events/316397044/",
-    "ticket_url": "",
-    "source": "Meetup Portland Singles",
-    "source_url": "https://www.meetup.com/find/?keywords=singles&location=us--or--portland",
-    "description": ""
-  },
-  {
-    "id": "last-call-trivia-20261216",
-    "title": "Last Call Trivia",
-    "date": "2026-12-16",
-    "time": "2:00 AM",
-    "venue": "Hillsboro Downtown Station",
-    "category": "Social",
-    "categories": [
-      "Social"
-    ],
-    "adult": false,
-    "tags": [
-      "Social"
-    ],
-    "event_url": "https://www.funpdx.com/e/last-call-trivia-hillsboro-downtown-station-2026-12-15/",
-    "ticket_url": "https://pdxparent.com/event-single/last-call-trivia/2026-12-15/",
-    "source": "FunPDX Meet People",
-    "source_url": "https://www.funpdx.com/meet-people-portland",
-    "description": "Trivia Tuesday at Hillsboro Downtown Station! Test your knowledge and compete for Station Taphouse gift cards! Prizes: 1st â $35, 2nd â $28, 3rd â $21. See you there!",
-    "endDate": "2026-12-16"
-  },
-  {
-    "id": "meetsies-singles-social-peacock-lane-christmas-lights-20261216",
-    "title": "Meetsies Singles Social:  Peacock Lane Christmas Lights",
-    "date": "2026-12-16",
-    "time": "2:00 AM",
-    "venue": "Two Brothers Rakia Bar + Grill",
-    "category": "Singles",
-    "categories": [
-      "Art",
-      "Food + Drink",
-      "Outdoors",
-      "Singles",
-      "Social"
-    ],
-    "adult": false,
-    "tags": [
-      "Art",
-      "Food + Drink",
-      "Outdoors",
-      "Singles",
-      "Social"
-    ],
-    "event_url": "https://www.meetup.com/meetsies-pdx/events/317609728/",
-    "ticket_url": "",
-    "source": "Meetup Portland Singles",
-    "source_url": "https://www.meetup.com/find/?keywords=singles&location=us--or--portland",
-    "description": "Meet people who like doing the things you like to do! Enjoy one of Portland's favorite holiday traditions. Bundle up and enjoy the Christmas lights as we walk Peacock Lane! Start at Two Brothers at 6pm, walk at 7pm. This one is for **all generations 21+** who "
-  },
-  {
-    "id": "learn-grow-spc-book-club-20261216",
-    "title": "Learn & Grow: SPC Book Club!",
-    "date": "2026-12-16",
-    "time": "2:30 AM",
-    "venue": "Portland",
-    "category": "Singles",
-    "categories": [
-      "Art",
-      "Nightlife",
-      "Singles",
-      "Social",
-      "Sports"
-    ],
-    "adult": false,
-    "tags": [
-      "Art",
-      "Nightlife",
-      "Singles",
-      "Social",
-      "Sports"
-    ],
-    "event_url": "https://www.meetup.com/single-parents-collective/events/316789394/",
-    "ticket_url": "",
-    "source": "Meetup Portland Singles",
-    "source_url": "https://www.meetup.com/find/?keywords=singles&location=us--or--portland",
-    "description": "Our first SPC Book Club is officially happening! **Men, women, and all single parents are welcome.** No assigned reading this time — our first meetup is about meeting each other, swapping ideas, and choosing our very first book together. Bring a book (or a few"
-  },
-  {
-    "id": "untapped-trivia-at-grand-fir-brewing-20261216",
-    "title": "Untapped Trivia at Grand Fir Brewing",
-    "date": "2026-12-16",
-    "time": "3:00 AM",
-    "venue": "Grand Fir Brewing",
-    "category": "Social",
-    "categories": [
-      "Social"
-    ],
-    "adult": false,
-    "tags": [
-      "Social"
-    ],
-    "event_url": "https://www.funpdx.com/e/untapped-trivia-at-grand-fir-brewing-2026-12-15/",
-    "ticket_url": "",
-    "source": "FunPDX Meet People",
-    "source_url": "https://www.funpdx.com/meet-people-portland",
-    "description": "Free pen-and-paper trivia every Tuesday at Grand Fir Brewing, the SE Stark Street brewpub from Brewmaster Whitney Burnside and Chef Doug Adams. Prizes for the top 3 teams.",
-    "endDate": "2026-12-16"
-  },
-  {
-    "id": "special-event-tommy-armstrong-20261216",
-    "title": "Special Event: Tommy Armstrong",
-    "date": "2026-12-16",
-    "time": "3:30 AM",
-    "venue": "Helium Comedy Club",
-    "category": "Music",
-    "categories": [
-      "Art",
-      "Comedy",
-      "Food + Drink",
-      "Music",
-      "Nightlife",
-      "Social"
-    ],
-    "adult": false,
-    "tags": [
-      "Art",
-      "Comedy",
-      "Food + Drink",
-      "Music",
-      "Nightlife",
-      "Social"
-    ],
-    "event_url": "https://portland.heliumcomedy.com/shows/386775",
-    "ticket_url": "",
-    "source": "Helium Comedy Portland",
-    "source_url": "https://portland.heliumcomedy.com/",
-    "description": "Tommy Armstrong is an actor, comedian, and filmmaker based in Syracuse, New York, blending sharp wit and music with a global perspective. Tommy is one of the stars and creators of the new Netflix comedy series, Minimum Wage. After spending a year traveling the"
-  },
-  {
-    "id": "open-mic-night-20261216",
-    "title": "Open Mic Night",
-    "date": "2026-12-16",
-    "time": "4:00 AM",
-    "venue": "Helium Comedy Club",
-    "category": "Comedy",
-    "categories": [
-      "Comedy",
-      "Nightlife"
-    ],
-    "adult": false,
-    "tags": [
-      "Comedy",
-      "Nightlife"
-    ],
-    "event_url": "https://portland.heliumcomedy.com/shows/396605",
-    "ticket_url": "",
-    "source": "Helium Comedy Portland",
-    "source_url": "https://portland.heliumcomedy.com/",
-    "description": "See the best local comics at Helium Comedy Club's Open Mic Night! On nights there is a show in the Main showroom, the Open Mic will be held in the Neon Room. Think you have what it takes to make people laugh? Open Mic Night is open for signup to new talent as "
-  },
-  {
-    "id": "small-group-trivia-bye-and-bye-20261216",
-    "title": "Small group trivia @ bye and bye",
-    "date": "2026-12-16",
-    "time": "6:30 PM",
-    "venue": "Bye and Bye",
-    "category": "Social",
-    "categories": [
-      "Food + Drink",
-      "Social"
-    ],
-    "adult": false,
-    "tags": [
-      "Food + Drink",
-      "Social"
-    ],
-    "event_url": "https://www.meetup.com/pdx-single-30-and-40-somethings/events/317793660/",
-    "ticket_url": "",
-    "source": "Meetup Portland Singles",
-    "source_url": "https://www.meetup.com/find/?keywords=singles&location=us--or--portland",
-    "description": "Bye and Bye does Untapped Trivia every Wednesday. Craft cocktails and vegan food. We are focused on growing a community of fun trivia loving individuals. H"
-  },
-  {
-    "id": "45th-parallel-20261216",
-    "title": "45th Parallel",
-    "date": "2026-12-16",
-    "time": "7:00 PM",
-    "venue": "Mississippi Studios",
-    "category": "Music",
-    "categories": [
-      "Music"
-    ],
-    "adult": false,
-    "tags": [
-      "Music"
-    ],
-    "event_url": "",
-    "ticket_url": "https://portlandevents.org/tickets/45th-parallel-portland-mississippi-studios-wednesday-december-16-2026-7-00-pm/",
-    "source": "Portland Events",
-    "source_url": "https://portlandevents.org/calendar/",
-    "description": "Concert: 45th Parallel at Mississippi Studios in Portland, OR on Wed, December 16, 2026 at 7:00 PM."
-  },
-  {
-    "id": "billy-blues-with-norman-sylvester-no-cover-20261216",
-    "title": "Billy Blues with Norman Sylvester No Cover",
-    "date": "2026-12-16",
-    "time": "7:30 PM",
-    "venue": "Portland",
-    "category": "Other",
-    "categories": [
-      "Other"
-    ],
-    "adult": false,
-    "tags": [
-      "Other"
-    ],
-    "event_url": "https://www.meetup.com/social-singles-50-meetup/events/317763516/",
-    "ticket_url": "",
-    "source": "Meetup Portland Singles",
-    "source_url": "https://www.meetup.com/find/?keywords=singles&location=us--or--portland",
-    "description": ""
-  },
-  {
-    "id": "little-shop-of-horrors-20261216",
-    "title": "Little Shop of Horrors",
-    "date": "2026-12-16",
-    "time": "7:30 PM",
-    "venue": "Main Stage At Portland Center Stage",
-    "category": "Other",
-    "categories": [
-      "Other"
-    ],
-    "adult": false,
-    "tags": [
-      "Other"
-    ],
-    "event_url": "https://portlandevents.org/shows/little-shop-of-horrors/",
-    "ticket_url": "https://portlandevents.org/tickets/little-shop-of-horrors-portland-main-stage-at-portland-center-stage-wednesday-december-16-2026-7-30-pm/",
-    "source": "Portland Events",
-    "source_url": "https://portlandevents.org/calendar/",
-    "description": "Show: Little Shop of Horrors at Main Stage At Portland Center Stage in Portland, OR on Wed, December 16, 2026 at 7:30 PM."
-  },
-  {
-    "id": "alistair-ogden-20261216",
-    "title": "Alistair Ogden",
-    "date": "2026-12-16",
-    "time": "8:00 PM",
-    "venue": "Neon Room at Helium Comedy Club - Portland",
-    "category": "Comedy",
-    "categories": [
-      "Comedy",
-      "Nightlife"
-    ],
-    "adult": false,
-    "tags": [
-      "Comedy",
-      "Nightlife"
-    ],
-    "event_url": "",
-    "ticket_url": "https://portlandevents.org/tickets/alistair-ogden-portland-neon-room-at-helium-comedy-club-portland-wednesday-december-16-2026-8-00-pm/",
-    "source": "Portland Events",
-    "source_url": "https://portlandevents.org/calendar/",
-    "description": "Comedy show: Alistair Ogden at Neon Room at Helium Comedy Club - Portland in Portland, OR on Wed, December 16, 2026 at 8:00 PM."
-  },
-  {
-    "id": "baby-only-open-gym-at-my-gym-children-s-fitness-center-20261216",
-    "title": "Baby Only Open Gym at My Gym Children's Fitness Center",
-    "date": "2026-12-16",
-    "time": "8:00 PM",
-    "venue": "My Gym SW Portland",
-    "category": "Other",
-    "categories": [
-      "Other"
-    ],
-    "adult": false,
-    "tags": [
-      "Other"
-    ],
-    "event_url": "https://www.funpdx.com/e/baby-only-open-gym-at-my-gym-childrens-fitness-center-my-gym-sw-portland-2026-12-16/",
-    "ticket_url": "https://pdxparent.com/event-single/baby-only-open-gym-at-my-gym-childrens-fitness-center/2026-12-16/",
-    "source": "FunPDX Meet People",
-    "source_url": "https://www.funpdx.com/meet-people-portland",
-    "description": "Looking for a fun and engaging way to bond with your baby while encouraging their physical and cognitive development? Come play at our Baby Only Open Gym held every Wednesday 12:10-1:00pm. Babies and their caregivers can explore our super clean and fun gym spa",
-    "endDate": "2026-12-16"
-  },
-  {
-    "id": "december-to-remember-almost-monday-20261216",
-    "title": "December To Remember: almost monday",
-    "date": "2026-12-16",
-    "time": "8:00 PM",
-    "venue": "McMenamins Crystal Ballroom",
-    "category": "Music",
-    "categories": [
-      "Music"
-    ],
-    "adult": false,
-    "tags": [
-      "Music"
-    ],
-    "event_url": "",
-    "ticket_url": "https://portlandevents.org/tickets/december-to-remember-almost-monday-portland-mcmenamins-crystal-ballroom-wednesday-december-16-2026-8-00-pm/",
-    "source": "Portland Events",
-    "source_url": "https://portlandevents.org/calendar/",
-    "description": "Concert: December To Remember: almost monday at McMenamins Crystal Ballroom in Portland, OR on Wed, December 16, 2026 at 8:00 PM."
-  },
-  {
-    "id": "almost-monday-20261216",
-    "title": "almost monday",
-    "date": "2026-12-16",
-    "time": "8:00 PM",
-    "venue": "Portland",
-    "category": "Music",
-    "categories": [
-      "Art",
-      "Music"
-    ],
-    "adult": false,
-    "tags": [
-      "Art",
-      "Music"
-    ],
-    "event_url": "https://www.crystalballroompdx.com/events/279129-almost-monday/",
-    "ticket_url": "",
-    "source": "Crystal Ballroom",
-    "source_url": "https://www.crystalballroompdx.com/",
-    "description": "almost monday is the definition of a California state of mind. For the band, it all started in a San Diego surf shop, where three friends-Dawson Daugherty (vocals), Cole Clisby…"
-  },
-  {
-    "id": "portland-delete-the-apps-social-workout-class-with-alec-roselle-20261216",
-    "title": "PORTLAND | Delete the Apps - Social Workout Class | with Alec Roselle",
-    "date": "2026-12-16",
-    "time": "See event",
-    "venue": "Vive Fitness",
-    "category": "Social",
-    "categories": [
-      "Social",
-      "Singles"
-    ],
-    "adult": false,
-    "tags": [
-      "Social",
-      "Singles"
-    ],
-    "event_url": "https://www.eventbrite.com/e/portland-delete-the-apps-social-workout-class-with-alec-roselle-tickets-2005668505491",
-    "ticket_url": "",
-    "source": "Eventbrite Portland Singles",
-    "source_url": "https://www.eventbrite.com/d/or--portland/singles-events/",
-    "description": "Meet new people at a workout class. This is a HIIT-style group workout class at Vive Fitness with social time before and after.",
-    "endDate": "2026-12-16"
-  },
-  {
-    "id": "smart-speed-dating-in-pearl-cityswoon-ages-28-40-20261216",
-    "title": "Smart Speed Dating in Pearl | CitySwoon | Ages 28-40",
-    "date": "2026-12-16",
-    "time": "See event",
-    "venue": "River Pig Portland",
-    "category": "Singles",
-    "categories": [
-      "Art",
-      "Singles",
-      "Social"
-    ],
-    "adult": false,
-    "tags": [
-      "Art",
-      "Singles",
-      "Social"
-    ],
-    "event_url": "https://www.eventbrite.com/e/smart-speed-dating-in-pearl-cityswoon-ages-28-40-tickets-2003650404296",
-    "ticket_url": "",
-    "source": "Eventbrite Portland Singles",
-    "source_url": "https://www.eventbrite.com/d/or--portland/singles-events/",
-    "description": "Smart Speed Dating returns to River Pig Saloon in Pearl!",
-    "endDate": "2026-12-16"
-  },
-  {
     "id": "little-shop-of-horrors-20261217",
     "title": "Little Shop of Horrors",
     "date": "2026-12-17",
@@ -964,6 +579,27 @@
     "description": "Concert: Hedex at Realm - OR in Portland, OR on Fri, December 18, 2026 at 10:00 PM."
   },
   {
+    "id": "baby-only-open-gym-at-my-gym-children-s-fitness-center-20261218",
+    "title": "Baby Only Open Gym at My Gym Children's Fitness Center",
+    "date": "2026-12-18",
+    "time": "12:00 AM",
+    "venue": "My Gym SW Portland",
+    "category": "Other",
+    "categories": [
+      "Other"
+    ],
+    "adult": false,
+    "tags": [
+      "Other"
+    ],
+    "event_url": "https://www.funpdx.com/e/baby-only-open-gym-at-my-gym-childrens-fitness-center-my-gym-sw-portland-2026-12-17/",
+    "ticket_url": "https://pdxparent.com/event-single/baby-only-open-gym-at-my-gym-childrens-fitness-center-2/2026-12-17/",
+    "source": "FunPDX Meet People",
+    "source_url": "https://www.funpdx.com/meet-people-portland",
+    "description": "Looking for a fun and engaging way to bond with your baby while encouraging their physical and cognitive development? Come play at our Baby Only Open Gym held every Thursday 4-5 pm. Babies and their caregivers can explore our super clean and fun gym space duri",
+    "endDate": "2026-12-18"
+  },
+  {
     "id": "let-s-dance-portland-holiday-dance-party-20261218",
     "title": "Let's Dance Portland – Holiday Dance Party!",
     "date": "2026-12-18",
@@ -1077,23 +713,23 @@
     "venue": "Helium Comedy Club",
     "category": "Social",
     "categories": [
-      "Social",
       "Art",
-      "Sports",
       "Comedy",
       "Food + Drink",
       "Nightlife",
-      "Outdoors"
+      "Outdoors",
+      "Social",
+      "Sports"
     ],
     "adult": false,
     "tags": [
-      "Social",
       "Art",
-      "Sports",
       "Comedy",
       "Food + Drink",
       "Nightlife",
-      "Outdoors"
+      "Outdoors",
+      "Social",
+      "Sports"
     ],
     "event_url": "https://portland.heliumcomedy.com/shows/388225",
     "ticket_url": "",
@@ -1760,13 +1396,13 @@
     "venue": "Patricia Reser Center for the Arts",
     "category": "Music",
     "categories": [
-      "Music",
-      "Art"
+      "Art",
+      "Music"
     ],
     "adult": false,
     "tags": [
-      "Music",
-      "Art"
+      "Art",
+      "Music"
     ],
     "event_url": "",
     "ticket_url": "https://portlandevents.org/tickets/aaron-meyer-beaverton-patricia-reser-center-for-the-arts-saturday-december-19-2026-2-00-pm/",
@@ -1886,23 +1522,23 @@
     "venue": "Helium Comedy Club",
     "category": "Social",
     "categories": [
-      "Social",
       "Art",
-      "Sports",
       "Comedy",
       "Food + Drink",
       "Nightlife",
-      "Outdoors"
+      "Outdoors",
+      "Social",
+      "Sports"
     ],
     "adult": false,
     "tags": [
-      "Social",
       "Art",
-      "Sports",
       "Comedy",
       "Food + Drink",
       "Nightlife",
-      "Outdoors"
+      "Outdoors",
+      "Social",
+      "Sports"
     ],
     "event_url": "https://portland.heliumcomedy.com/shows/388226",
     "ticket_url": "",
@@ -1999,13 +1635,13 @@
     "venue": "Alberta Rose Theatre",
     "category": "Music",
     "categories": [
-      "Music",
-      "Art"
+      "Art",
+      "Music"
     ],
     "adult": false,
     "tags": [
-      "Music",
-      "Art"
+      "Art",
+      "Music"
     ],
     "event_url": "",
     "ticket_url": "https://portlandevents.org/tickets/a-very-george-michael-christmas-with-holcombe-waller-portland-alberta-rose-theatre-saturday-december-19-2026-5-00-pm/",
@@ -2072,6 +1708,50 @@
     "source": "Meetup Portland Singles",
     "source_url": "https://www.meetup.com/find/?keywords=singles&location=us--or--portland",
     "description": ""
+  },
+  {
+    "id": "timmy-no-brakes-20261219",
+    "title": "Timmy No Brakes",
+    "date": "2026-12-19",
+    "time": "7:00 PM",
+    "venue": "Helium Comedy Club - Portland",
+    "category": "Comedy",
+    "categories": [
+      "Comedy",
+      "Nightlife"
+    ],
+    "adult": false,
+    "tags": [
+      "Comedy",
+      "Nightlife"
+    ],
+    "event_url": "",
+    "ticket_url": "https://portlandevents.org/tickets/timmy-no-brakes-portland-saturday-december-19-2026-700-pm/",
+    "source": "Portland Events",
+    "source_url": "https://portlandevents.org/calendar/",
+    "description": "Comedy show: Timmy No Brakes at Helium Comedy Club - Portland in Portland, OR on Sat, December 19, 2026 at 7:00 PM."
+  },
+  {
+    "id": "eddie-pepitone-20261219",
+    "title": "Eddie Pepitone",
+    "date": "2026-12-19",
+    "time": "7:30 PM",
+    "venue": "Neon Room at Helium Comedy Club - Portland",
+    "category": "Comedy",
+    "categories": [
+      "Comedy",
+      "Nightlife"
+    ],
+    "adult": false,
+    "tags": [
+      "Comedy",
+      "Nightlife"
+    ],
+    "event_url": "",
+    "ticket_url": "https://portlandevents.org/tickets/eddie-pepitone-portland-neon-room-at-helium-comedy-club-portland-saturday-december-19-2026-7-30-pm/",
+    "source": "Portland Events",
+    "source_url": "https://portlandevents.org/calendar/",
+    "description": "Comedy show: Eddie Pepitone at Neon Room at Helium Comedy Club - Portland in Portland, OR on Sat, December 19, 2026 at 7:30 PM."
   },
   {
     "id": "hotwax-disco-glam-metal-punk-hiphop-20261219",
@@ -2264,23 +1944,23 @@
     "venue": "Helium Comedy Club",
     "category": "Social",
     "categories": [
-      "Social",
       "Art",
-      "Sports",
       "Comedy",
       "Food + Drink",
       "Nightlife",
-      "Outdoors"
+      "Outdoors",
+      "Social",
+      "Sports"
     ],
     "adult": false,
     "tags": [
-      "Social",
       "Art",
-      "Sports",
       "Comedy",
       "Food + Drink",
       "Nightlife",
-      "Outdoors"
+      "Outdoors",
+      "Social",
+      "Sports"
     ],
     "event_url": "https://portland.heliumcomedy.com/shows/388228",
     "ticket_url": "",
@@ -3083,17 +2763,17 @@
     "venue": "Viscount Dance Studios",
     "category": "Music",
     "categories": [
-      "Social",
-      "Music",
       "Art",
-      "Outdoors"
+      "Music",
+      "Outdoors",
+      "Social"
     ],
     "adult": false,
     "tags": [
-      "Music",
-      "Social",
       "Art",
-      "Outdoors"
+      "Music",
+      "Outdoors",
+      "Social"
     ],
     "event_url": "https://www.meetup.com/dancelife-portland-meetup/events/317857531/",
     "ticket_url": "",
@@ -3465,6 +3145,99 @@
     "description": "Show: Can Can's Twas The Night Before Nutcracker at Paris Theatre - Portland in Portland, OR on Sun, December 27, 2026 at 6:30 PM."
   },
   {
+    "id": "the-rocky-horror-picture-show-with-thom-hilton-20261227",
+    "title": "The Rocky Horror Picture Show with Thom Hilton",
+    "date": "2026-12-27",
+    "time": "7:00 AM",
+    "venue": "Clinton Street Theater",
+    "category": "Music",
+    "categories": [
+      "Music",
+      "Art"
+    ],
+    "adult": false,
+    "tags": [
+      "Music",
+      "Art"
+    ],
+    "event_url": "https://www.funpdx.com/e/the-rocky-horror-picture-show-with-thom-hilton-clinton-street-theater-2026-12-26/",
+    "ticket_url": "https://cstpdx.com/event/the-rocky-horror-picture-show-with-thom-hilton-23/",
+    "source": "FunPDX Meet People",
+    "source_url": "https://www.funpdx.com/meet-people-portland",
+    "description": "@ Come watch our intimate, scaled-back screening of the ultimate cult movie that has played weekly at the Clinton Street Theater since 1978. If youâve ever wanted to attend, but didnât know if youâd enjoy your first time, our special host for this evenin",
+    "endDate": "2026-12-27"
+  },
+  {
+    "id": "smash-disco-glam-metal-punk-hiphop-20261227",
+    "title": "SMASH disco~glam~metal~punk-hiphop",
+    "date": "2026-12-27",
+    "time": "7:30 AM",
+    "venue": "Dante's",
+    "category": "Other",
+    "categories": [
+      "Other"
+    ],
+    "adult": false,
+    "tags": [
+      "Other"
+    ],
+    "event_url": "https://www.funpdx.com/e/smash-disco-glam-metal-punk-hiphop-dantes-2026-12-26/",
+    "ticket_url": "https://www.ticketweb.com/event/smash-discoglammetalpunk-hiphop-dantes-tickets/14053144",
+    "source": "FunPDX Meet People",
+    "source_url": "https://www.funpdx.com/meet-people-portland",
+    "description": ""
+  },
+  {
+    "id": "sunday-funday-drag-brunch-at-darcelle-xv-20261227",
+    "title": "Sunday Funday Drag Brunch at Darcelle XV",
+    "date": "2026-12-27",
+    "time": "8:30 PM",
+    "venue": "Darcelle XV & Co.",
+    "category": "Sports",
+    "categories": [
+      "Sports",
+      "Nightlife",
+      "Outdoors"
+    ],
+    "adult": false,
+    "tags": [
+      "Sports",
+      "Nightlife",
+      "Outdoors"
+    ],
+    "event_url": "https://www.funpdx.com/e/sunday-funday-drag-brunch-at-darcelle-xv-2026-12-27/",
+    "ticket_url": "",
+    "source": "FunPDX Meet People",
+    "source_url": "https://www.funpdx.com/meet-people-portland",
+    "description": "Weekly drag brunch at Darcelle XV & Co., Portland's legendary drag showplace downtown â big performances, bigger laughs. Doors 11:30am, show 12:30pm. 21+.",
+    "endDate": "2026-12-27"
+  },
+  {
+    "id": "melange-a-queer-and-p-o-c-variety-show-20261228",
+    "title": "Melange: A Queer and P.O.C. Variety Show",
+    "date": "2026-12-28",
+    "time": "2:00 AM",
+    "venue": "Clinton Street Theater",
+    "category": "Music",
+    "categories": [
+      "Music",
+      "Art",
+      "Nightlife"
+    ],
+    "adult": false,
+    "tags": [
+      "Music",
+      "Art",
+      "Nightlife"
+    ],
+    "event_url": "https://www.funpdx.com/e/melange-a-queer-and-p-o-c-variety-show-clinton-street-theater-2026-12-27/",
+    "ticket_url": "https://cstpdx.com/event/melange-a-queer-and-p-o-c-variety-show-14/",
+    "source": "FunPDX Meet People",
+    "source_url": "https://www.funpdx.com/meet-people-portland",
+    "description": "@ 21+ DRAG! BURLESQUE! MUSIC! CIRCUS! RAFFLES! AND SO MUCH MORE! Prepare to be amazed by our vibrant cast, friendly crowd, and interactive production! Whether you're a seasoned fan or new to the scene, Melange is perfect for anyone looking for a night of pure ",
+    "endDate": "2026-12-28"
+  },
+  {
     "id": "helium-presents-nick-thune-20261228",
     "title": "Helium Presents: Nick Thune",
     "date": "2026-12-28",
@@ -3515,6 +3288,53 @@
     "source": "Helium Comedy Portland",
     "source_url": "https://portland.heliumcomedy.com/",
     "description": "With a home base at the legendary Hollywood Improv and a coveted spot as a Paid Regular at The Comedy Store, Kelly has cemented her status as one of the best acts in the industry. This past year, Kelly featured for Anthony Jeselnik all over the globe, from Eur"
+  },
+  {
+    "id": "sunday-night-open-mic-at-laurelthirst-20261228",
+    "title": "Sunday Night Open Mic at LaurelThirst",
+    "date": "2026-12-28",
+    "time": "4:00 AM",
+    "venue": "LaurelThirst Public House",
+    "category": "Music",
+    "categories": [
+      "Music",
+      "Sports",
+      "Outdoors"
+    ],
+    "adult": false,
+    "tags": [
+      "Music",
+      "Sports",
+      "Outdoors"
+    ],
+    "event_url": "https://www.funpdx.com/e/sunday-night-open-mic-at-laurelthirst-laurelthirst-public-house-2026-12-27/",
+    "ticket_url": "",
+    "source": "FunPDX Meet People",
+    "source_url": "https://www.funpdx.com/meet-people-portland",
+    "description": "A Portland songwriter institution: sign up at 8pm, music runs 9 to 11:30pm at this NE Glisan roadhouse. Famously supportive room for first-timers and regulars alike. Free.",
+    "endDate": "2026-12-28"
+  },
+  {
+    "id": "church-of-hive-20261228",
+    "title": "Church of Hive",
+    "date": "2026-12-28",
+    "time": "5:00 AM",
+    "venue": "Star Theater",
+    "category": "Art",
+    "categories": [
+      "Art",
+      "Nightlife"
+    ],
+    "adult": false,
+    "tags": [
+      "Art",
+      "Nightlife"
+    ],
+    "event_url": "https://www.funpdx.com/e/church-of-hive-star-theater-2026-12-27/",
+    "ticket_url": "https://www.ticketweb.com/event/church-of-hive-star-theater-tickets/14972273",
+    "source": "FunPDX Meet People",
+    "source_url": "https://www.funpdx.com/meet-people-portland",
+    "description": "CHURCH OF HIVEgothic - industrial - darkwave - dance party 9pm : $5 : 21+"
   },
   {
     "id": "conversational-lube-new-venue-ur-fav-live-comedy-dating-show-20261228",
@@ -5995,6 +5815,32 @@
     "description": "The world has so many problems that Ify Nwadiwe and Erika Ishii are dying to solve. Some of them may already have been solved, but they’re going to solve them better! After that, they’ll take your questions and do some improv based on the enlightened talking p"
   },
   {
+    "id": "the-neon-room-at-helium-stoney-mcblaze-20270129",
+    "title": "The Neon Room at Helium: Stoney McBlaze",
+    "date": "2027-01-29",
+    "time": "3:30 AM",
+    "venue": "Helium Comedy Club",
+    "category": "Sports",
+    "categories": [
+      "Sports",
+      "Comedy",
+      "Food + Drink",
+      "Nightlife"
+    ],
+    "adult": false,
+    "tags": [
+      "Sports",
+      "Comedy",
+      "Food + Drink",
+      "Nightlife"
+    ],
+    "event_url": "https://portland.heliumcomedy.com/shows/383434",
+    "ticket_url": "",
+    "source": "Helium Comedy Portland",
+    "source_url": "https://portland.heliumcomedy.com/",
+    "description": "Austin Kress aka STONEY MCBLAZE is a Los Angeles-based comedian. Austin was recently a featured comedian at the Asheville Comedy Festival. He recently starred in a viral commercial for Toon Blast opposite Giancarlo Esposito. He was a correspondent for the X GA"
+  },
+  {
     "id": "the-neon-room-reg-thomas-20270130",
     "title": "The Neon Room: Reg Thomas",
     "date": "2027-01-30",
@@ -6499,6 +6345,36 @@
     "description": "Luis Lopez is a stand up comedian in New York City. He’s a regular at several clubs around the city including New York Comedy Club, The Stand, and more. Luis was a 2023 Comic to Watch for New York Comedy Festival. He was a finalist in the New York Comedy Club "
   },
   {
+    "id": "the-neon-room-at-helium-martin-urbano-20270212",
+    "title": "The Neon Room at Helium: Martin Urbano",
+    "date": "2027-02-12",
+    "time": "3:30 AM",
+    "venue": "Helium Comedy Club",
+    "category": "Art",
+    "categories": [
+      "Art",
+      "Sports",
+      "Comedy",
+      "Food + Drink",
+      "Nightlife",
+      "Outdoors"
+    ],
+    "adult": false,
+    "tags": [
+      "Art",
+      "Sports",
+      "Comedy",
+      "Food + Drink",
+      "Nightlife",
+      "Outdoors"
+    ],
+    "event_url": "https://portland.heliumcomedy.com/shows/400443",
+    "ticket_url": "",
+    "source": "Helium Comedy Portland",
+    "source_url": "https://portland.heliumcomedy.com/",
+    "description": "Martin Urbano is a Mexican-American writer and stand-up comedian. He has written for THE TONIGHT SHOW WITH JIMMY FALLON, DANNY BROWN’S HOUSE (Viceland), and the NATIONAL LAMPOON COMEDY HOUR. His stand-up special, The Apology Comeback Tour—filmed in Austin, Tex"
+  },
+  {
     "id": "the-neon-room-at-helium-bonnie-mcfarlane-20270212",
     "title": "The Neon Room at Helium: Bonnie McFarlane",
     "date": "2027-02-12",
@@ -6585,6 +6461,36 @@
     "source": "Helium Comedy Portland",
     "source_url": "https://portland.heliumcomedy.com/",
     "description": "Bonnie McFarlane is a nationally touring comedian, writer, director, and podcast host known for her razor-sharp wit, fearless honesty, and unique voice in comedy. She has performed on some of the biggest stages in comedy, including \"The Late Show with Stephen "
+  },
+  {
+    "id": "the-neon-room-at-helium-martin-urbano-20270213",
+    "title": "The Neon Room at Helium: Martin Urbano",
+    "date": "2027-02-13",
+    "time": "3:30 AM",
+    "venue": "Helium Comedy Club",
+    "category": "Art",
+    "categories": [
+      "Art",
+      "Sports",
+      "Comedy",
+      "Food + Drink",
+      "Nightlife",
+      "Outdoors"
+    ],
+    "adult": false,
+    "tags": [
+      "Art",
+      "Sports",
+      "Comedy",
+      "Food + Drink",
+      "Nightlife",
+      "Outdoors"
+    ],
+    "event_url": "https://portland.heliumcomedy.com/shows/400441",
+    "ticket_url": "",
+    "source": "Helium Comedy Portland",
+    "source_url": "https://portland.heliumcomedy.com/",
+    "description": "Martin Urbano is a Mexican-American writer and stand-up comedian. He has written for THE TONIGHT SHOW WITH JIMMY FALLON, DANNY BROWN’S HOUSE (Viceland), and the NATIONAL LAMPOON COMEDY HOUR. His stand-up special, The Apology Comeback Tour—filmed in Austin, Tex"
   },
   {
     "id": "astrology-sapphic-speed-dating-20270213",
@@ -6691,6 +6597,36 @@
     "source": "Helium Comedy Portland",
     "source_url": "https://portland.heliumcomedy.com/",
     "description": "Bonnie McFarlane is a nationally touring comedian, writer, director, and podcast host known for her razor-sharp wit, fearless honesty, and unique voice in comedy. She has performed on some of the biggest stages in comedy, including \"The Late Show with Stephen "
+  },
+  {
+    "id": "the-neon-room-at-helium-martin-urbano-20270214",
+    "title": "The Neon Room at Helium: Martin Urbano",
+    "date": "2027-02-14",
+    "time": "3:30 AM",
+    "venue": "Helium Comedy Club",
+    "category": "Art",
+    "categories": [
+      "Art",
+      "Sports",
+      "Comedy",
+      "Food + Drink",
+      "Nightlife",
+      "Outdoors"
+    ],
+    "adult": false,
+    "tags": [
+      "Art",
+      "Sports",
+      "Comedy",
+      "Food + Drink",
+      "Nightlife",
+      "Outdoors"
+    ],
+    "event_url": "https://portland.heliumcomedy.com/shows/400444",
+    "ticket_url": "",
+    "source": "Helium Comedy Portland",
+    "source_url": "https://portland.heliumcomedy.com/",
+    "description": "Martin Urbano is a Mexican-American writer and stand-up comedian. He has written for THE TONIGHT SHOW WITH JIMMY FALLON, DANNY BROWN’S HOUSE (Viceland), and the NATIONAL LAMPOON COMEDY HOUR. His stand-up special, The Apology Comeback Tour—filmed in Austin, Tex"
   },
   {
     "id": "helium-presents-gareth-reynolds-20270215",
@@ -8957,16 +8893,16 @@
     "venue": "Helium Comedy Club",
     "category": "Music",
     "categories": [
-      "Music",
       "Comedy",
       "Food + Drink",
+      "Music",
       "Nightlife"
     ],
     "adult": false,
     "tags": [
-      "Music",
       "Comedy",
       "Food + Drink",
+      "Music",
       "Nightlife"
     ],
     "event_url": "https://portland.heliumcomedy.com/shows/400770",
@@ -9013,16 +8949,16 @@
     "venue": "Helium Comedy Club",
     "category": "Music",
     "categories": [
-      "Music",
       "Comedy",
       "Food + Drink",
+      "Music",
       "Nightlife"
     ],
     "adult": false,
     "tags": [
-      "Music",
       "Comedy",
       "Food + Drink",
+      "Music",
       "Nightlife"
     ],
     "event_url": "https://portland.heliumcomedy.com/shows/400773",
@@ -9131,16 +9067,16 @@
     "venue": "Helium Comedy Club",
     "category": "Music",
     "categories": [
-      "Music",
       "Comedy",
       "Food + Drink",
+      "Music",
       "Nightlife"
     ],
     "adult": false,
     "tags": [
-      "Music",
       "Comedy",
       "Food + Drink",
+      "Music",
       "Nightlife"
     ],
     "event_url": "https://portland.heliumcomedy.com/shows/400772",
@@ -9157,19 +9093,19 @@
     "venue": "Helium Comedy Club",
     "category": "Social",
     "categories": [
-      "Social",
       "Art",
       "Comedy",
       "Food + Drink",
-      "Nightlife"
+      "Nightlife",
+      "Social"
     ],
     "adult": false,
     "tags": [
-      "Social",
       "Art",
       "Comedy",
       "Food + Drink",
-      "Nightlife"
+      "Nightlife",
+      "Social"
     ],
     "event_url": "https://portland.heliumcomedy.com/shows/400763",
     "ticket_url": "",
@@ -10535,18 +10471,18 @@
     "venue": "Helium Comedy Club",
     "category": "Music",
     "categories": [
-      "Music",
       "Art",
       "Comedy",
       "Food + Drink",
+      "Music",
       "Nightlife"
     ],
     "adult": false,
     "tags": [
-      "Music",
       "Art",
       "Comedy",
       "Food + Drink",
+      "Music",
       "Nightlife"
     ],
     "event_url": "https://portland.heliumcomedy.com/shows/392126",
@@ -10591,18 +10527,18 @@
     "venue": "Helium Comedy Club",
     "category": "Music",
     "categories": [
-      "Music",
       "Art",
       "Comedy",
       "Food + Drink",
+      "Music",
       "Nightlife"
     ],
     "adult": false,
     "tags": [
-      "Music",
       "Art",
       "Comedy",
       "Food + Drink",
+      "Music",
       "Nightlife"
     ],
     "event_url": "https://portland.heliumcomedy.com/shows/392129",
@@ -10647,18 +10583,18 @@
     "venue": "Helium Comedy Club",
     "category": "Music",
     "categories": [
-      "Music",
       "Art",
       "Comedy",
       "Food + Drink",
+      "Music",
       "Nightlife"
     ],
     "adult": false,
     "tags": [
-      "Music",
       "Art",
       "Comedy",
       "Food + Drink",
+      "Music",
       "Nightlife"
     ],
     "event_url": "https://portland.heliumcomedy.com/shows/392128",

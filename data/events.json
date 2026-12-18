@@ -1774,6 +1774,128 @@
     "description": ""
   },
   {
+    "id": "grass-with-class-band-of-comerados-alder-street-20261219",
+    "title": "Grass with Class: Band of Comerados & Alder Street",
+    "date": "2026-12-19",
+    "time": "8:00 PM",
+    "venue": "Polaris Hall",
+    "category": "Music",
+    "categories": [
+      "Music"
+    ],
+    "adult": false,
+    "tags": [
+      "Music"
+    ],
+    "event_url": "",
+    "ticket_url": "https://portlandevents.org/tickets/grass-with-class-band-of-comerados-and-alder-street-portland-polaris-hall-saturday-december-19-2026-8-00-pm/",
+    "source": "Portland Events",
+    "source_url": "https://portlandevents.org/calendar/",
+    "description": "Concert: Grass with Class: Band of Comerados & Alder Street at Polaris Hall in Portland, OR on Sat, December 19, 2026 at 8:00 PM."
+  },
+  {
+    "id": "lilla-s-soulful-christmas-20261219",
+    "title": "Lilla's Soulful Christmas",
+    "date": "2026-12-19",
+    "time": "8:00 PM",
+    "venue": "Jack London Revue",
+    "category": "Music",
+    "categories": [
+      "Music"
+    ],
+    "adult": false,
+    "tags": [
+      "Music"
+    ],
+    "event_url": "",
+    "ticket_url": "https://portlandevents.org/tickets/lillas-soulful-christmas-portland-jack-london-revue-saturday-december-19-2026-8-00-pm/",
+    "source": "Portland Events",
+    "source_url": "https://portlandevents.org/calendar/",
+    "description": "Concert: Lilla's Soulful Christmas at Jack London Revue in Portland, OR on Sat, December 19, 2026 at 8:00 PM."
+  },
+  {
+    "id": "one11twenty-20261219",
+    "title": "One11Twenty",
+    "date": "2026-12-19",
+    "time": "8:00 PM",
+    "venue": "McMenamins White Eagle Saloon",
+    "category": "Music",
+    "categories": [
+      "Music"
+    ],
+    "adult": false,
+    "tags": [
+      "Music"
+    ],
+    "event_url": "",
+    "ticket_url": "https://portlandevents.org/tickets/one11twenty-portland-mcmenamins-white-eagle-saloon-saturday-december-19-2026-8-00-pm/",
+    "source": "Portland Events",
+    "source_url": "https://portlandevents.org/calendar/",
+    "description": "Concert: One11Twenty at McMenamins White Eagle Saloon in Portland, OR on Sat, December 19, 2026 at 8:00 PM."
+  },
+  {
+    "id": "the-true-loves-20261219",
+    "title": "The True Loves",
+    "date": "2026-12-19",
+    "time": "8:00 PM",
+    "venue": "Aladdin Theater",
+    "category": "Music",
+    "categories": [
+      "Music",
+      "Art"
+    ],
+    "adult": false,
+    "tags": [
+      "Music",
+      "Art"
+    ],
+    "event_url": "",
+    "ticket_url": "https://portlandevents.org/tickets/the-true-loves-portland-aladdin-theater-saturday-december-19-2026-8-00-pm/",
+    "source": "Portland Events",
+    "source_url": "https://portlandevents.org/calendar/",
+    "description": "Concert: The True Loves at Aladdin Theater in Portland, OR on Sat, December 19, 2026 at 8:00 PM."
+  },
+  {
+    "id": "mitch-his-merry-melody-makers-20261219",
+    "title": "Mitch & His Merry Melody Makers",
+    "date": "2026-12-19",
+    "time": "8:30 PM",
+    "venue": "Mississippi Studios",
+    "category": "Music",
+    "categories": [
+      "Music"
+    ],
+    "adult": false,
+    "tags": [
+      "Music"
+    ],
+    "event_url": "",
+    "ticket_url": "https://portlandevents.org/tickets/mitch-and-his-merry-melody-makers-portland-mississippi-studios-saturday-december-19-2026-8-30-pm/",
+    "source": "Portland Events",
+    "source_url": "https://portlandevents.org/calendar/",
+    "description": "Concert: Mitch & His Merry Melody Makers at Mississippi Studios in Portland, OR on Sat, December 19, 2026 at 8:30 PM."
+  },
+  {
+    "id": "laffy-taffy-nice-and-naughty-edition-20261219",
+    "title": "Laffy Taffy: Nice and Naughty Edition",
+    "date": "2026-12-19",
+    "time": "9:00 PM",
+    "venue": "Holocene",
+    "category": "Music",
+    "categories": [
+      "Music"
+    ],
+    "adult": false,
+    "tags": [
+      "Music"
+    ],
+    "event_url": "",
+    "ticket_url": "https://portlandevents.org/tickets/laffy-taffy-nice-and-naughty-edition-portland-holocene-saturday-december-19-2026-9-00-pm/",
+    "source": "Portland Events",
+    "source_url": "https://portlandevents.org/calendar/",
+    "description": "Concert: Laffy Taffy: Nice and Naughty Edition at Holocene in Portland, OR on Sat, December 19, 2026 at 9:00 PM."
+  },
+  {
     "id": "portland-new-friends-single-professionals-mixer-33-42-group-20261219",
     "title": "Portland New Friends - Single Professionals Mixer (33-42 group)",
     "date": "2026-12-19",
@@ -3071,6 +3193,28 @@
     "description": ""
   },
   {
+    "id": "amble-ramble-two-lungs-one-park-20261227",
+    "title": "Amble & Ramble: Two Lungs, One Park",
+    "date": "2026-12-27",
+    "time": "11:00 PM",
+    "venue": "Laurelhurst Park Comfort Station",
+    "category": "Social",
+    "categories": [
+      "Social",
+      "Outdoors"
+    ],
+    "adult": false,
+    "tags": [
+      "Social",
+      "Outdoors"
+    ],
+    "event_url": "https://www.meetup.com/portland-amble-ramble/events/317870393/",
+    "ticket_url": "",
+    "source": "Meetup Portland Singles",
+    "source_url": "https://www.meetup.com/find/?keywords=singles&location=us--or--portland",
+    "description": "Here we go, ready for a redo! I was so looking forward to what was going to be one of our largest events ever (270 RSVPs!) on 12/13 when my left lung decided to collapse and I spent the day in the ER. Thankfully I’m good as new and ready to lead us in our seco"
+  },
+  {
     "id": "helium-presents-stand-up-confidential-20261227",
     "title": "Helium Presents: Stand-Up Confidential",
     "date": "2026-12-27",
@@ -3152,13 +3296,13 @@
     "venue": "Clinton Street Theater",
     "category": "Music",
     "categories": [
-      "Music",
-      "Art"
+      "Art",
+      "Music"
     ],
     "adult": false,
     "tags": [
-      "Music",
-      "Art"
+      "Art",
+      "Music"
     ],
     "event_url": "https://www.funpdx.com/e/the-rocky-horror-picture-show-with-thom-hilton-clinton-street-theater-2026-12-26/",
     "ticket_url": "https://cstpdx.com/event/the-rocky-horror-picture-show-with-thom-hilton-23/",
@@ -3195,15 +3339,15 @@
     "venue": "Darcelle XV & Co.",
     "category": "Sports",
     "categories": [
-      "Sports",
       "Nightlife",
-      "Outdoors"
+      "Outdoors",
+      "Sports"
     ],
     "adult": false,
     "tags": [
-      "Sports",
       "Nightlife",
-      "Outdoors"
+      "Outdoors",
+      "Sports"
     ],
     "event_url": "https://www.funpdx.com/e/sunday-funday-drag-brunch-at-darcelle-xv-2026-12-27/",
     "ticket_url": "",
@@ -3220,14 +3364,14 @@
     "venue": "Clinton Street Theater",
     "category": "Music",
     "categories": [
-      "Music",
       "Art",
+      "Music",
       "Nightlife"
     ],
     "adult": false,
     "tags": [
-      "Music",
       "Art",
+      "Music",
       "Nightlife"
     ],
     "event_url": "https://www.funpdx.com/e/melange-a-queer-and-p-o-c-variety-show-clinton-street-theater-2026-12-27/",
@@ -3298,14 +3442,14 @@
     "category": "Music",
     "categories": [
       "Music",
-      "Sports",
-      "Outdoors"
+      "Outdoors",
+      "Sports"
     ],
     "adult": false,
     "tags": [
       "Music",
-      "Sports",
-      "Outdoors"
+      "Outdoors",
+      "Sports"
     ],
     "event_url": "https://www.funpdx.com/e/sunday-night-open-mic-at-laurelthirst-laurelthirst-public-house-2026-12-27/",
     "ticket_url": "",
@@ -3337,6 +3481,88 @@
     "description": "CHURCH OF HIVEgothic - industrial - darkwave - dance party 9pm : $5 : 21+"
   },
   {
+    "id": "drag-aoke-at-suki-s-bar-20261228",
+    "title": "Drag-aoke at Suki's Bar",
+    "date": "2026-12-28",
+    "time": "5:00 AM",
+    "venue": "Suki's Bar",
+    "category": "Music",
+    "categories": [
+      "Music",
+      "Art",
+      "Nightlife"
+    ],
+    "adult": false,
+    "tags": [
+      "Music",
+      "Art",
+      "Nightlife"
+    ],
+    "event_url": "https://www.funpdx.com/e/drag-aoke-at-sukis-bar-2026-12-27/",
+    "ticket_url": "",
+    "source": "FunPDX Meet People",
+    "source_url": "https://www.funpdx.com/meet-people-portland",
+    "description": "Suki's beloved karaoke night gets a drag twist every Sunday at the Hawthorne location â sing your heart out alongside the house queens. 21+.",
+    "endDate": "2026-12-28"
+  },
+  {
+    "id": "stripparaoke-at-devils-point-20261228",
+    "title": "Stripparaoke at Devils Point",
+    "date": "2026-12-28",
+    "time": "5:00 AM",
+    "venue": "Devils Point",
+    "category": "Music",
+    "categories": [
+      "Music",
+      "Art",
+      "Sports",
+      "Nightlife",
+      "Outdoors"
+    ],
+    "adult": false,
+    "tags": [
+      "Music",
+      "Art",
+      "Sports",
+      "Nightlife",
+      "Outdoors"
+    ],
+    "event_url": "https://www.funpdx.com/e/stripparaoke-at-devils-point-2026-12-27/",
+    "ticket_url": "",
+    "source": "FunPDX Meet People",
+    "source_url": "https://www.funpdx.com/meet-people-portland",
+    "description": "The only-in-Portland original: karaoke shared with the stage's dancers, running since 2005 at this Foster-Powell punk dive/strip club. $5 cover. 21+.",
+    "endDate": "2026-12-28"
+  },
+  {
+    "id": "sinferno-cabaret-20261228",
+    "title": "Sinferno Cabaret",
+    "date": "2026-12-28",
+    "time": "6:00 AM",
+    "venue": "Dante's",
+    "category": "Music",
+    "categories": [
+      "Music",
+      "Art",
+      "Sports",
+      "Nightlife",
+      "Outdoors"
+    ],
+    "adult": false,
+    "tags": [
+      "Music",
+      "Art",
+      "Sports",
+      "Nightlife",
+      "Outdoors"
+    ],
+    "event_url": "https://www.funpdx.com/e/sinferno-cabaret-dantes-2026-12-27/",
+    "ticket_url": "https://www.ticketweb.com/event/sinferno-cabaret-dantes-tickets/14230944",
+    "source": "FunPDX Meet People",
+    "source_url": "https://www.funpdx.com/meet-people-portland",
+    "description": "Voted by BURLESQUE MAGAZINE as one of the Top 10 Burlesque shows in the USA! A sinful circus of burlesque, fire-dancing, DJs & debauchery. Every Sunday night for 20 years...the longest-running weekly cabaret show on the west coast! SEATING IS LIMITED and is fi"
+  },
+  {
     "id": "conversational-lube-new-venue-ur-fav-live-comedy-dating-show-20261228",
     "title": "Conversational Lube - *NEW VENUE!!!* ur fav LIVE comedy dating show!!",
     "date": "2026-12-28",
@@ -3360,6 +3586,28 @@
     "source_url": "https://www.eventbrite.com/d/or--portland/speed-dating/",
     "description": "CONVERSATIONAL LUBE: The first LIVE comedy dating show!! All for YOUR pleasure....",
     "endDate": "2026-12-28"
+  },
+  {
+    "id": "beaverton-bike-happy-hour-20261229",
+    "title": "Beaverton Bike Happy Hour",
+    "date": "2026-12-29",
+    "time": "12:30 AM",
+    "venue": "BGs Food Cartel",
+    "category": "Art",
+    "categories": [
+      "Art",
+      "Food + Drink"
+    ],
+    "adult": false,
+    "tags": [
+      "Art",
+      "Food + Drink"
+    ],
+    "event_url": "https://www.funpdx.com/e/beaverton-bike-happy-hour-bgs-food-cartel-2026-12-28/",
+    "ticket_url": "https://shift2bikes.org/calendar/event-23115",
+    "source": "FunPDX Meet People",
+    "source_url": "https://www.funpdx.com/meet-people-portland",
+    "description": "Join us on the westside for Bike Happy Hour, hosted by Ride_Westside Meet new friends and old, hang out, grab a beverage (alcoholic or not), grab some food (optional), and let's talk bikes! Everyone welcome! Every 2nd and 4th Monday, 4:30 to 7 p.m. We are usua"
   },
   {
     "id": "special-event-lavelle-dontae-20261229",
@@ -4286,6 +4534,50 @@
     "description": "Francisco Ramos has crafted a fan base by leaning into his warm & energetic style of comedy. He's emerging as one of the up and coming comics of his generation. He can be seen in the recurring character of Felix in the outstanding new show on Netflix - GENTEFI"
   },
   {
+    "id": "singles-human-bingo-35-20270107",
+    "title": "Singles Human Bingo (35+)",
+    "date": "2027-01-07",
+    "time": "7:00 PM",
+    "venue": "WonderLove",
+    "category": "Singles",
+    "categories": [
+      "Singles",
+      "Social"
+    ],
+    "adult": false,
+    "tags": [
+      "Singles",
+      "Social"
+    ],
+    "event_url": "https://www.meetup.com/thursday-portland/events/317858204/",
+    "ticket_url": "",
+    "source": "Meetup Portland Singles",
+    "source_url": "https://www.meetup.com/find/?keywords=singles&location=us--or--portland",
+    "description": "**This is not a free event. *[Grab your tickets here!](https://thecupidsociety.com/events)*** Singles over the age of 35, this one's for you 😉💘 We'll be"
+  },
+  {
+    "id": "singles-human-bingo-35-20270108",
+    "title": "Singles Human Bingo (35+)",
+    "date": "2027-01-08",
+    "time": "3:00 AM",
+    "venue": "WonderLove",
+    "category": "Singles",
+    "categories": [
+      "Singles",
+      "Social"
+    ],
+    "adult": false,
+    "tags": [
+      "Singles",
+      "Social"
+    ],
+    "event_url": "https://www.meetup.com/thursday-portland/events/317858204/",
+    "ticket_url": "",
+    "source": "Meetup Portland Singles",
+    "source_url": "https://www.meetup.com/find/?keywords=singles&location=us--or--portland",
+    "description": "**This is not a free event. *[Grab your tickets here!](https://thecupidsociety.com/events)*** Singles over the age of 35, this one's for you 😉💘 We'll be in the WonderLove lounge on **Thursday, Jan 7** playing Human Bingo! Here's how it works: Guests will be gi"
+  },
+  {
     "id": "the-neon-room-at-helium-stoney-mcblaze-20270108",
     "title": "The Neon Room at Helium: Stoney McBlaze",
     "date": "2027-01-08",
@@ -4716,6 +5008,50 @@
     "source": "Helium Comedy Portland",
     "source_url": "https://portland.heliumcomedy.com/",
     "description": "Born in Brooklyn and raised in an orthodox Jewish home, Olga Namer was married by 17 and divorced by 20 (it’s a long story - come see my set!). Inspired by Sarah Silverman and Larry David, Olga brings her unique point of view of life to her comedy that has bee"
+  },
+  {
+    "id": "singles-energy-elixir-mixer-20270113",
+    "title": "Singles Energy & Elixir Mixer",
+    "date": "2027-01-13",
+    "time": "7:00 PM",
+    "venue": "Nalu Kava Lounge Tea House",
+    "category": "Singles",
+    "categories": [
+      "Singles",
+      "Social"
+    ],
+    "adult": false,
+    "tags": [
+      "Social",
+      "Singles"
+    ],
+    "event_url": "https://www.meetup.com/thursday-portland/events/317858235/",
+    "ticket_url": "",
+    "source": "Meetup Portland Singles",
+    "source_url": "https://www.meetup.com/find/?keywords=singles&location=us--or--portland",
+    "description": "**This is not a free event. *[Grab your tickets here!](https://thecupidsociety.com/events)*** Wondering what 2027 will bring in for you? Leave it to the pr"
+  },
+  {
+    "id": "singles-energy-elixir-mixer-20270114",
+    "title": "Singles Energy & Elixir Mixer",
+    "date": "2027-01-14",
+    "time": "3:00 AM",
+    "venue": "Nalu Kava Lounge Tea House",
+    "category": "Singles",
+    "categories": [
+      "Singles",
+      "Social"
+    ],
+    "adult": false,
+    "tags": [
+      "Social",
+      "Singles"
+    ],
+    "event_url": "https://www.meetup.com/thursday-portland/events/317858235/",
+    "ticket_url": "",
+    "source": "Meetup Portland Singles",
+    "source_url": "https://www.meetup.com/find/?keywords=singles&location=us--or--portland",
+    "description": "**This is not a free event. *[Grab your tickets here!](https://thecupidsociety.com/events)*** Wondering what 2027 will bring in for you? Leave it to the professionals! ✨ We're teaming up with Sun Seer Studios (aura photography) & Venus Stevens (tarot / astrolo"
   },
   {
     "id": "special-event-grace-helbig-mamrie-hart-present-this-might-get-weird-20270114",
@@ -5379,6 +5715,52 @@
     "endDate": "2027-01-20"
   },
   {
+    "id": "singles-climbing-night-20270121",
+    "title": "Singles Climbing Night",
+    "date": "2027-01-21",
+    "time": "7:00 PM",
+    "venue": "Skyhook Bouldering",
+    "category": "Singles",
+    "categories": [
+      "Singles",
+      "Social"
+    ],
+    "adult": false,
+    "tags": [
+      "Singles",
+      "Social"
+    ],
+    "event_url": "https://www.meetup.com/thursday-portland/events/317858217/",
+    "ticket_url": "",
+    "source": "Meetup Portland Singles",
+    "source_url": "https://www.meetup.com/find/?keywords=singles&location=us--or--portland",
+    "description": "**This is not a free event. *[Grab your tickets here!](https://thecupidsociety.com/events)*** New Year, New You? Maybe you should try a new hobby! 👀 We'l"
+  },
+  {
+    "id": "singles-climbing-night-20270122",
+    "title": "Singles Climbing Night",
+    "date": "2027-01-22",
+    "time": "3:00 AM",
+    "venue": "Skyhook Bouldering",
+    "category": "Singles",
+    "categories": [
+      "Singles",
+      "Social",
+      "Art"
+    ],
+    "adult": false,
+    "tags": [
+      "Social",
+      "Singles",
+      "Art"
+    ],
+    "event_url": "https://www.meetup.com/thursday-portland/events/317858217/",
+    "ticket_url": "",
+    "source": "Meetup Portland Singles",
+    "source_url": "https://www.meetup.com/find/?keywords=singles&location=us--or--portland",
+    "description": "**This is not a free event. *[Grab your tickets here!](https://thecupidsociety.com/events)*** New Year, New You? Maybe you should try a new hobby! 👀 We'll be at Skyhook on **Thursday, Jan 21** for our Singles Climb night! 💘 Any skill level is welcome! Boulderi"
+  },
+  {
     "id": "special-event-nate-jackson-20270123",
     "title": "Special Event: Nate Jackson",
     "date": "2027-01-23",
@@ -5822,17 +6204,17 @@
     "venue": "Helium Comedy Club",
     "category": "Sports",
     "categories": [
-      "Sports",
       "Comedy",
       "Food + Drink",
-      "Nightlife"
+      "Nightlife",
+      "Sports"
     ],
     "adult": false,
     "tags": [
-      "Sports",
       "Comedy",
       "Food + Drink",
-      "Nightlife"
+      "Nightlife",
+      "Sports"
     ],
     "event_url": "https://portland.heliumcomedy.com/shows/383434",
     "ticket_url": "",
@@ -6353,20 +6735,20 @@
     "category": "Art",
     "categories": [
       "Art",
-      "Sports",
       "Comedy",
       "Food + Drink",
       "Nightlife",
-      "Outdoors"
+      "Outdoors",
+      "Sports"
     ],
     "adult": false,
     "tags": [
       "Art",
-      "Sports",
       "Comedy",
       "Food + Drink",
       "Nightlife",
-      "Outdoors"
+      "Outdoors",
+      "Sports"
     ],
     "event_url": "https://portland.heliumcomedy.com/shows/400443",
     "ticket_url": "",
@@ -6471,20 +6853,20 @@
     "category": "Art",
     "categories": [
       "Art",
-      "Sports",
       "Comedy",
       "Food + Drink",
       "Nightlife",
-      "Outdoors"
+      "Outdoors",
+      "Sports"
     ],
     "adult": false,
     "tags": [
       "Art",
-      "Sports",
       "Comedy",
       "Food + Drink",
       "Nightlife",
-      "Outdoors"
+      "Outdoors",
+      "Sports"
     ],
     "event_url": "https://portland.heliumcomedy.com/shows/400441",
     "ticket_url": "",
@@ -6607,20 +6989,20 @@
     "category": "Art",
     "categories": [
       "Art",
-      "Sports",
       "Comedy",
       "Food + Drink",
       "Nightlife",
-      "Outdoors"
+      "Outdoors",
+      "Sports"
     ],
     "adult": false,
     "tags": [
       "Art",
-      "Sports",
       "Comedy",
       "Food + Drink",
       "Nightlife",
-      "Outdoors"
+      "Outdoors",
+      "Sports"
     ],
     "event_url": "https://portland.heliumcomedy.com/shows/400444",
     "ticket_url": "",

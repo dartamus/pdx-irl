@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-18T18:10:35.374817+00:00",
-  "eventCount": 443,
-  "rawFound": 307,
+  "updatedAt": "2026-12-19T17:40:50.096647+00:00",
+  "eventCount": 449,
+  "rawFound": 316,
   "duplicatesWithinFresh": 1,
   "sources": [
     {
@@ -24,14 +24,12 @@
     },
     {
       "source": "Portland Events",
-      "found": 23,
+      "found": 32,
       "ok": true,
       "candidatePages": 14,
       "pagesChecked": 14,
       "rejectedNoDirectLink": 0,
-      "errors": [
-        "HTTPSConnectionPool(host='portlandevents.org', port=443): Read timed out. (read timeout=12)"
-      ]
+      "errors": []
     },
     {
       "source": "PDX Pipeline",
@@ -48,8 +46,8 @@
       "source": "Shuffle Dating Portland",
       "found": 0,
       "ok": true,
-      "candidatePages": 6,
-      "pagesChecked": 6,
+      "candidatePages": 7,
+      "pagesChecked": 7,
       "rejectedNoDirectLink": 0,
       "errors": []
     },
@@ -130,12 +128,14 @@
     },
     {
       "source": "Meetup Portland Singles",
-      "found": 33,
+      "found": 31,
       "ok": true,
       "candidatePages": 14,
       "pagesChecked": 14,
       "rejectedNoDirectLink": 0,
-      "errors": []
+      "errors": [
+        "502 Server Error: Bad Gateway for url: https://www.meetup.com/thursday-portland/events/317547492/?recId=ea91b3"
+      ]
     },
     {
       "source": "FunPDX Meet People",
@@ -148,7 +148,7 @@
     },
     {
       "source": "Helium Comedy Portland",
-      "found": 212,
+      "found": 214,
       "ok": true,
       "candidatePages": 12,
       "pagesChecked": 12,

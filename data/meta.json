@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-19T17:40:50.096647+00:00",
-  "eventCount": 449,
-  "rawFound": 316,
+  "updatedAt": "2026-12-20T17:49:08.830898+00:00",
+  "eventCount": 427,
+  "rawFound": 309,
   "duplicatesWithinFresh": 1,
   "sources": [
     {
@@ -24,7 +24,7 @@
     },
     {
       "source": "Portland Events",
-      "found": 32,
+      "found": 23,
       "ok": true,
       "candidatePages": 14,
       "pagesChecked": 14,
@@ -128,14 +128,12 @@
     },
     {
       "source": "Meetup Portland Singles",
-      "found": 31,
+      "found": 32,
       "ok": true,
       "candidatePages": 14,
       "pagesChecked": 14,
       "rejectedNoDirectLink": 0,
-      "errors": [
-        "502 Server Error: Bad Gateway for url: https://www.meetup.com/thursday-portland/events/317547492/?recId=ea91b3"
-      ]
+      "errors": []
     },
     {
       "source": "FunPDX Meet People",
@@ -148,7 +146,7 @@
     },
     {
       "source": "Helium Comedy Portland",
-      "found": 214,
+      "found": 215,
       "ok": true,
       "candidatePages": 12,
       "pagesChecked": 12,

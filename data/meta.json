@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-20T17:49:08.830898+00:00",
-  "eventCount": 427,
-  "rawFound": 309,
+  "updatedAt": "2026-12-21T21:42:28.253806+00:00",
+  "eventCount": 407,
+  "rawFound": 305,
   "duplicatesWithinFresh": 1,
   "sources": [
     {
@@ -24,7 +24,7 @@
     },
     {
       "source": "Portland Events",
-      "found": 23,
+      "found": 22,
       "ok": true,
       "candidatePages": 14,
       "pagesChecked": 14,
@@ -128,7 +128,7 @@
     },
     {
       "source": "Meetup Portland Singles",
-      "found": 32,
+      "found": 33,
       "ok": true,
       "candidatePages": 14,
       "pagesChecked": 14,
@@ -146,10 +146,10 @@
     },
     {
       "source": "Helium Comedy Portland",
-      "found": 215,
+      "found": 211,
       "ok": true,
-      "candidatePages": 12,
-      "pagesChecked": 12,
+      "candidatePages": 9,
+      "pagesChecked": 9,
       "rejectedNoDirectLink": 0,
       "errors": []
     },
@@ -167,7 +167,7 @@
       "pagesChecked": 14,
       "rejectedNoDirectLink": 0,
       "errors": [
-        "403 Client Error: Forbidden for url: https://portland5.evenue.net/events/STANNIE"
+        "403 Client Error: Forbidden for url: https://portland5.evenue.net/events/BRAD"
       ]
     }
   ]

@@ -1,536 +1,5 @@
 [
   {
-    "id": "sinferno-cabaret-20261220",
-    "title": "Sinferno Cabaret",
-    "date": "2026-12-20",
-    "time": "10:00 PM",
-    "venue": "Dante's Caffe Italiano",
-    "category": "Nightlife",
-    "categories": [
-      "Nightlife"
-    ],
-    "adult": false,
-    "tags": [
-      "Nightlife"
-    ],
-    "event_url": "",
-    "ticket_url": "https://portlandevents.org/tickets/sinferno-cabaret-portland-dantes-caffe-italiano-sunday-december-20-2026-10-00-pm/",
-    "source": "Portland Events",
-    "source_url": "https://portlandevents.org/calendar/",
-    "description": "Live event: Sinferno Cabaret at Dante's Caffe Italiano in Portland, OR on Sun, December 20, 2026 at 10:00 PM."
-  },
-  {
-    "id": "special-event-grinch-drag-brunch-20261220",
-    "title": "Special Event: Grinch Drag Brunch",
-    "date": "2026-12-20",
-    "time": "10:00 PM",
-    "venue": "Helium Comedy Club",
-    "category": "Art",
-    "categories": [
-      "Art",
-      "Comedy",
-      "Food + Drink",
-      "Nightlife",
-      "Outdoors",
-      "Sports"
-    ],
-    "adult": false,
-    "tags": [
-      "Art",
-      "Comedy",
-      "Food + Drink",
-      "Nightlife",
-      "Outdoors",
-      "Sports"
-    ],
-    "event_url": "https://portland.heliumcomedy.com/shows/395316",
-    "ticket_url": "",
-    "source": "Helium Comedy Portland",
-    "source_url": "https://portland.heliumcomedy.com/",
-    "description": "This Christmas, we’re stealing the show (and maybe a few presents) with a Grinch-themed Drag Brunch! Get ready for a sleigh-load of fierce queens, naughty holiday performances, and enough sass to make the Grinch’s heart grow three sizes! Whether your heart is "
-  },
-  {
-    "id": "george-balanchine-s-the-nutcracker-20261220",
-    "title": "George Balanchine's The Nutcracker",
-    "date": "2026-12-20",
-    "time": "2:00 PM",
-    "venue": "Keller Auditorium",
-    "category": "Other",
-    "categories": [
-      "Other"
-    ],
-    "adult": false,
-    "tags": [
-      "Other"
-    ],
-    "event_url": "https://portlandevents.org/shows/george-balanchines-the-nutcracker/",
-    "ticket_url": "https://portlandevents.org/tickets/george-balanchines-the-nutcracker-portland-sunday-december-20-2026-200-pm/",
-    "source": "Portland Events",
-    "source_url": "https://portlandevents.org/calendar/",
-    "description": "Show: George Balanchine's The Nutcracker at Keller Auditorium in Portland, OR on Sun, December 20, 2026 at 2:00 PM."
-  },
-  {
-    "id": "little-shop-of-horrors-20261220",
-    "title": "Little Shop of Horrors",
-    "date": "2026-12-20",
-    "time": "2:00 PM",
-    "venue": "Main Stage At Portland Center Stage",
-    "category": "Other",
-    "categories": [
-      "Other"
-    ],
-    "adult": false,
-    "tags": [
-      "Other"
-    ],
-    "event_url": "https://portlandevents.org/shows/little-shop-of-horrors/",
-    "ticket_url": "https://portlandevents.org/tickets/little-shop-of-horrors-portland-main-stage-at-portland-center-stage-sunday-december-20-2026-2-00-pm/",
-    "source": "Portland Events",
-    "source_url": "https://portlandevents.org/calendar/",
-    "description": "Show: Little Shop of Horrors at Main Stage At Portland Center Stage in Portland, OR on Sun, December 20, 2026 at 2:00 PM."
-  },
-  {
-    "id": "oregon-symphony-home-alone-in-concert-20261220",
-    "title": "Oregon Symphony: Home Alone In Concert",
-    "date": "2026-12-20",
-    "time": "2:00 PM",
-    "venue": "Arlene Schnitzer Concert Hall",
-    "category": "Music",
-    "categories": [
-      "Music"
-    ],
-    "adult": false,
-    "tags": [
-      "Music"
-    ],
-    "event_url": "",
-    "ticket_url": "https://portlandevents.org/tickets/oregon-symphony-home-alone-in-concert-portland-sunday-december-20-2026-200-pm/",
-    "source": "Portland Events",
-    "source_url": "https://portlandevents.org/calendar/",
-    "description": "Concert: Oregon Symphony: Home Alone In Concert at Arlene Schnitzer Concert Hall in Portland, OR on Sun, December 20, 2026 at 2:00 PM."
-  },
-  {
-    "id": "special-event-timmy-no-brakes-20261220",
-    "title": "Special Event: Timmy No Brakes",
-    "date": "2026-12-20",
-    "time": "3:00 AM",
-    "venue": "Helium Comedy Club",
-    "category": "Comedy",
-    "categories": [
-      "Comedy",
-      "Food + Drink",
-      "Nightlife"
-    ],
-    "adult": false,
-    "tags": [
-      "Comedy",
-      "Food + Drink",
-      "Nightlife"
-    ],
-    "event_url": "https://portland.heliumcomedy.com/shows/372465",
-    "ticket_url": "",
-    "source": "Helium Comedy Portland",
-    "source_url": "https://portland.heliumcomedy.com/",
-    "description": "Timmy No Brakes is comedy’s most unhinged rising star, recently winning the golden ticket on Kill Tony. As a Kill Tony viral menace, Timmy’s off-the-rails energy has lit up everything from packed arenas (don't fact check that) to legendary rooms like The Cenot"
-  },
-  {
-    "id": "stumptown-soul-holiday-spectacular-20261220",
-    "title": "Stumptown Soul Holiday Spectacular",
-    "date": "2026-12-20",
-    "time": "3:00 PM",
-    "venue": "Alberta Rose Theatre",
-    "category": "Music",
-    "categories": [
-      "Music",
-      "Art"
-    ],
-    "adult": false,
-    "tags": [
-      "Music",
-      "Art"
-    ],
-    "event_url": "",
-    "ticket_url": "https://portlandevents.org/tickets/stumptown-soul-holiday-spectacular-portland-alberta-rose-theatre-sunday-december-20-2026-3-00-pm/",
-    "source": "Portland Events",
-    "source_url": "https://portlandevents.org/calendar/",
-    "description": "Concert: Stumptown Soul Holiday Spectacular at Alberta Rose Theatre in Portland, OR on Sun, December 20, 2026 at 3:00 PM."
-  },
-  {
-    "id": "the-neon-room-at-helium-eddie-pepitone-20261220",
-    "title": "The Neon Room at Helium: Eddie Pepitone",
-    "date": "2026-12-20",
-    "time": "3:30 AM",
-    "venue": "Helium Comedy Club",
-    "category": "Social",
-    "categories": [
-      "Art",
-      "Comedy",
-      "Food + Drink",
-      "Nightlife",
-      "Outdoors",
-      "Social",
-      "Sports"
-    ],
-    "adult": false,
-    "tags": [
-      "Art",
-      "Comedy",
-      "Food + Drink",
-      "Nightlife",
-      "Outdoors",
-      "Social",
-      "Sports"
-    ],
-    "event_url": "https://portland.heliumcomedy.com/shows/388228",
-    "ticket_url": "",
-    "source": "Helium Comedy Portland",
-    "source_url": "https://portland.heliumcomedy.com/",
-    "description": "Comedian Eddie Pepitone , also known as 'The Bitter Buddha,' is a master of the dark art of comedy, and he has been hailed as a modern day cross between Jackie Gleason, Don Rickles, and Eckart Tolle. Eddie is a force of nature on stage, switching between socia"
-  },
-  {
-    "id": "the-neon-room-eddie-pepitone-20261220",
-    "title": "The Neon Room: Eddie Pepitone",
-    "date": "2026-12-20",
-    "time": "3:30 AM",
-    "venue": "Helium Comedy Club",
-    "category": "Social",
-    "categories": [
-      "Art",
-      "Comedy",
-      "Food + Drink",
-      "Nightlife",
-      "Outdoors",
-      "Social",
-      "Sports"
-    ],
-    "adult": false,
-    "tags": [
-      "Art",
-      "Comedy",
-      "Food + Drink",
-      "Nightlife",
-      "Outdoors",
-      "Social",
-      "Sports"
-    ],
-    "event_url": "https://portland.heliumcomedy.com/shows/388228",
-    "ticket_url": "",
-    "source": "Helium Comedy Portland",
-    "source_url": "https://portland.heliumcomedy.com/",
-    "description": "Comedian Eddie Pepitone , also known as 'The Bitter Buddha,' is a master of the dark art of comedy, and he has been hailed as a modern day cross between Jackie Gleason, Don Rickles, and Eckart Tolle. Eddie is a force of nature on stage, switching between socia"
-  },
-  {
-    "id": "spirituality-for-animal-advocates-vegans-monthly-interfaith-service-20261220",
-    "title": "Spirituality for Animal Advocates & Vegans | Monthly Interfaith Service",
-    "date": "2026-12-20",
-    "time": "4:00 PM",
-    "venue": "Portland",
-    "category": "Music",
-    "categories": [
-      "Music"
-    ],
-    "adult": false,
-    "tags": [
-      "Music"
-    ],
-    "event_url": "https://www.eventbrite.com/e/spirituality-for-animal-advocates-vegans-monthly-interfaith-service-tickets-142253850095",
-    "ticket_url": "https://www.eventbrite.com/e/spirituality-for-animal-advocates-vegans-monthly-interfaith-service-tickets-1090053231559",
-    "source": "Eventbrite Portland Speed Dating",
-    "source_url": "https://www.eventbrite.com/d/or--portland/speed-dating/",
-    "description": "Non-sectarian services with interfaith reflection, music, meditation, and a conversation with guest speaker. Open to all faiths & species!"
-  },
-  {
-    "id": "single-to-soulmate-90-minute-free-masterclass-for-women-20261220",
-    "title": "'Single To Soulmate!' - 90 Minute Free Masterclass for Women",
-    "date": "2026-12-20",
-    "time": "5:00 PM",
-    "venue": "Portland",
-    "category": "Singles",
-    "categories": [
-      "Art",
-      "Singles",
-      "Social"
-    ],
-    "adult": false,
-    "tags": [
-      "Art",
-      "Singles",
-      "Social"
-    ],
-    "event_url": "https://www.meetup.com/conscious-women-manifesting-abundance-portland/events/317745249/",
-    "ticket_url": "",
-    "source": "Meetup Portland Singles",
-    "source_url": "https://www.meetup.com/find/?keywords=singles&location=us--or--portland",
-    "description": "You know it's time to do something different to bring in your 'person'..? ⁣ You watch others find their partners and wonder when it is going to be your tur"
-  },
-  {
-    "id": "helium-comedy-academy-stand-up-workshop-20261220",
-    "title": "Helium Comedy Academy: Stand-Up Workshop",
-    "date": "2026-12-20",
-    "time": "6:00 PM",
-    "venue": "Helium Comedy Club",
-    "category": "Sports",
-    "categories": [
-      "Comedy",
-      "Nightlife",
-      "Outdoors",
-      "Sports"
-    ],
-    "adult": false,
-    "tags": [
-      "Comedy",
-      "Nightlife",
-      "Outdoors",
-      "Sports"
-    ],
-    "event_url": "https://portland.heliumcomedy.com/shows/396482",
-    "ticket_url": "",
-    "source": "Helium Comedy Portland",
-    "source_url": "https://portland.heliumcomedy.com/",
-    "description": "Learn the fundamentals of performing stand-up comedy at our one-day intensive workshop! Seasoned instructors will cover everything from the basics of joke writing and proper joke structure to performing your conceptualized ideas on stage! Don’t miss this all-d"
-  },
-  {
-    "id": "the-rocky-horror-picture-show-with-the-clinton-street-cabaret-20261220",
-    "title": "The Rocky Horror Picture Show with the Clinton Street Cabaret",
-    "date": "2026-12-20",
-    "time": "6:30 AM",
-    "venue": "Clinton Street Theater",
-    "category": "Music",
-    "categories": [
-      "Art",
-      "Music",
-      "Nightlife"
-    ],
-    "adult": false,
-    "tags": [
-      "Art",
-      "Music",
-      "Nightlife"
-    ],
-    "event_url": "https://www.funpdx.com/e/the-rocky-horror-picture-show-with-the-clinton-street-clinton-street-theater-2026-12-19/",
-    "ticket_url": "https://cstpdx.com/event/the-rocky-horror-picture-show-with-the-clinton-street-cabaret-107/",
-    "source": "FunPDX Meet People",
-    "source_url": "https://www.funpdx.com/meet-people-portland",
-    "description": "@ Doors open at 10:00 PM; pre-show starts at 10:30 PM Join our weekly screenings of The Rocky Horror Picture Show that started in April of 1978! Starring Tim Curry, Susan Sarandon, and Barry Bostwick, The Rocky Horror Picture Show (1975) continues to titillate",
-    "endDate": "2026-12-20"
-  },
-  {
-    "id": "can-can-s-twas-the-night-before-nutcracker-20261220",
-    "title": "Can Can's Twas The Night Before Nutcracker",
-    "date": "2026-12-20",
-    "time": "6:30 PM",
-    "venue": "Paris Theatre - Portland",
-    "category": "Art",
-    "categories": [
-      "Art"
-    ],
-    "adult": false,
-    "tags": [
-      "Art"
-    ],
-    "event_url": "https://portlandevents.org/shows/can-cans-twas-the-night-before-nutcracker/",
-    "ticket_url": "https://portlandevents.org/tickets/can-cans-twas-the-night-before-nutcracker-portland-sunday-december-20-2026-630-pm/",
-    "source": "Portland Events",
-    "source_url": "https://portlandevents.org/calendar/",
-    "description": "Show: Can Can's Twas The Night Before Nutcracker at Paris Theatre - Portland in Portland, OR on Sun, December 20, 2026 at 6:30 PM."
-  },
-  {
-    "id": "cedric-watson-20261220",
-    "title": "Cedric Watson",
-    "date": "2026-12-20",
-    "time": "7:00 PM",
-    "venue": "Patricia Reser Center for the Arts",
-    "category": "Music",
-    "categories": [
-      "Art",
-      "Music"
-    ],
-    "adult": false,
-    "tags": [
-      "Art",
-      "Music"
-    ],
-    "event_url": "",
-    "ticket_url": "https://portlandevents.org/tickets/cedric-watson-beaverton-patricia-reser-center-for-the-arts-sunday-december-20-2026-7-00-pm/",
-    "source": "Portland Events",
-    "source_url": "https://portlandevents.org/calendar/",
-    "description": "Concert: Cedric Watson at Patricia Reser Center for the Arts in Beaverton, OR on Sun, December 20, 2026 at 7:00 PM."
-  },
-  {
-    "id": "gothmas-tribute-night-20261220",
-    "title": "Gothmas - Tribute Night",
-    "date": "2026-12-20",
-    "time": "7:00 PM",
-    "venue": "Holocene",
-    "category": "Music",
-    "categories": [
-      "Music"
-    ],
-    "adult": false,
-    "tags": [
-      "Music"
-    ],
-    "event_url": "",
-    "ticket_url": "https://portlandevents.org/tickets/gothmas-tribute-night-portland-holocene-sunday-december-20-2026-7-00-pm/",
-    "source": "Portland Events",
-    "source_url": "https://portlandevents.org/calendar/",
-    "description": "Concert: Gothmas - Tribute Night at Holocene in Portland, OR on Sun, December 20, 2026 at 7:00 PM."
-  },
-  {
-    "id": "timmy-no-brakes-20261220",
-    "title": "Timmy No Brakes",
-    "date": "2026-12-20",
-    "time": "7:00 PM",
-    "venue": "Helium Comedy Club - Portland",
-    "category": "Comedy",
-    "categories": [
-      "Comedy",
-      "Nightlife"
-    ],
-    "adult": false,
-    "tags": [
-      "Comedy",
-      "Nightlife"
-    ],
-    "event_url": "",
-    "ticket_url": "https://portlandevents.org/tickets/timmy-no-brakes-portland-sunday-december-20-2026-700-pm/",
-    "source": "Portland Events",
-    "source_url": "https://portlandevents.org/calendar/",
-    "description": "Comedy show: Timmy No Brakes at Helium Comedy Club - Portland in Portland, OR on Sun, December 20, 2026 at 7:00 PM."
-  },
-  {
-    "id": "smash-disco-glam-metal-punk-hiphop-20261220",
-    "title": "SMASH disco~glam~metal~punk-hiphop",
-    "date": "2026-12-20",
-    "time": "7:30 AM",
-    "venue": "Dante's",
-    "category": "Other",
-    "categories": [
-      "Other"
-    ],
-    "adult": false,
-    "tags": [
-      "Other"
-    ],
-    "event_url": "https://www.funpdx.com/e/smash-disco-glam-metal-punk-hiphop-dantes-2026-12-19/",
-    "ticket_url": "https://www.ticketweb.com/event/smash-discoglammetalpunk-hiphop-dantes-tickets/14052904",
-    "source": "FunPDX Meet People",
-    "source_url": "https://www.funpdx.com/meet-people-portland",
-    "description": ""
-  },
-  {
-    "id": "heather-pasternak-20261220",
-    "title": "Heather Pasternak",
-    "date": "2026-12-20",
-    "time": "7:30 PM",
-    "venue": "Neon Room at Helium Comedy Club - Portland",
-    "category": "Comedy",
-    "categories": [
-      "Comedy",
-      "Nightlife"
-    ],
-    "adult": false,
-    "tags": [
-      "Comedy",
-      "Nightlife"
-    ],
-    "event_url": "",
-    "ticket_url": "https://portlandevents.org/tickets/heather-pasternak-portland-neon-room-at-helium-comedy-club-portland-sunday-december-20-2026-7-30-pm/",
-    "source": "Portland Events",
-    "source_url": "https://portlandevents.org/calendar/",
-    "description": "Comedy show: Heather Pasternak at Neon Room at Helium Comedy Club - Portland in Portland, OR on Sun, December 20, 2026 at 7:30 PM."
-  },
-  {
-    "id": "patterson-hood-20261220",
-    "title": "Patterson Hood",
-    "date": "2026-12-20",
-    "time": "8:00 PM",
-    "venue": "Show Bar At Revolution Hall - Portland",
-    "category": "Music",
-    "categories": [
-      "Music"
-    ],
-    "adult": false,
-    "tags": [
-      "Music"
-    ],
-    "event_url": "",
-    "ticket_url": "https://portlandevents.org/tickets/patterson-hood-portland-show-bar-at-revolution-hall-portland-sunday-december-20-2026-8-00-pm/",
-    "source": "Portland Events",
-    "source_url": "https://portlandevents.org/calendar/",
-    "description": "Concert: Patterson Hood at Show Bar At Revolution Hall - Portland in Portland, OR on Sun, December 20, 2026 at 8:00 PM."
-  },
-  {
-    "id": "the-shivas-20261220",
-    "title": "The Shivas",
-    "date": "2026-12-20",
-    "time": "8:00 PM",
-    "venue": "Mississippi Studios",
-    "category": "Music",
-    "categories": [
-      "Music"
-    ],
-    "adult": false,
-    "tags": [
-      "Music"
-    ],
-    "event_url": "",
-    "ticket_url": "https://portlandevents.org/tickets/the-shivas-portland-mississippi-studios-sunday-december-20-2026-8-00-pm/",
-    "source": "Portland Events",
-    "source_url": "https://portlandevents.org/calendar/",
-    "description": "Concert: The Shivas at Mississippi Studios in Portland, OR on Sun, December 20, 2026 at 8:00 PM."
-  },
-  {
-    "id": "sunday-funday-drag-brunch-at-darcelle-xv-20261220",
-    "title": "Sunday Funday Drag Brunch at Darcelle XV",
-    "date": "2026-12-20",
-    "time": "8:30 PM",
-    "venue": "Darcelle XV & Co.",
-    "category": "Sports",
-    "categories": [
-      "Nightlife",
-      "Outdoors",
-      "Sports"
-    ],
-    "adult": false,
-    "tags": [
-      "Nightlife",
-      "Outdoors",
-      "Sports"
-    ],
-    "event_url": "https://www.funpdx.com/e/sunday-funday-drag-brunch-at-darcelle-xv-2026-12-20/",
-    "ticket_url": "",
-    "source": "FunPDX Meet People",
-    "source_url": "https://www.funpdx.com/meet-people-portland",
-    "description": "Weekly drag brunch at Darcelle XV & Co., Portland's legendary drag showplace downtown â big performances, bigger laughs. Doors 11:30am, show 12:30pm. 21+.",
-    "endDate": "2026-12-20"
-  },
-  {
-    "id": "portland-white-elephant-takeover-party-meet-new-people-in-person-qd-s-20261220",
-    "title": "PORTLAND | White Elephant Takeover Party: Meet New People in Person | QD's",
-    "date": "2026-12-20",
-    "time": "See event",
-    "venue": "QD's Bar",
-    "category": "Singles",
-    "categories": [
-      "Art",
-      "Singles",
-      "Social"
-    ],
-    "adult": false,
-    "tags": [
-      "Art",
-      "Singles",
-      "Social"
-    ],
-    "event_url": "https://www.eventbrite.com/e/portland-white-elephant-takeover-party-meet-new-people-in-person-qds-tickets-2005669317921",
-    "ticket_url": "",
-    "source": "Eventbrite Portland Singles",
-    "source_url": "https://www.eventbrite.com/d/or--portland/singles-events/",
-    "description": "Come to a public white elephant party. Know who's single and who's looking for friends. Stickers show who everyone wants to meet.",
-    "endDate": "2026-12-20"
-  },
-  {
     "id": "boardgames-20261221",
     "title": "Boardgames",
     "date": "2026-12-21",
@@ -1038,6 +507,31 @@
     "description": ""
   },
   {
+    "id": "foodies-new-friends-portland-single-friends-edition-20261222",
+    "title": "Foodies + New Friends: Portland | Single Friends Edition",
+    "date": "2026-12-22",
+    "time": "See event",
+    "venue": "Restaurant of the Week",
+    "category": "Singles",
+    "categories": [
+      "Singles",
+      "Social",
+      "Food + Drink"
+    ],
+    "adult": false,
+    "tags": [
+      "Singles",
+      "Food + Drink",
+      "Social"
+    ],
+    "event_url": "https://www.eventbrite.com/e/foodies-new-friends-portland-single-friends-edition-tickets-1986653197192",
+    "ticket_url": "",
+    "source": "Eventbrite Portland Singles",
+    "source_url": "https://www.eventbrite.com/d/or--portland/singles-events/",
+    "description": "Connect with other fun locals in the city, meet your next collaborator or friend, + give back! A different restaurant each gathering.",
+    "endDate": "2026-12-22"
+  },
+  {
     "id": "dominic-walsh-s-storybook-nutcracker-20261223",
     "title": "Dominic Walsh's Storybook Nutcracker",
     "date": "2026-12-23",
@@ -1435,6 +929,29 @@
     "description": "Thursday Night Ride is Portlandâs longest-running weekly social ride, rolling out from Salmon Street Springs every Thursday night since 2015! Routes and ride leaders change weekly, but expect an energetic, party-paced social ride with warmth and weirdness fr"
   },
   {
+    "id": "portland-speed-dating-24-32-age-group-20261225",
+    "title": "Portland Speed Dating (24-32 age group)",
+    "date": "2026-12-25",
+    "time": "See event",
+    "venue": "Portland Online Events",
+    "category": "Singles",
+    "categories": [
+      "Singles",
+      "Social"
+    ],
+    "adult": false,
+    "tags": [
+      "Singles",
+      "Social"
+    ],
+    "event_url": "https://www.eventbrite.com/e/portland-speed-dating-24-32-age-group-tickets-1977474809387",
+    "ticket_url": "",
+    "source": "Eventbrite Portland Singles",
+    "source_url": "https://www.eventbrite.com/d/or--portland/singles-events/",
+    "description": "Meet someone special and have fun connecting with new people!",
+    "endDate": "2026-12-25"
+  },
+  {
     "id": "comedy-night-hosted-by-brandon-lyons-20261226",
     "title": "Comedy Night Hosted by Brandon Lyons",
     "date": "2026-12-26",
@@ -1691,6 +1208,95 @@
     "description": "Concert: Cypress Jones at Dante's Caffe Italiano in Portland, OR on Sat, December 26, 2026 at 9:00 PM."
   },
   {
+    "id": "portland-new-friends-single-professionals-mixer-33-42-group-20261226",
+    "title": "Portland New Friends - Single Professionals Mixer (33-42 group)",
+    "date": "2026-12-26",
+    "time": "See event",
+    "venue": "Portland Online Events",
+    "category": "Singles",
+    "categories": [
+      "Singles",
+      "Social"
+    ],
+    "adult": false,
+    "tags": [
+      "Singles",
+      "Social"
+    ],
+    "event_url": "https://www.eventbrite.com/e/portland-new-friends-single-professionals-mixer-33-42-group-tickets-1977477478370",
+    "ticket_url": "",
+    "source": "Eventbrite Portland Singles",
+    "source_url": "https://www.eventbrite.com/d/or--portland/singles-events/",
+    "description": "Join for a social singles mixer and make new friends!",
+    "endDate": "2026-12-26"
+  },
+  {
+    "id": "portland-new-single-friends-social-mixer-24-32-group-20261226",
+    "title": "Portland New Single Friends - Social Mixer (24-32 group)",
+    "date": "2026-12-26",
+    "time": "See event",
+    "venue": "Portland Online Events",
+    "category": "Singles",
+    "categories": [
+      "Singles",
+      "Social"
+    ],
+    "adult": false,
+    "tags": [
+      "Singles",
+      "Social"
+    ],
+    "event_url": "https://www.eventbrite.com/e/portland-new-single-friends-social-mixer-24-32-group-tickets-1977476833441",
+    "ticket_url": "",
+    "source": "Eventbrite Portland Singles",
+    "source_url": "https://www.eventbrite.com/d/or--portland/singles-events/",
+    "description": "Join for a social singles mixer and make new friends!",
+    "endDate": "2026-12-26"
+  },
+  {
+    "id": "portland-singles-make-new-friends-56-group-20261226",
+    "title": "Portland Singles - Make New Friends (56+ group)",
+    "date": "2026-12-26",
+    "time": "See event",
+    "venue": "Portland Online Events",
+    "category": "Singles",
+    "categories": [
+      "Singles",
+      "Social"
+    ],
+    "adult": false,
+    "tags": [
+      "Singles",
+      "Social"
+    ],
+    "event_url": "https://www.eventbrite.com/e/portland-singles-make-new-friends-56-group-tickets-1977477659913",
+    "ticket_url": "",
+    "source": "Eventbrite Portland Singles",
+    "source_url": "https://www.eventbrite.com/d/or--portland/singles-events/",
+    "description": "Join for a social singles mixer and make new friends!",
+    "endDate": "2026-12-26"
+  },
+  {
+    "id": "sinferno-cabaret-20261227",
+    "title": "Sinferno Cabaret",
+    "date": "2026-12-27",
+    "time": "10:00 PM",
+    "venue": "Dante's Caffe Italiano",
+    "category": "Nightlife",
+    "categories": [
+      "Nightlife"
+    ],
+    "adult": false,
+    "tags": [
+      "Nightlife"
+    ],
+    "event_url": "",
+    "ticket_url": "https://portlandevents.org/tickets/sinferno-cabaret-portland-dantes-caffe-italiano-sunday-december-27-2026-10-00-pm/",
+    "source": "Portland Events",
+    "source_url": "https://portlandevents.org/calendar/",
+    "description": "Live event: Sinferno Cabaret at Dante's Caffe Italiano in Portland, OR on Sun, December 27, 2026 at 10:00 PM."
+  },
+  {
     "id": "amble-ramble-two-lungs-one-park-20261227",
     "title": "Amble & Ramble: Two Lungs, One Park",
     "date": "2026-12-27",
@@ -1937,6 +1543,30 @@
     "endDate": "2026-12-27"
   },
   {
+    "id": "church-of-hive-goth-industrial-darkwave-dance-party-20261227",
+    "title": "Church of Hive: Goth-Industrial Darkwave Dance Party",
+    "date": "2026-12-27",
+    "time": "9:00 PM",
+    "venue": "Star Theater Portland",
+    "category": "Music",
+    "categories": [
+      "Music",
+      "Art",
+      "Nightlife"
+    ],
+    "adult": false,
+    "tags": [
+      "Music",
+      "Art",
+      "Nightlife"
+    ],
+    "event_url": "",
+    "ticket_url": "https://portlandevents.org/tickets/church-of-hive-goth-industrial-darkwave-dance-party-portland-star-theater-portland-sunday-december-27-2026-9-00-pm/",
+    "source": "Portland Events",
+    "source_url": "https://portlandevents.org/calendar/",
+    "description": "Concert: Church of Hive: Goth-Industrial Darkwave Dance Party at Star Theater Portland in Portland, OR on Sun, December 27, 2026 at 9:00 PM."
+  },
+  {
     "id": "melange-a-queer-and-p-o-c-variety-show-20261228",
     "title": "Melange: A Queer and P.O.C. Variety Show",
     "date": "2026-12-28",
@@ -1960,6 +1590,26 @@
     "source_url": "https://www.funpdx.com/meet-people-portland",
     "description": "@ 21+ DRAG! BURLESQUE! MUSIC! CIRCUS! RAFFLES! AND SO MUCH MORE! Prepare to be amazed by our vibrant cast, friendly crowd, and interactive production! Whether you're a seasoned fan or new to the scene, Melange is perfect for anyone looking for a night of pure ",
     "endDate": "2026-12-28"
+  },
+  {
+    "id": "portland-pilots-vs-evergreen-state-geoducks-20261228",
+    "title": "Portland Pilots vs. Evergreen State Geoducks",
+    "date": "2026-12-28",
+    "time": "2:00 PM",
+    "venue": "Earle A. Chiles Center",
+    "category": "Sports",
+    "categories": [
+      "Sports"
+    ],
+    "adult": false,
+    "tags": [
+      "Sports"
+    ],
+    "event_url": "",
+    "ticket_url": "https://portlandevents.org/tickets/portland-pilots-vs-evergreen-state-geoducks-portland-earle-a-chiles-center-monday-december-28-2026-2-00-pm/",
+    "source": "Portland Events",
+    "source_url": "https://portlandevents.org/calendar/",
+    "description": "Sports event: Portland Pilots vs. Evergreen State Geoducks at Earle A. Chiles Center in Portland, OR on Mon, December 28, 2026 at 2:00 PM."
   },
   {
     "id": "helium-presents-nick-thune-20261228",
@@ -2143,6 +1793,48 @@
     "description": "Voted by BURLESQUE MAGAZINE as one of the Top 10 Burlesque shows in the USA! A sinful circus of burlesque, fire-dancing, DJs & debauchery. Every Sunday night for 20 years...the longest-running weekly cabaret show on the west coast! SEATING IS LIMITED and is fi"
   },
   {
+    "id": "lavelle-dontae-20261228",
+    "title": "Lavelle Dontae",
+    "date": "2026-12-28",
+    "time": "7:30 PM",
+    "venue": "Helium Comedy Club - Portland",
+    "category": "Comedy",
+    "categories": [
+      "Comedy",
+      "Nightlife"
+    ],
+    "adult": false,
+    "tags": [
+      "Comedy",
+      "Nightlife"
+    ],
+    "event_url": "",
+    "ticket_url": "https://portlandevents.org/tickets/lavelle-dontae-portland-helium-comedy-club-portland-monday-december-28-2026-7-30-pm/",
+    "source": "Portland Events",
+    "source_url": "https://portlandevents.org/calendar/",
+    "description": "Comedy show: Lavelle Dontae at Helium Comedy Club - Portland in Portland, OR on Mon, December 28, 2026 at 7:30 PM."
+  },
+  {
+    "id": "queer-eye-for-the-magi-20261228",
+    "title": "Queer Eye For The Magi",
+    "date": "2026-12-28",
+    "time": "7:30 PM",
+    "venue": "Alberta Rose Theatre",
+    "category": "Art",
+    "categories": [
+      "Art"
+    ],
+    "adult": false,
+    "tags": [
+      "Art"
+    ],
+    "event_url": "",
+    "ticket_url": "https://portlandevents.org/tickets/queer-eye-for-the-magi-portland-alberta-rose-theatre-monday-december-28-2026-7-30-pm/",
+    "source": "Portland Events",
+    "source_url": "https://portlandevents.org/calendar/",
+    "description": "Live event: Queer Eye For The Magi at Alberta Rose Theatre in Portland, OR on Mon, December 28, 2026 at 7:30 PM."
+  },
+  {
     "id": "conversational-lube-new-venue-ur-fav-live-comedy-dating-show-20261228",
     "title": "Conversational Lube - *NEW VENUE!!!* ur fav LIVE comedy dating show!!",
     "date": "2026-12-28",
@@ -2150,14 +1842,14 @@
     "venue": "Shanghai Tunnel Bar",
     "category": "Singles",
     "categories": [
+      "Comedy",
       "Singles",
-      "Social",
-      "Comedy"
+      "Social"
     ],
     "adult": false,
     "tags": [
-      "Singles",
       "Comedy",
+      "Singles",
       "Social"
     ],
     "event_url": "https://www.eventbrite.com/e/conversational-lube-new-venue-ur-fav-live-comedy-dating-show-tickets-2004986472512",
@@ -2551,7 +2243,7 @@
     "ticket_url": "https://portlandevents.org/tickets/can-cans-twas-the-night-before-nutcracker-portland-thursday-december-31-2026-500-pm/",
     "source": "Portland Events",
     "source_url": "https://portlandevents.org/calendar/",
-    "description": "Show: Can Can's Twas The Night Before Nutcracker at Paris Theatre - Portland in Portland, OR on Thu, December 31, 2026 at 5:00 PM."
+    "description": "Show: Can Can's Twas The Night Before Nutcracker at Paris Theatre - Portland in Portland, OR on Thu, December 31, 2026 at 11:00 PM."
   },
   {
     "id": "new-year-s-eve-dinner-at-hudson-s-bar-grill-20261231",
@@ -3425,6 +3117,26 @@
     "description": "**This is not a free event. *[Grab your tickets here!](https://thecupidsociety.com/events)*** Singles over the age of 35, this one's for you 😉💘 We'll be"
   },
   {
+    "id": "portlanddancing-com-where-to-go-for-all-of-portland-s-dance-communitie-20270107",
+    "title": "Portlanddancing.com Where to go for all of Portland's Dance Communities",
+    "date": "2027-01-07",
+    "time": "8:00 AM",
+    "venue": "Portland",
+    "category": "Art",
+    "categories": [
+      "Art"
+    ],
+    "adult": false,
+    "tags": [
+      "Art"
+    ],
+    "event_url": "https://www.meetup.com/lovehub-pdx/events/317871331/",
+    "ticket_url": "",
+    "source": "Meetup Portland Singles",
+    "source_url": "https://www.meetup.com/find/?keywords=singles&location=us--or--portland",
+    "description": ""
+  },
+  {
     "id": "thursday-mix-mingle-birdie-time-pub-20270108",
     "title": "Thursday Mix & Mingle @ Birdie Time Pub",
     "date": "2027-01-08",
@@ -3432,15 +3144,15 @@
     "venue": "Birdie Time Pub",
     "category": "Social",
     "categories": [
+      "Food + Drink",
       "Social",
-      "Sports",
-      "Food + Drink"
+      "Sports"
     ],
     "adult": false,
     "tags": [
+      "Food + Drink",
       "Social",
-      "Sports",
-      "Food + Drink"
+      "Sports"
     ],
     "event_url": "https://www.meetup.com/mixandminglepdx/events/317584868/",
     "ticket_url": "",
@@ -4325,6 +4037,31 @@
     "description": "May the odds be ever in your favor! The arena is serving looks, drama, and fierce performances. Get ready for bold tributes, rebellious glamour, and a little Capitol-worthy mischief. Gather your allies and prepare for a drag brunch packed with fashion, fierce "
   },
   {
+    "id": "1-17-27-singles-plus-1-event-at-the-triple-nickel-pub-ages-30-50-20270117",
+    "title": "1/17/27 Singles \"Plus 1\" Event at the Triple Nickel Pub (Ages 30-50)",
+    "date": "2027-01-17",
+    "time": "See event",
+    "venue": "Triple Nickel Pub",
+    "category": "Singles",
+    "categories": [
+      "Singles",
+      "Social",
+      "Sports"
+    ],
+    "adult": false,
+    "tags": [
+      "Singles",
+      "Social",
+      "Sports"
+    ],
+    "event_url": "https://www.eventbrite.com/e/11727-singles-plus-1-event-at-the-triple-nickel-pub-ages-30-50-tickets-2004263018642",
+    "ticket_url": "",
+    "source": "Eventbrite Portland Singles",
+    "source_url": "https://www.eventbrite.com/d/or--portland/singles-events/",
+    "description": "A \"PLUS 1\" EVENT for singles 30-50! Hosted by Epiphany Match—save your spot!",
+    "endDate": "2027-01-17"
+  },
+  {
     "id": "1-17-27-speed-dating-karaoke-at-the-triple-nickel-pub-ages-30-50-20270117",
     "title": "1/17/27 Speed Dating & Karaoke at the Triple Nickel Pub (Ages 30-50)",
     "date": "2027-01-17",
@@ -4498,8 +4235,8 @@
     "adult": false,
     "tags": [
       "Singles",
-      "Sports",
-      "Social"
+      "Social",
+      "Sports"
     ],
     "event_url": "https://www.eventbrite.com/e/11827-speed-dating-sherwood-ages-45-60-tickets-2005726055625",
     "ticket_url": "",
@@ -4590,14 +4327,14 @@
     "venue": "River Pig Portland",
     "category": "Singles",
     "categories": [
+      "Art",
       "Singles",
-      "Social",
-      "Art"
+      "Social"
     ],
     "adult": false,
     "tags": [
-      "Singles",
       "Art",
+      "Singles",
       "Social"
     ],
     "event_url": "https://www.eventbrite.com/e/40-smart-speed-dating-in-pearl-cityswoon-ages-40-55-tickets-2006821006653",
@@ -4605,6 +4342,33 @@
     "source": "Eventbrite Portland Speed Dating",
     "source_url": "https://www.eventbrite.com/d/or--portland/speed-dating/",
     "description": "Speed Dating returns to River Pig Saloon in Pearl!",
+    "endDate": "2027-01-20"
+  },
+  {
+    "id": "spark-sessions-modern-straight-speed-dating-ages-35-45-portland-or-20270120",
+    "title": "Spark Sessions: Modern Straight Speed Dating (Ages 35-45) PORTLAND, OR",
+    "date": "2027-01-20",
+    "time": "See event",
+    "venue": "Paydirt",
+    "category": "Singles",
+    "categories": [
+      "Singles",
+      "Social",
+      "Sports",
+      "Outdoors"
+    ],
+    "adult": false,
+    "tags": [
+      "Singles",
+      "Sports",
+      "Outdoors",
+      "Social"
+    ],
+    "event_url": "https://www.eventbrite.com/e/spark-sessions-modern-straight-speed-dating-ages-35-45-portland-or-tickets-2007339112321",
+    "ticket_url": "",
+    "source": "Eventbrite Portland Speed Dating",
+    "source_url": "https://www.eventbrite.com/d/or--portland/speed-dating/",
+    "description": "Spark new connections at our modern speed dating event where we pair you with your most compatible matches using our matchmaking technology!",
     "endDate": "2027-01-20"
   },
   {
@@ -4652,6 +4416,36 @@
     "source": "Meetup Portland Singles",
     "source_url": "https://www.meetup.com/find/?keywords=singles&location=us--or--portland",
     "description": "**This is not a free event. *[Grab your tickets here!](https://thecupidsociety.com/events)*** New Year, New You? Maybe you should try a new hobby! 👀 We'll be at Skyhook on **Thursday, Jan 21** for our Singles Climb night! 💘 Any skill level is welcome! Boulderi"
+  },
+  {
+    "id": "the-neon-room-at-helium-sureni-weerasekera-20270122",
+    "title": "The Neon Room at Helium: Sureni Weerasekera",
+    "date": "2027-01-22",
+    "time": "3:30 AM",
+    "venue": "Helium Comedy Club",
+    "category": "Art",
+    "categories": [
+      "Art",
+      "Sports",
+      "Comedy",
+      "Food + Drink",
+      "Nightlife",
+      "Outdoors"
+    ],
+    "adult": false,
+    "tags": [
+      "Art",
+      "Sports",
+      "Comedy",
+      "Food + Drink",
+      "Nightlife",
+      "Outdoors"
+    ],
+    "event_url": "https://portland.heliumcomedy.com/shows/400447",
+    "ticket_url": "",
+    "source": "Helium Comedy Portland",
+    "source_url": "https://portland.heliumcomedy.com/",
+    "description": "Sureni Weerasekera is a Sri Lankan-born, San Diego-raised, & New York-based stand-up comedian, actor, and writer. She was recently announced as a performer on 2024 Netflix is a Joke “Introducing…” showcase. She is known for her lighthearted, conversational ban"
   },
   {
     "id": "special-event-nate-jackson-20270123",
@@ -5193,6 +4987,28 @@
     "endDate": "2027-01-30"
   },
   {
+    "id": "anthony-henry-seeks-her-a-different-approach-to-dating-20270131",
+    "title": "Anthony Henry Seeks Her | A Different Approach to Dating",
+    "date": "2027-01-31",
+    "time": "12:00 AM",
+    "venue": "Portland",
+    "category": "Singles",
+    "categories": [
+      "Singles",
+      "Social"
+    ],
+    "adult": false,
+    "tags": [
+      "Singles",
+      "Social"
+    ],
+    "event_url": "https://www.eventbrite.com/e/anthony-henry-seeks-her-a-different-approach-to-dating-tickets-2007187129737",
+    "ticket_url": "https://www.eventbrite.com/e/anthony-henry-seeks-her-a-different-approach-to-dating-tickets-2007187129737",
+    "source": "Eventbrite Portland Singles",
+    "source_url": "https://www.eventbrite.com/d/or--portland/singles-events/",
+    "description": "One man. One meaningful connection. A different approach to finding love."
+  },
+  {
     "id": "special-event-ralph-barbosa-20270131",
     "title": "Special Event: Ralph Barbosa",
     "date": "2027-01-31",
@@ -5395,6 +5211,31 @@
     "source": "Helium Comedy Portland",
     "source_url": "https://portland.heliumcomedy.com/",
     "description": "Tyler Fischer is a rising star of stand-up comedy, as well as an actor and viral content creator. He has appeared/performed on the biggest podcasts and shows in the world, including The Joe Rogan Experience, Kill Tony, and Gutfeld, to name a few. Tyler is also"
+  },
+  {
+    "id": "matched-speed-dating-in-pearl-cityswoon-ages-35-49-20270204",
+    "title": "Matched Speed Dating in Pearl | CitySwoon | Ages 35-49",
+    "date": "2027-02-04",
+    "time": "See event",
+    "venue": "River Pig Portland",
+    "category": "Singles",
+    "categories": [
+      "Singles",
+      "Social",
+      "Sports"
+    ],
+    "adult": false,
+    "tags": [
+      "Singles",
+      "Social",
+      "Sports"
+    ],
+    "event_url": "https://www.eventbrite.com/e/matched-speed-dating-in-pearl-cityswoon-ages-35-49-tickets-2007192479739",
+    "ticket_url": "",
+    "source": "Eventbrite Portland Singles",
+    "source_url": "https://www.eventbrite.com/d/or--portland/singles-events/",
+    "description": "Speed Dating returns to River Pig Saloon in Pearl!",
+    "endDate": "2027-02-04"
   },
   {
     "id": "special-event-tyler-fischer-20270205",
@@ -5866,6 +5707,27 @@
     "source": "Eventbrite Portland Speed Dating",
     "source_url": "https://www.eventbrite.com/d/or--portland/speed-dating/",
     "description": "Valentine's Day has nearly arrived! Join us for a DREAMY event for sapphic speed dating and find a new crush, cutie, or crew!",
+    "endDate": "2027-02-13"
+  },
+  {
+    "id": "pre-valentine-date-night-in-slabtown-cityswoon-ages-29-49-20270213",
+    "title": "Pre-Valentine Date Night in Slabtown | Cityswoon | Ages 29-49",
+    "date": "2027-02-13",
+    "time": "See event",
+    "venue": "The Solo Club",
+    "category": "Nightlife",
+    "categories": [
+      "Nightlife"
+    ],
+    "adult": false,
+    "tags": [
+      "Nightlife"
+    ],
+    "event_url": "https://www.eventbrite.com/e/pre-valentine-date-night-in-slabtown-cityswoon-ages-29-49-tickets-2007419400465",
+    "ticket_url": "",
+    "source": "Eventbrite Portland Singles",
+    "source_url": "https://www.eventbrite.com/d/or--portland/singles-events/",
+    "description": "Find your Valentine 2027 with CitySwoon in Slabtown!",
     "endDate": "2027-02-13"
   },
   {
@@ -6507,16 +6369,16 @@
     "venue": "Club Privata",
     "category": "Singles",
     "categories": [
-      "Singles",
-      "Social",
       "Art",
-      "Nightlife"
+      "Nightlife",
+      "Singles",
+      "Social"
     ],
     "adult": false,
     "tags": [
-      "Singles",
       "Art",
       "Nightlife",
+      "Singles",
       "Social"
     ],
     "event_url": "https://www.eventbrite.com/e/club-privata-lipstick-leather-lace-single-ladies-couples-only-tickets-2004454537480",
@@ -6905,6 +6767,30 @@
     "source": "Helium Comedy Portland",
     "source_url": "https://portland.heliumcomedy.com/",
     "description": "Originally hailing from San Francisco, CA, Caitlin Peluffo is a New York based comedian. Last year, Caitlin released a Comedy Central Featuring set and a Don't Tell Comedy set. She was also featured on the Late Show with James Corden, Late Show with Stephen Co"
+  },
+  {
+    "id": "the-neon-room-at-helium-splou-20270307",
+    "title": "The Neon Room at Helium: Splou",
+    "date": "2027-03-07",
+    "time": "1:00 AM",
+    "venue": "Helium Comedy Club",
+    "category": "Comedy",
+    "categories": [
+      "Comedy",
+      "Food + Drink",
+      "Nightlife"
+    ],
+    "adult": false,
+    "tags": [
+      "Comedy",
+      "Food + Drink",
+      "Nightlife"
+    ],
+    "event_url": "https://portland.heliumcomedy.com/shows/401750",
+    "ticket_url": "",
+    "source": "Helium Comedy Portland",
+    "source_url": "https://portland.heliumcomedy.com/",
+    "description": "Splou Yorkcity is a Dominican-American comedian and content creator born and raised in the Bronx, New York. Known for his viral Spanglish sketches and relatable storytelling, Splou turns everyday moments, family life, and Latino culture into unforgettable come"
   },
   {
     "id": "special-event-des-bishop-20270307",
@@ -9239,6 +9125,30 @@
     "source": "Helium Comedy Portland",
     "source_url": "https://portland.heliumcomedy.com/",
     "description": "Jon Rudnitsky is a prolific comedian, actor and writer whose recent film credits include \"I Love You Forever\" (Hulu), \"Our Little Secret\" (Netflix), and \"The Red One\" (Amazon). Past credits include the Nancy Meyers produced film \"Home Again\" opposite Reese Wit"
+  },
+  {
+    "id": "special-event-travis-holp-20270503",
+    "title": "Special Event: Travis Holp",
+    "date": "2027-05-03",
+    "time": "2:00 AM",
+    "venue": "Helium Comedy Club",
+    "category": "Comedy",
+    "categories": [
+      "Comedy",
+      "Food + Drink",
+      "Nightlife"
+    ],
+    "adult": false,
+    "tags": [
+      "Comedy",
+      "Food + Drink",
+      "Nightlife"
+    ],
+    "event_url": "https://portland.heliumcomedy.com/shows/401779",
+    "ticket_url": "",
+    "source": "Helium Comedy Portland",
+    "source_url": "https://portland.heliumcomedy.com/",
+    "description": "Travis Holp is an internationally recognized medium, author, and teacher who has helped thousands connect with loved ones in spirit. Certified by the Forever Family Foundation, Travis is known for delivering detailed, evidential messages with warmth, compassio"
   },
   {
     "id": "the-neon-room-at-helium-the-neon-room-jordan-jesse-go-podcast-20270506",

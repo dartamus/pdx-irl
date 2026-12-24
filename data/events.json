@@ -1,156 +1,5 @@
 [
   {
-    "id": "cribbage-lucky-lab-hawthorne-20261222",
-    "title": "Cribbage @ Lucky Lab Hawthorne!",
-    "date": "2026-12-22",
-    "time": "2:00 AM",
-    "venue": "Portland",
-    "category": "Other",
-    "categories": [
-      "Other"
-    ],
-    "adult": false,
-    "tags": [
-      "Other"
-    ],
-    "event_url": "https://www.meetup.com/40plus-singles-portland-vancouver/events/316397047/",
-    "ticket_url": "",
-    "source": "Meetup Portland Singles",
-    "source_url": "https://www.meetup.com/find/?keywords=singles&location=us--or--portland",
-    "description": ""
-  },
-  {
-    "id": "george-balanchine-s-the-nutcracker-20261222",
-    "title": "George Balanchine's The Nutcracker",
-    "date": "2026-12-22",
-    "time": "2:00 PM",
-    "venue": "Keller Auditorium",
-    "category": "Other",
-    "categories": [
-      "Other"
-    ],
-    "adult": false,
-    "tags": [
-      "Other"
-    ],
-    "event_url": "https://portlandevents.org/shows/george-balanchines-the-nutcracker/",
-    "ticket_url": "https://portlandevents.org/tickets/george-balanchines-the-nutcracker-portland-tuesday-december-22-2026-200-pm/",
-    "source": "Portland Events",
-    "source_url": "https://portlandevents.org/calendar/",
-    "description": "Show: George Balanchine's The Nutcracker at Keller Auditorium in Portland, OR on Tue, December 22, 2026 at 2:00 PM."
-  },
-  {
-    "id": "little-shop-of-horrors-20261222",
-    "title": "Little Shop of Horrors",
-    "date": "2026-12-22",
-    "time": "2:00 PM",
-    "venue": "Main Stage At Portland Center Stage",
-    "category": "Other",
-    "categories": [
-      "Other"
-    ],
-    "adult": false,
-    "tags": [
-      "Other"
-    ],
-    "event_url": "https://portlandevents.org/shows/little-shop-of-horrors/",
-    "ticket_url": "https://portlandevents.org/tickets/little-shop-of-horrors-portland-main-stage-at-portland-center-stage-tuesday-december-22-2026-2-00-pm/",
-    "source": "Portland Events",
-    "source_url": "https://portlandevents.org/calendar/",
-    "description": "Show: Little Shop of Horrors at Main Stage At Portland Center Stage in Portland, OR on Tue, December 22, 2026 at 2:00 PM."
-  },
-  {
-    "id": "12-21-singles-speed-dating-sherwood-ages-55-65-20261222",
-    "title": "12/21 Singles Speed Dating Sherwood!  (Ages 55-65)",
-    "date": "2026-12-22",
-    "time": "2:30 AM",
-    "venue": "503uncorked",
-    "category": "Singles",
-    "categories": [
-      "Singles",
-      "Social",
-      "Art",
-      "Sports"
-    ],
-    "adult": false,
-    "tags": [
-      "Social",
-      "Singles",
-      "Art",
-      "Sports"
-    ],
-    "event_url": "https://www.meetup.com/epiphany-match-pdx-singles-events/events/317472324/",
-    "ticket_url": "",
-    "source": "Meetup Portland Singles",
-    "source_url": "https://www.meetup.com/find/?keywords=singles&location=us--or--portland",
-    "description": "This event is for singles ages 55-65. To create the best possible matches and experience for everyone attending, registrations are limited to this age range. Tickets purchased by those outside the age range may be canceled and refunded at the organizer’s discr"
-  },
-  {
-    "id": "karaoke-from-hell-20261222",
-    "title": "Karaoke from Hell",
-    "date": "2026-12-22",
-    "time": "5:00 AM",
-    "venue": "Dante's",
-    "category": "Music",
-    "categories": [
-      "Music"
-    ],
-    "adult": false,
-    "tags": [
-      "Music"
-    ],
-    "event_url": "https://www.funpdx.com/e/karaoke-from-hell-dantes-2026-12-21/",
-    "ticket_url": "https://www.ticketweb.com/event/karaoke-from-hell-dantes-tickets/13972324",
-    "source": "FunPDX Meet People",
-    "source_url": "https://www.funpdx.com/meet-people-portland",
-    "description": "The original live karaoke band, rocking in Portland for 25 years and counting. Come see us every Monday at Dante's!"
-  },
-  {
-    "id": "meet-for-coffee-at-larson-s-bakery-20261222",
-    "title": "Meet for Coffee at LARSON'S BAKERY",
-    "date": "2026-12-22",
-    "time": "5:30 PM",
-    "venue": "Portland",
-    "category": "Other",
-    "categories": [
-      "Other"
-    ],
-    "adult": false,
-    "tags": [
-      "Other"
-    ],
-    "event_url": "https://www.meetup.com/social-singles-50-meetup/events/317095488/",
-    "ticket_url": "",
-    "source": "Meetup Portland Singles",
-    "source_url": "https://www.meetup.com/find/?keywords=singles&location=us--or--portland",
-    "description": ""
-  },
-  {
-    "id": "foodies-new-friends-portland-single-friends-edition-20261222",
-    "title": "Foodies + New Friends: Portland | Single Friends Edition",
-    "date": "2026-12-22",
-    "time": "See event",
-    "venue": "Restaurant of the Week",
-    "category": "Singles",
-    "categories": [
-      "Singles",
-      "Social",
-      "Food + Drink"
-    ],
-    "adult": false,
-    "tags": [
-      "Singles",
-      "Food + Drink",
-      "Social"
-    ],
-    "event_url": "https://www.eventbrite.com/e/foodies-new-friends-portland-single-friends-edition-tickets-1986653197192",
-    "ticket_url": "",
-    "source": "Eventbrite Portland Singles",
-    "source_url": "https://www.eventbrite.com/d/or--portland/singles-events/",
-    "description": "Connect with other fun locals in the city, meet your next collaborator or friend, + give back! A different restaurant each gathering.",
-    "endDate": "2026-12-22"
-  },
-  {
     "id": "dominic-walsh-s-storybook-nutcracker-20261223",
     "title": "Dominic Walsh's Storybook Nutcracker",
     "date": "2026-12-23",
@@ -1710,13 +1559,13 @@
     "venue": "Alberta Rose Theatre",
     "category": "Music",
     "categories": [
-      "Music",
-      "Art"
+      "Art",
+      "Music"
     ],
     "adult": false,
     "tags": [
-      "Music",
-      "Art"
+      "Art",
+      "Music"
     ],
     "event_url": "",
     "ticket_url": "https://portlandevents.org/tickets/kat-edmonson-portland-tuesday-december-29-2026-700-pm/",
@@ -1733,14 +1582,14 @@
     "category": "Art",
     "categories": [
       "Art",
-      "Sports",
-      "Outdoors"
+      "Outdoors",
+      "Sports"
     ],
     "adult": false,
     "tags": [
       "Art",
-      "Sports",
-      "Outdoors"
+      "Outdoors",
+      "Sports"
     ],
     "event_url": "",
     "ticket_url": "https://portlandevents.org/tickets/portland-trail-blazers-vs-brooklyn-nets-portland-moda-center-at-the-rose-quarter-tuesday-december-29-2026-7-00-pm/",
@@ -1930,6 +1779,68 @@
     "description": "Show: A Magical Cirque Christmas at Keller Auditorium in Portland, OR on Wed, December 30, 2026 at 7:30 PM."
   },
   {
+    "id": "oregon-symphony-new-year-s-eve-with-beethoven-s-ninth-20261230",
+    "title": "Oregon Symphony: New Year's Eve with Beethoven's Ninth",
+    "date": "2026-12-30",
+    "time": "7:30 PM",
+    "venue": "Arlene Schnitzer Concert Hall",
+    "category": "Music",
+    "categories": [
+      "Music"
+    ],
+    "adult": false,
+    "tags": [
+      "Music"
+    ],
+    "event_url": "",
+    "ticket_url": "https://portlandevents.org/tickets/oregon-symphony-new-years-eve-with-beethovens-ninth-portland-wednesday-december-30-2026-730-pm/",
+    "source": "Portland Events",
+    "source_url": "https://portlandevents.org/calendar/",
+    "description": "Concert: Oregon Symphony: New Year's Eve with Beethoven's Ninth at Arlene Schnitzer Concert Hall in Portland, OR on Wed, December 30, 2026 at 7:30 PM."
+  },
+  {
+    "id": "high-on-fire-20261230",
+    "title": "High On Fire",
+    "date": "2026-12-30",
+    "time": "7:50 PM",
+    "venue": "Roseland Theater",
+    "category": "Music",
+    "categories": [
+      "Music",
+      "Art"
+    ],
+    "adult": false,
+    "tags": [
+      "Music",
+      "Art"
+    ],
+    "event_url": "",
+    "ticket_url": "https://portlandevents.org/tickets/high-on-fire-portland-roseland-theater-wednesday-december-30-2026-7-50-pm/",
+    "source": "Portland Events",
+    "source_url": "https://portlandevents.org/calendar/",
+    "description": "Concert: High On Fire at Roseland Theater in Portland, OR on Wed, December 30, 2026 at 7:50 PM."
+  },
+  {
+    "id": "jerry-joseph-20261230",
+    "title": "Jerry Joseph",
+    "date": "2026-12-30",
+    "time": "8:00 PM",
+    "venue": "Jack London Revue",
+    "category": "Music",
+    "categories": [
+      "Music"
+    ],
+    "adult": false,
+    "tags": [
+      "Music"
+    ],
+    "event_url": "",
+    "ticket_url": "https://portlandevents.org/tickets/jerry-joseph-portland-jack-london-revue-wednesday-december-30-2026-8-00-pm/",
+    "source": "Portland Events",
+    "source_url": "https://portlandevents.org/calendar/",
+    "description": "Concert: Jerry Joseph at Jack London Revue in Portland, OR on Wed, December 30, 2026 at 8:00 PM."
+  },
+  {
     "id": "portland-singles-meet-cute-speed-date-millennials-and-gen-z-20261230",
     "title": "Portland Singles Meet Cute Speed Date - Millennials and Gen Z",
     "date": "2026-12-30",
@@ -1953,6 +1864,26 @@
     "endDate": "2026-12-30"
   },
   {
+    "id": "portland-state-vikings-women-s-basketball-vs-montana-state-bobcats-20261231",
+    "title": "Portland State Vikings Women's Basketball vs. Montana State Bobcats",
+    "date": "2026-12-31",
+    "time": "2:00 PM",
+    "venue": "Portland State's Viking Pavilion",
+    "category": "Sports",
+    "categories": [
+      "Sports"
+    ],
+    "adult": false,
+    "tags": [
+      "Sports"
+    ],
+    "event_url": "",
+    "ticket_url": "https://portlandevents.org/tickets/portland-state-vikings-womens-basketball-vs-montana-state-bobcats-portland-portland-states-viking-pavilion-thursday-december-31-2026-2-00-pm/",
+    "source": "Portland Events",
+    "source_url": "https://portlandevents.org/calendar/",
+    "description": "Sports event: Portland State Vikings Women's Basketball vs. Montana State Bobcats at Portland State's Viking Pavilion in Portland, OR on Thu, December 31, 2026 at 2:00 PM."
+  },
+  {
     "id": "b-side-records-vintage-open-mic-all-ages-all-formats-20261231",
     "title": "B-Side Records & Vintage Open Mic: All Ages, All Formats",
     "date": "2026-12-31",
@@ -1960,16 +1891,16 @@
     "venue": "B-Side Records & Vintage: Milwaukie",
     "category": "Music",
     "categories": [
-      "Music",
       "Art",
       "Comedy",
+      "Music",
       "Outdoors"
     ],
     "adult": false,
     "tags": [
-      "Music",
       "Art",
       "Comedy",
+      "Music",
       "Outdoors"
     ],
     "event_url": "https://www.funpdx.com/e/b-side-records-and-vintage-open-mic-all-ages-all-2026-12-30/",
@@ -2627,19 +2558,19 @@
     "venue": "Devils Point",
     "category": "Music",
     "categories": [
-      "Music",
       "Art",
-      "Sports",
+      "Music",
       "Nightlife",
-      "Outdoors"
+      "Outdoors",
+      "Sports"
     ],
     "adult": false,
     "tags": [
-      "Music",
       "Art",
-      "Sports",
+      "Music",
       "Nightlife",
-      "Outdoors"
+      "Outdoors",
+      "Sports"
     ],
     "event_url": "https://www.funpdx.com/e/stripparaoke-at-devils-point-2027-01-01/",
     "ticket_url": "",
@@ -2748,14 +2679,14 @@
     "venue": "Clinton Street Theater",
     "category": "Music",
     "categories": [
-      "Music",
       "Art",
+      "Music",
       "Nightlife"
     ],
     "adult": false,
     "tags": [
-      "Music",
       "Art",
+      "Music",
       "Nightlife"
     ],
     "event_url": "https://www.funpdx.com/e/the-rocky-horror-picture-show-with-the-clinton-street-clinton-street-theater-2027-01-02/",
@@ -2793,15 +2724,15 @@
     "venue": "Darcelle XV & Co.",
     "category": "Sports",
     "categories": [
-      "Sports",
       "Nightlife",
-      "Outdoors"
+      "Outdoors",
+      "Sports"
     ],
     "adult": false,
     "tags": [
-      "Sports",
       "Nightlife",
-      "Outdoors"
+      "Outdoors",
+      "Sports"
     ],
     "event_url": "https://www.funpdx.com/e/sunday-funday-drag-brunch-at-darcelle-xv-2027-01-03/",
     "ticket_url": "",
@@ -2845,20 +2776,96 @@
     "category": "Music",
     "categories": [
       "Music",
-      "Sports",
-      "Outdoors"
+      "Outdoors",
+      "Sports"
     ],
     "adult": false,
     "tags": [
       "Music",
-      "Sports",
-      "Outdoors"
+      "Outdoors",
+      "Sports"
     ],
     "event_url": "https://www.funpdx.com/e/sunday-night-open-mic-at-laurelthirst-laurelthirst-public-house-2027-01-03/",
     "ticket_url": "",
     "source": "FunPDX Meet People",
     "source_url": "https://www.funpdx.com/meet-people-portland",
     "description": "A Portland songwriter institution: sign up at 8pm, music runs 9 to 11:30pm at this NE Glisan roadhouse. Famously supportive room for first-timers and regulars alike. Free.",
+    "endDate": "2027-01-04"
+  },
+  {
+    "id": "church-of-hive-20270104",
+    "title": "Church of Hive",
+    "date": "2027-01-04",
+    "time": "5:00 AM",
+    "venue": "Star Theater",
+    "category": "Art",
+    "categories": [
+      "Art",
+      "Nightlife"
+    ],
+    "adult": false,
+    "tags": [
+      "Art",
+      "Nightlife"
+    ],
+    "event_url": "https://www.funpdx.com/e/church-of-hive-star-theater-2027-01-03/",
+    "ticket_url": "https://www.ticketweb.com/event/church-of-hive-star-theater-tickets/14972103",
+    "source": "FunPDX Meet People",
+    "source_url": "https://www.funpdx.com/meet-people-portland",
+    "description": "CHURCH OF HIVEgothic - industrial - darkwave - dance party 9pm : $5 : 21+"
+  },
+  {
+    "id": "drag-aoke-at-suki-s-bar-20270104",
+    "title": "Drag-aoke at Suki's Bar",
+    "date": "2027-01-04",
+    "time": "5:00 AM",
+    "venue": "Suki's Bar",
+    "category": "Music",
+    "categories": [
+      "Music",
+      "Art",
+      "Nightlife"
+    ],
+    "adult": false,
+    "tags": [
+      "Music",
+      "Art",
+      "Nightlife"
+    ],
+    "event_url": "https://www.funpdx.com/e/drag-aoke-at-sukis-bar-2027-01-03/",
+    "ticket_url": "",
+    "source": "FunPDX Meet People",
+    "source_url": "https://www.funpdx.com/meet-people-portland",
+    "description": "Suki's beloved karaoke night gets a drag twist every Sunday at the Hawthorne location â sing your heart out alongside the house queens. 21+.",
+    "endDate": "2027-01-04"
+  },
+  {
+    "id": "stripparaoke-at-devils-point-20270104",
+    "title": "Stripparaoke at Devils Point",
+    "date": "2027-01-04",
+    "time": "5:00 AM",
+    "venue": "Devils Point",
+    "category": "Music",
+    "categories": [
+      "Music",
+      "Art",
+      "Sports",
+      "Nightlife",
+      "Outdoors"
+    ],
+    "adult": false,
+    "tags": [
+      "Music",
+      "Art",
+      "Sports",
+      "Nightlife",
+      "Outdoors"
+    ],
+    "event_url": "https://www.funpdx.com/e/stripparaoke-at-devils-point-2027-01-03/",
+    "ticket_url": "",
+    "source": "FunPDX Meet People",
+    "source_url": "https://www.funpdx.com/meet-people-portland",
+    "description": "The only-in-Portland original: karaoke shared with the stage's dancers, running since 2005 at this Foster-Powell punk dive/strip club. $5 cover. 21+.",
     "endDate": "2027-01-04"
   },
   {
@@ -3296,15 +3303,15 @@
     "venue": "Portland",
     "category": "Music",
     "categories": [
-      "Social",
+      "Art",
       "Music",
-      "Art"
+      "Social"
     ],
     "adult": false,
     "tags": [
+      "Art",
       "Music",
-      "Social",
-      "Art"
+      "Social"
     ],
     "event_url": "https://www.meetup.com/rosetown-ramblers-lgbtq-square-dance-club/events/317878893/",
     "ticket_url": "",

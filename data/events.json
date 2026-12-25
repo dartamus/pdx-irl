@@ -1042,6 +1042,26 @@
     "description": "Voted by BURLESQUE MAGAZINE as one of the Top 10 Burlesque shows in the USA! A sinful circus of burlesque, fire-dancing, DJs & debauchery. Every Sunday night for 20 years...the longest-running weekly cabaret show on the west coast! SEATING IS LIMITED and is fi"
   },
   {
+    "id": "foodies-new-friends-beaverton-giving-back-edition-20261228",
+    "title": "Foodies + New Friends: Beaverton | Giving Back Edition",
+    "date": "2026-12-28",
+    "time": "7:00 PM",
+    "venue": "Flora",
+    "category": "Food + Drink",
+    "categories": [
+      "Food + Drink"
+    ],
+    "adult": false,
+    "tags": [
+      "Food + Drink"
+    ],
+    "event_url": "https://www.funpdx.com/e/foodies-new-friends-beaverton-giving-back-edition-flora-2026-12-28/",
+    "ticket_url": "",
+    "source": "FunPDX Meet People",
+    "source_url": "https://www.funpdx.com/meet-people-portland",
+    "description": "Life can get lonely, especially when youâre always working. Make new friends, support a local business, and give back!"
+  },
+  {
     "id": "lavelle-dontae-20261228",
     "title": "Lavelle Dontae",
     "date": "2026-12-28",
@@ -1754,6 +1774,26 @@
     "description": "Show: Can Can's Twas The Night Before Nutcracker at Paris Theatre - Portland in Portland, OR on Thu, December 31, 2026 at 11:00 PM."
   },
   {
+    "id": "portland-winterhawks-vs-edmonton-oil-kings-20261231",
+    "title": "Portland Winterhawks vs. Edmonton Oil Kings",
+    "date": "2026-12-31",
+    "time": "5:00 PM",
+    "venue": "Portland Veterans Memorial Coliseum",
+    "category": "Sports",
+    "categories": [
+      "Sports"
+    ],
+    "adult": false,
+    "tags": [
+      "Sports"
+    ],
+    "event_url": "",
+    "ticket_url": "https://portlandevents.org/tickets/portland-winterhawks-vs-edmonton-oil-kings-portland-thursday-december-31-2026-500-pm/",
+    "source": "Portland Events",
+    "source_url": "https://portlandevents.org/calendar/",
+    "description": "Sports event: Portland Winterhawks vs. Edmonton Oil Kings at Portland Veterans Memorial Coliseum in Portland, OR on Thu, December 31, 2026 at 5:00 PM."
+  },
+  {
     "id": "new-year-s-eve-dinner-at-hudson-s-bar-grill-20261231",
     "title": "New Year's Eve Dinner at Hudson's Bar & Grill",
     "date": "2026-12-31",
@@ -1822,13 +1862,13 @@
     "venue": "Sticky Wicket",
     "category": "Music",
     "categories": [
-      "Music",
-      "Art"
+      "Art",
+      "Music"
     ],
     "adult": false,
     "tags": [
-      "Music",
-      "Art"
+      "Art",
+      "Music"
     ],
     "event_url": "https://www.eventbrite.com/e/sticky-wicket-nye-party-tickets-2007054396729",
     "ticket_url": "https://www.eventbrite.com/e/sticky-wicket-nye-party-tickets-2007054396729",
@@ -2755,6 +2795,28 @@
     "description": ""
   },
   {
+    "id": "foster-night-ride-20270106",
+    "title": "Foster night ride",
+    "date": "2027-01-06",
+    "time": "3:00 AM",
+    "venue": "foster food carts",
+    "category": "Art",
+    "categories": [
+      "Art",
+      "Food + Drink"
+    ],
+    "adult": false,
+    "tags": [
+      "Art",
+      "Food + Drink"
+    ],
+    "event_url": "https://www.funpdx.com/e/foster-night-ride-foster-food-carts-2027-01-05/",
+    "ticket_url": "https://shift2bikes.org/calendar/event-23257",
+    "source": "FunPDX Meet People",
+    "source_url": "https://www.funpdx.com/meet-people-portland",
+    "description": "We meet up every other Tuesday. We ride in the Southeast Portland we have food carts and a beer tent at the start of the ride. And we go somewhere and generally have a fire. As a great close-knit ride open to you . i promise to make you dance like idot and cel"
+  },
+  {
     "id": "madam-cooper-s-country-cabaret-20270106",
     "title": "Madam Cooper's Country Cabaret",
     "date": "2027-01-06",
@@ -3042,6 +3104,28 @@
     "source": "Helium Comedy Portland",
     "source_url": "https://portland.heliumcomedy.com/",
     "description": "Martin Urbano is a Mexican-American writer and stand-up comedian. He has written for THE TONIGHT SHOW WITH JIMMY FALLON, DANNY BROWN’S HOUSE (Viceland), and the NATIONAL LAMPOON COMEDY HOUR. His stand-up special, The Apology Comeback Tour—filmed in Austin, Tex"
+  },
+  {
+    "id": "black-white-ball-with-stephen-cole-caller-20270109",
+    "title": "Black & White Ball with Stephen Cole, Caller",
+    "date": "2027-01-09",
+    "time": "7:00 PM",
+    "venue": "Portland",
+    "category": "Social",
+    "categories": [
+      "Social",
+      "Art"
+    ],
+    "adult": false,
+    "tags": [
+      "Social",
+      "Art"
+    ],
+    "event_url": "https://www.meetup.com/rosetown-ramblers-lgbtq-square-dance-club/events/317878893/",
+    "ticket_url": "",
+    "source": "Meetup Portland Singles",
+    "source_url": "https://www.meetup.com/find/?keywords=singles&location=us--or--portland",
+    "description": "Stephen Cole is returning (YAY!!!!) to call at our Black and White dance on January 9th--our first monthly social dance of the new year. He's a Rambler fav"
   },
   {
     "id": "salem-speed-dating-ages-24-39-20270109",

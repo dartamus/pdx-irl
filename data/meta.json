@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-24T19:33:15.575070+00:00",
-  "eventCount": 403,
-  "rawFound": 315,
+  "updatedAt": "2026-12-25T02:35:25.208277+00:00",
+  "eventCount": 394,
+  "rawFound": 316,
   "duplicatesWithinFresh": 1,
   "sources": [
     {
@@ -33,10 +33,10 @@
     },
     {
       "source": "PDX Pipeline",
-      "found": 1,
+      "found": 2,
       "ok": true,
-      "candidatePages": 4,
-      "pagesChecked": 4,
+      "candidatePages": 5,
+      "pagesChecked": 5,
       "rejectedNoDirectLink": 1,
       "errors": [
         "404 Client Error: Not Found for url: https://www.portland5.com/arlene-schnitzer-concert-hall/events/moth-mains"
@@ -46,8 +46,8 @@
       "source": "Shuffle Dating Portland",
       "found": 0,
       "ok": true,
-      "candidatePages": 6,
-      "pagesChecked": 6,
+      "candidatePages": 7,
+      "pagesChecked": 7,
       "rejectedNoDirectLink": 0,
       "errors": []
     },

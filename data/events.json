@@ -1,224 +1,5 @@
 [
   {
-    "id": "dominic-walsh-s-storybook-nutcracker-20261223",
-    "title": "Dominic Walsh's Storybook Nutcracker",
-    "date": "2026-12-23",
-    "time": "10:30 AM",
-    "venue": "Keller Auditorium",
-    "category": "Art",
-    "categories": [
-      "Art"
-    ],
-    "adult": false,
-    "tags": [
-      "Art"
-    ],
-    "event_url": "",
-    "ticket_url": "https://portlandevents.org/tickets/dominic-walshs-storybook-nutcracker-portland-keller-auditorium-wednesday-december-23-2026-10-30-am/",
-    "source": "Portland Events",
-    "source_url": "https://portlandevents.org/calendar/",
-    "description": "Show: Dominic Walsh's Storybook Nutcracker at Keller Auditorium in Portland, OR on Wed, December 23, 2026 at 10:30 AM."
-  },
-  {
-    "id": "last-call-trivia-20261223",
-    "title": "Last Call Trivia",
-    "date": "2026-12-23",
-    "time": "2:00 AM",
-    "venue": "Hillsboro Downtown Station",
-    "category": "Social",
-    "categories": [
-      "Social"
-    ],
-    "adult": false,
-    "tags": [
-      "Social"
-    ],
-    "event_url": "https://www.funpdx.com/e/last-call-trivia-hillsboro-downtown-station-2026-12-22/",
-    "ticket_url": "https://pdxparent.com/event-single/last-call-trivia/2026-12-22/",
-    "source": "FunPDX Meet People",
-    "source_url": "https://www.funpdx.com/meet-people-portland",
-    "description": "Trivia Tuesday at Hillsboro Downtown Station! Test your knowledge and compete for Station Taphouse gift cards! Prizes: 1st â $35, 2nd â $28, 3rd â $21. See you there!",
-    "endDate": "2026-12-23"
-  },
-  {
-    "id": "george-balanchine-s-the-nutcracker-20261223",
-    "title": "George Balanchine's The Nutcracker",
-    "date": "2026-12-23",
-    "time": "2:00 PM",
-    "venue": "Keller Auditorium",
-    "category": "Other",
-    "categories": [
-      "Other"
-    ],
-    "adult": false,
-    "tags": [
-      "Other"
-    ],
-    "event_url": "https://portlandevents.org/shows/george-balanchines-the-nutcracker/",
-    "ticket_url": "https://portlandevents.org/tickets/george-balanchines-the-nutcracker-portland-wednesday-december-23-2026-200-pm/",
-    "source": "Portland Events",
-    "source_url": "https://portlandevents.org/calendar/",
-    "description": "Show: George Balanchine's The Nutcracker at Keller Auditorium in Portland, OR on Wed, December 23, 2026 at 2:00 PM."
-  },
-  {
-    "id": "little-shop-of-horrors-20261223",
-    "title": "Little Shop of Horrors",
-    "date": "2026-12-23",
-    "time": "2:00 PM",
-    "venue": "Main Stage At Portland Center Stage",
-    "category": "Other",
-    "categories": [
-      "Other"
-    ],
-    "adult": false,
-    "tags": [
-      "Other"
-    ],
-    "event_url": "https://portlandevents.org/shows/little-shop-of-horrors/",
-    "ticket_url": "https://portlandevents.org/tickets/little-shop-of-horrors-portland-main-stage-at-portland-center-stage-wednesday-december-23-2026-2-00-pm/",
-    "source": "Portland Events",
-    "source_url": "https://portlandevents.org/calendar/",
-    "description": "Show: Little Shop of Horrors at Main Stage At Portland Center Stage in Portland, OR on Wed, December 23, 2026 at 2:00 PM."
-  },
-  {
-    "id": "foster-night-ride-20261223",
-    "title": "Foster night ride",
-    "date": "2026-12-23",
-    "time": "3:00 AM",
-    "venue": "foster food carts",
-    "category": "Art",
-    "categories": [
-      "Art",
-      "Food + Drink"
-    ],
-    "adult": false,
-    "tags": [
-      "Art",
-      "Food + Drink"
-    ],
-    "event_url": "https://www.funpdx.com/e/foster-night-ride-foster-food-carts-2026-12-22/",
-    "ticket_url": "https://shift2bikes.org/calendar/event-23256",
-    "source": "FunPDX Meet People",
-    "source_url": "https://www.funpdx.com/meet-people-portland",
-    "description": "We meet up every other Tuesday. We ride in the Southeast Portland we have food carts and a beer tent at the start of the ride. And we go somewhere and generally have a fire. As a great close-knit ride open to you . i promise to make you dance like idot and cel"
-  },
-  {
-    "id": "untapped-trivia-at-grand-fir-brewing-20261223",
-    "title": "Untapped Trivia at Grand Fir Brewing",
-    "date": "2026-12-23",
-    "time": "3:00 AM",
-    "venue": "Grand Fir Brewing",
-    "category": "Social",
-    "categories": [
-      "Social"
-    ],
-    "adult": false,
-    "tags": [
-      "Social"
-    ],
-    "event_url": "https://www.funpdx.com/e/untapped-trivia-at-grand-fir-brewing-2026-12-22/",
-    "ticket_url": "",
-    "source": "FunPDX Meet People",
-    "source_url": "https://www.funpdx.com/meet-people-portland",
-    "description": "Free pen-and-paper trivia every Tuesday at Grand Fir Brewing, the SE Stark Street brewpub from Brewmaster Whitney Burnside and Chef Doug Adams. Prizes for the top 3 teams.",
-    "endDate": "2026-12-23"
-  },
-  {
-    "id": "introduction-to-solo-jazz-20261223",
-    "title": "Introduction to Solo Jazz",
-    "date": "2026-12-23",
-    "time": "3:30 AM",
-    "venue": "Viscount Dance Studios",
-    "category": "Music",
-    "categories": [
-      "Art",
-      "Music",
-      "Outdoors",
-      "Social"
-    ],
-    "adult": false,
-    "tags": [
-      "Art",
-      "Music",
-      "Outdoors",
-      "Social"
-    ],
-    "event_url": "https://www.meetup.com/dancelife-portland-meetup/events/317857531/",
-    "ticket_url": "",
-    "source": "Meetup Portland Singles",
-    "source_url": "https://www.meetup.com/find/?keywords=singles&location=us--or--portland",
-    "description": "all levels Instructor: Colin **$18** Please sign up [online](https://www.danceviscount.com/lindy-hop-swing-classes) to attend! Ever wonder where dancers get their Lindy Hop styling? Wish you could groove on the social floor without a partner, or jump into a vi"
-  },
-  {
-    "id": "open-mic-night-20261223",
-    "title": "Open Mic Night",
-    "date": "2026-12-23",
-    "time": "4:00 AM",
-    "venue": "Helium Comedy Club",
-    "category": "Comedy",
-    "categories": [
-      "Comedy",
-      "Nightlife"
-    ],
-    "adult": false,
-    "tags": [
-      "Comedy",
-      "Nightlife"
-    ],
-    "event_url": "https://portland.heliumcomedy.com/shows/396606",
-    "ticket_url": "",
-    "source": "Helium Comedy Portland",
-    "source_url": "https://portland.heliumcomedy.com/",
-    "description": "See the best local comics at Helium Comedy Club's Open Mic Night! On nights there is a show in the Main showroom, the Open Mic will be held in the Neon Room. Think you have what it takes to make people laugh? Open Mic Night is open for signup to new talent as "
-  },
-  {
-    "id": "ben-rice-20261223",
-    "title": "Ben Rice",
-    "date": "2026-12-23",
-    "time": "7:30 PM",
-    "venue": "Alberta Rose Theatre",
-    "category": "Music",
-    "categories": [
-      "Art",
-      "Music"
-    ],
-    "adult": false,
-    "tags": [
-      "Art",
-      "Music"
-    ],
-    "event_url": "",
-    "ticket_url": "https://portlandevents.org/tickets/ben-rice-portland-alberta-rose-theatre-wednesday-december-23-2026-7-30-pm/",
-    "source": "Portland Events",
-    "source_url": "https://portlandevents.org/calendar/",
-    "description": "Concert: Ben Rice at Alberta Rose Theatre in Portland, OR on Wed, December 23, 2026 at 7:30 PM."
-  },
-  {
-    "id": "midweek-speed-dating-in-slabtown-cityswoon-ages-40-55-20261223",
-    "title": "Midweek Speed Dating in Slabtown | Cityswoon | Ages 40-55",
-    "date": "2026-12-23",
-    "time": "See event",
-    "venue": "The Solo Club",
-    "category": "Singles",
-    "categories": [
-      "Nightlife",
-      "Singles",
-      "Social"
-    ],
-    "adult": false,
-    "tags": [
-      "Nightlife",
-      "Singles",
-      "Social"
-    ],
-    "event_url": "https://www.eventbrite.com/e/midweek-speed-dating-in-slabtown-cityswoon-ages-40-55-tickets-2005485337631",
-    "ticket_url": "",
-    "source": "Eventbrite Portland Singles",
-    "source_url": "https://www.eventbrite.com/d/or--portland/singles-events/",
-    "description": "Speed Dating returns to The Solo Club in Slabtown!",
-    "endDate": "2026-12-23"
-  },
-  {
     "id": "george-balanchine-s-the-nutcracker-20261224",
     "title": "George Balanchine's The Nutcracker",
     "date": "2026-12-24",
@@ -1806,13 +1587,13 @@
     "venue": "Roseland Theater",
     "category": "Music",
     "categories": [
-      "Music",
-      "Art"
+      "Art",
+      "Music"
     ],
     "adult": false,
     "tags": [
-      "Music",
-      "Art"
+      "Art",
+      "Music"
     ],
     "event_url": "",
     "ticket_url": "https://portlandevents.org/tickets/high-on-fire-portland-roseland-theater-wednesday-december-30-2026-7-50-pm/",
@@ -2032,6 +1813,28 @@
     "source": "Meetup Portland Singles",
     "source_url": "https://www.meetup.com/find/?keywords=singles&location=us--or--portland",
     "description": "**Follow us on IG @mixandminglepdx for event updates and stories!** **\\* Sponsorship requests: mixandminglegroup@gmail.com \\*** Find friends to build your"
+  },
+  {
+    "id": "sticky-wicket-nye-party-20261231",
+    "title": "Sticky Wicket NYE Party",
+    "date": "2026-12-31",
+    "time": "7:00 PM",
+    "venue": "Sticky Wicket",
+    "category": "Music",
+    "categories": [
+      "Music",
+      "Art"
+    ],
+    "adult": false,
+    "tags": [
+      "Music",
+      "Art"
+    ],
+    "event_url": "https://www.eventbrite.com/e/sticky-wicket-nye-party-tickets-2007054396729",
+    "ticket_url": "https://www.eventbrite.com/e/sticky-wicket-nye-party-tickets-2007054396729",
+    "source": "PDX Pipeline",
+    "source_url": "https://www.pdxpipeline.com/",
+    "description": "New Years Eve Party at Sticky Wicket with Live DJs. $5 in advance on Eventbrite. $10 tickets at the door."
   },
   {
     "id": "singles-nye-party-21-20261231",
@@ -2822,14 +2625,14 @@
     "venue": "Suki's Bar",
     "category": "Music",
     "categories": [
-      "Music",
       "Art",
+      "Music",
       "Nightlife"
     ],
     "adult": false,
     "tags": [
-      "Music",
       "Art",
+      "Music",
       "Nightlife"
     ],
     "event_url": "https://www.funpdx.com/e/drag-aoke-at-sukis-bar-2027-01-03/",
@@ -2847,19 +2650,19 @@
     "venue": "Devils Point",
     "category": "Music",
     "categories": [
-      "Music",
       "Art",
-      "Sports",
+      "Music",
       "Nightlife",
-      "Outdoors"
+      "Outdoors",
+      "Sports"
     ],
     "adult": false,
     "tags": [
-      "Music",
       "Art",
-      "Sports",
+      "Music",
       "Nightlife",
-      "Outdoors"
+      "Outdoors",
+      "Sports"
     ],
     "event_url": "https://www.funpdx.com/e/stripparaoke-at-devils-point-2027-01-03/",
     "ticket_url": "",

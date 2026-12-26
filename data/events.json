@@ -1,155 +1,5 @@
 [
   {
-    "id": "george-balanchine-s-the-nutcracker-20261224",
-    "title": "George Balanchine's The Nutcracker",
-    "date": "2026-12-24",
-    "time": "12:00 PM",
-    "venue": "Keller Auditorium",
-    "category": "Other",
-    "categories": [
-      "Other"
-    ],
-    "adult": false,
-    "tags": [
-      "Other"
-    ],
-    "event_url": "https://portlandevents.org/shows/george-balanchines-the-nutcracker/",
-    "ticket_url": "https://portlandevents.org/tickets/george-balanchines-the-nutcracker-portland-thursday-december-24-2026-1200-pm/",
-    "source": "Portland Events",
-    "source_url": "https://portlandevents.org/calendar/",
-    "description": "Show: George Balanchine's The Nutcracker at Keller Auditorium in Portland, OR on Thu, December 24, 2026 at 12:00 PM."
-  },
-  {
-    "id": "little-shop-of-horrors-20261224",
-    "title": "Little Shop of Horrors",
-    "date": "2026-12-24",
-    "time": "2:00 PM",
-    "venue": "Main Stage At Portland Center Stage",
-    "category": "Other",
-    "categories": [
-      "Other"
-    ],
-    "adult": false,
-    "tags": [
-      "Other"
-    ],
-    "event_url": "https://portlandevents.org/shows/little-shop-of-horrors/",
-    "ticket_url": "https://portlandevents.org/tickets/little-shop-of-horrors-portland-main-stage-at-portland-center-stage-thursday-december-24-2026-2-00-pm/",
-    "source": "Portland Events",
-    "source_url": "https://portlandevents.org/calendar/",
-    "description": "Show: Little Shop of Horrors at Main Stage At Portland Center Stage in Portland, OR on Thu, December 24, 2026 at 2:00 PM."
-  },
-  {
-    "id": "b-side-records-vintage-open-mic-all-ages-all-formats-20261224",
-    "title": "B-Side Records & Vintage Open Mic: All Ages, All Formats",
-    "date": "2026-12-24",
-    "time": "2:30 AM",
-    "venue": "B-Side Records & Vintage: Milwaukie",
-    "category": "Music",
-    "categories": [
-      "Art",
-      "Comedy",
-      "Music",
-      "Outdoors"
-    ],
-    "adult": false,
-    "tags": [
-      "Art",
-      "Comedy",
-      "Music",
-      "Outdoors"
-    ],
-    "event_url": "https://www.funpdx.com/e/b-side-records-and-vintage-open-mic-all-ages-all-2026-12-23/",
-    "ticket_url": "https://pdxparent.com/event-single/b-side-records-vintage-open-mic-all-ages-all-formats/2026-12-23/",
-    "source": "FunPDX Meet People",
-    "source_url": "https://www.funpdx.com/meet-people-portland",
-    "description": "Free! Weekly OPEN MIC for all ages and all formats. Youth musicians are encouraged to attend! Musicians, vocalists, comedians, poetry, spoken word, full bands, storytellers, and more! Join us for the B-Side Records & Vintage Open Mic at 6:30pm on Wednesdays ev",
-    "endDate": "2026-12-24"
-  },
-  {
-    "id": "untapped-trivia-at-bye-and-bye-20261224",
-    "title": "Untapped Trivia at Bye and Bye",
-    "date": "2026-12-24",
-    "time": "3:00 AM",
-    "venue": "The Bye and Bye",
-    "category": "Social",
-    "categories": [
-      "Social"
-    ],
-    "adult": false,
-    "tags": [
-      "Social"
-    ],
-    "event_url": "https://www.funpdx.com/e/untapped-trivia-at-bye-and-bye-2026-12-23/",
-    "ticket_url": "",
-    "source": "FunPDX Meet People",
-    "source_url": "https://www.funpdx.com/meet-people-portland",
-    "description": "Free trivia every Wednesday at the Bye and Bye, the longtime Alberta Street vegan bar. Voted one of Portland's best trivia nights.",
-    "endDate": "2026-12-24"
-  },
-  {
-    "id": "untapped-trivia-at-von-ebert-mississippi-20261224",
-    "title": "Untapped Trivia at Von Ebert Mississippi",
-    "date": "2026-12-24",
-    "time": "3:00 AM",
-    "venue": "Von Ebert Brewing â Mississippi",
-    "category": "Social",
-    "categories": [
-      "Social"
-    ],
-    "adult": false,
-    "tags": [
-      "Social"
-    ],
-    "event_url": "https://www.funpdx.com/e/untapped-trivia-at-von-ebert-mississippi-von-ebert-brewing-mississippi-2026-12-23/",
-    "ticket_url": "",
-    "source": "FunPDX Meet People",
-    "source_url": "https://www.funpdx.com/meet-people-portland",
-    "description": "Free weekly trivia at Von Ebert Brewing's N. Mississippi Ave. taproom.",
-    "endDate": "2026-12-24"
-  },
-  {
-    "id": "can-can-s-twas-the-night-before-nutcracker-20261224",
-    "title": "Can Can's Twas The Night Before Nutcracker",
-    "date": "2026-12-24",
-    "time": "5:30 PM",
-    "venue": "Paris Theatre - Portland",
-    "category": "Art",
-    "categories": [
-      "Art"
-    ],
-    "adult": false,
-    "tags": [
-      "Art"
-    ],
-    "event_url": "https://portlandevents.org/shows/can-cans-twas-the-night-before-nutcracker/",
-    "ticket_url": "https://portlandevents.org/tickets/can-cans-twas-the-night-before-nutcracker-portland-thursday-december-24-2026-530-pm/",
-    "source": "Portland Events",
-    "source_url": "https://portlandevents.org/calendar/",
-    "description": "Show: Can Can's Twas The Night Before Nutcracker at Paris Theatre - Portland in Portland, OR on Thu, December 24, 2026 at 5:30 PM."
-  },
-  {
-    "id": "postpartum-yoga-babies-welcome-20261224",
-    "title": "Postpartum Yoga (babies welcome)",
-    "date": "2026-12-24",
-    "time": "6:30 PM",
-    "venue": "Bhakti Yoga Movement Center",
-    "category": "Art",
-    "categories": [
-      "Art"
-    ],
-    "adult": false,
-    "tags": [
-      "Art"
-    ],
-    "event_url": "https://www.funpdx.com/e/postpartum-yoga-babies-welcome-bhakti-yoga-movement-center-2026-12-24/",
-    "ticket_url": "",
-    "source": "FunPDX Meet People",
-    "source_url": "https://www.funpdx.com/meet-people-portland",
-    "description": "This class is designed for folks who are at least 4 weeks postpartum and uses yoga and rehabilitative exercises to regain core strength, relieve pelvic floor imbalances, ease neck and back tension. Class starts with a check-in that fosters community and helps ",
-    "endDate": "2026-12-24"
-  },
-  {
     "id": "thursday-night-ride-20261225",
     "title": "Thursday Night Ride",
     "date": "2026-12-25",
@@ -1855,6 +1705,28 @@
     "description": "**Follow us on IG @mixandminglepdx for event updates and stories!** **\\* Sponsorship requests: mixandminglegroup@gmail.com \\*** Find friends to build your"
   },
   {
+    "id": "logan-guntzelman-20261231",
+    "title": "Logan Guntzelman",
+    "date": "2026-12-31",
+    "time": "7:00 PM",
+    "venue": "Neon Room at Helium Comedy Club - Portland",
+    "category": "Comedy",
+    "categories": [
+      "Comedy",
+      "Nightlife"
+    ],
+    "adult": false,
+    "tags": [
+      "Comedy",
+      "Nightlife"
+    ],
+    "event_url": "",
+    "ticket_url": "https://portlandevents.org/tickets/logan-guntzelman-portland-neon-room-at-helium-comedy-club-portland-thursday-december-31-2026-7-00-pm/",
+    "source": "Portland Events",
+    "source_url": "https://portlandevents.org/calendar/",
+    "description": "Comedy show: Logan Guntzelman at Neon Room at Helium Comedy Club - Portland in Portland, OR on Thu, December 31, 2026 at 7:00 PM."
+  },
+  {
     "id": "sticky-wicket-nye-party-20261231",
     "title": "Sticky Wicket NYE Party",
     "date": "2026-12-31",
@@ -1875,6 +1747,70 @@
     "source": "PDX Pipeline",
     "source_url": "https://www.pdxpipeline.com/",
     "description": "New Years Eve Party at Sticky Wicket with Live DJs. $5 in advance on Eventbrite. $10 tickets at the door."
+  },
+  {
+    "id": "greg-fitzsimmons-20261231",
+    "title": "Greg Fitzsimmons",
+    "date": "2026-12-31",
+    "time": "7:30 PM",
+    "venue": "Helium Comedy Club - Portland",
+    "category": "Comedy",
+    "categories": [
+      "Comedy",
+      "Nightlife"
+    ],
+    "adult": false,
+    "tags": [
+      "Comedy",
+      "Nightlife"
+    ],
+    "event_url": "",
+    "ticket_url": "https://portlandevents.org/tickets/greg-fitzsimmons-portland-helium-comedy-club-portland-thursday-december-31-2026-7-30-pm/",
+    "source": "Portland Events",
+    "source_url": "https://portlandevents.org/calendar/",
+    "description": "Comedy show: Greg Fitzsimmons at Helium Comedy Club - Portland in Portland, OR on Thu, December 31, 2026 at 7:30 PM."
+  },
+  {
+    "id": "oregon-symphony-new-year-s-eve-with-beethoven-s-ninth-20261231",
+    "title": "Oregon Symphony: New Year's Eve with Beethoven's Ninth",
+    "date": "2026-12-31",
+    "time": "7:30 PM",
+    "venue": "Arlene Schnitzer Concert Hall",
+    "category": "Music",
+    "categories": [
+      "Music"
+    ],
+    "adult": false,
+    "tags": [
+      "Music"
+    ],
+    "event_url": "",
+    "ticket_url": "https://portlandevents.org/tickets/oregon-symphony-new-years-eve-with-beethovens-ninth-portland-thursday-december-31-2026-730-pm/",
+    "source": "Portland Events",
+    "source_url": "https://portlandevents.org/calendar/",
+    "description": "Concert: Oregon Symphony: New Year's Eve with Beethoven's Ninth at Arlene Schnitzer Concert Hall in Portland, OR on Thu, December 31, 2026 at 7:30 PM."
+  },
+  {
+    "id": "jenny-don-t-and-the-spurs-20261231",
+    "title": "Jenny Don't and the Spurs",
+    "date": "2026-12-31",
+    "time": "8:00 PM",
+    "venue": "Aladdin Theater",
+    "category": "Music",
+    "categories": [
+      "Music",
+      "Art"
+    ],
+    "adult": false,
+    "tags": [
+      "Music",
+      "Art"
+    ],
+    "event_url": "",
+    "ticket_url": "https://portlandevents.org/tickets/jenny-dont-and-the-spurs-portland-aladdin-theater-thursday-december-31-2026-8-00-pm/",
+    "source": "Portland Events",
+    "source_url": "https://portlandevents.org/calendar/",
+    "description": "Concert: Jenny Don't and the Spurs at Aladdin Theater in Portland, OR on Thu, December 31, 2026 at 8:00 PM."
   },
   {
     "id": "singles-nye-party-21-20261231",
@@ -1923,6 +1859,46 @@
     "source": "Meetup Portland Singles",
     "source_url": "https://www.meetup.com/find/?keywords=singles&location=us--or--portland",
     "description": "**This is not a free event. *[Grab your tickets here!](https://thecupidsociety.com/events)*** Looking for your 2027 New Year's Eve kiss? 👀 Maybe you'll f"
+  },
+  {
+    "id": "the-disco-biscuits-20261231",
+    "title": "The Disco Biscuits",
+    "date": "2026-12-31",
+    "time": "8:00 PM",
+    "venue": "Revolution Hall - Portland",
+    "category": "Music",
+    "categories": [
+      "Music"
+    ],
+    "adult": false,
+    "tags": [
+      "Music"
+    ],
+    "event_url": "",
+    "ticket_url": "https://portlandevents.org/tickets/the-disco-biscuits-portland-revolution-hall-portland-thursday-december-31-2026-8-00-pm/",
+    "source": "Portland Events",
+    "source_url": "https://portlandevents.org/calendar/",
+    "description": "Concert: The Disco Biscuits at Revolution Hall - Portland in Portland, OR on Thu, December 31, 2026 at 8:00 PM."
+  },
+  {
+    "id": "the-macks-band-20261231",
+    "title": "The Macks - Band",
+    "date": "2026-12-31",
+    "time": "8:00 PM",
+    "venue": "Mississippi Studios",
+    "category": "Music",
+    "categories": [
+      "Music"
+    ],
+    "adult": false,
+    "tags": [
+      "Music"
+    ],
+    "event_url": "",
+    "ticket_url": "https://portlandevents.org/tickets/the-macks-band-portland-mississippi-studios-thursday-december-31-2026-8-00-pm/",
+    "source": "Portland Events",
+    "source_url": "https://portlandevents.org/calendar/",
+    "description": "Concert: The Macks - Band at Mississippi Studios in Portland, OR on Thu, December 31, 2026 at 8:00 PM."
   },
   {
     "id": "2000s-new-year-8217-s-eve-y2k-ball-20261231",
@@ -2394,6 +2370,26 @@
     "description": "Known For: \"The Hughleys\" & \"The Original Kings of Comedy\" D.L. Hughley can light up a stage like no other. Known for being politically savvy in true comedian-style, Hughley dives head first into hot-button controversial topics with insightfully sharp observat"
   },
   {
+    "id": "naked-karaoke-20270102",
+    "title": "Naked Karaoke",
+    "date": "2027-01-02",
+    "time": "4:00 AM",
+    "venue": "Portland",
+    "category": "Music",
+    "categories": [
+      "Music"
+    ],
+    "adult": false,
+    "tags": [
+      "Music"
+    ],
+    "event_url": "https://www.meetup.com/lovehub-pdx/events/317806910/",
+    "ticket_url": "",
+    "source": "Meetup Portland Singles",
+    "source_url": "https://www.meetup.com/find/?keywords=singles&location=us--or--portland",
+    "description": ""
+  },
+  {
     "id": "stripparaoke-at-devils-point-20270102",
     "title": "Stripparaoke at Devils Point",
     "date": "2027-01-02",
@@ -2817,6 +2813,27 @@
     "description": "We meet up every other Tuesday. We ride in the Southeast Portland we have food carts and a beer tent at the start of the ride. And we go somewhere and generally have a fire. As a great close-knit ride open to you . i promise to make you dance like idot and cel"
   },
   {
+    "id": "untapped-trivia-at-grand-fir-brewing-20270106",
+    "title": "Untapped Trivia at Grand Fir Brewing",
+    "date": "2027-01-06",
+    "time": "3:00 AM",
+    "venue": "Grand Fir Brewing",
+    "category": "Social",
+    "categories": [
+      "Social"
+    ],
+    "adult": false,
+    "tags": [
+      "Social"
+    ],
+    "event_url": "https://www.funpdx.com/e/untapped-trivia-at-grand-fir-brewing-2027-01-05/",
+    "ticket_url": "",
+    "source": "FunPDX Meet People",
+    "source_url": "https://www.funpdx.com/meet-people-portland",
+    "description": "Free pen-and-paper trivia every Tuesday at Grand Fir Brewing, the SE Stark Street brewpub from Brewmaster Whitney Burnside and Chef Doug Adams. Prizes for the top 3 teams.",
+    "endDate": "2027-01-06"
+  },
+  {
     "id": "madam-cooper-s-country-cabaret-20270106",
     "title": "Madam Cooper's Country Cabaret",
     "date": "2027-01-06",
@@ -2886,6 +2903,68 @@
     "source": "Helium Comedy Portland",
     "source_url": "https://portland.heliumcomedy.com/",
     "description": "Francisco Ramos has crafted a fan base by leaning into his warm & energetic style of comedy. He's emerging as one of the up and coming comics of his generation. He can be seen in the recurring character of Felix in the outstanding new show on Netflix - GENTEFI"
+  },
+  {
+    "id": "untapped-trivia-at-bye-and-bye-20270107",
+    "title": "Untapped Trivia at Bye and Bye",
+    "date": "2027-01-07",
+    "time": "3:00 AM",
+    "venue": "The Bye and Bye",
+    "category": "Social",
+    "categories": [
+      "Social"
+    ],
+    "adult": false,
+    "tags": [
+      "Social"
+    ],
+    "event_url": "https://www.funpdx.com/e/untapped-trivia-at-bye-and-bye-2027-01-06/",
+    "ticket_url": "",
+    "source": "FunPDX Meet People",
+    "source_url": "https://www.funpdx.com/meet-people-portland",
+    "description": "Free trivia every Wednesday at the Bye and Bye, the longtime Alberta Street vegan bar. Voted one of Portland's best trivia nights.",
+    "endDate": "2027-01-07"
+  },
+  {
+    "id": "untapped-trivia-at-von-ebert-mississippi-20270107",
+    "title": "Untapped Trivia at Von Ebert Mississippi",
+    "date": "2027-01-07",
+    "time": "3:00 AM",
+    "venue": "Von Ebert Brewing â Mississippi",
+    "category": "Social",
+    "categories": [
+      "Social"
+    ],
+    "adult": false,
+    "tags": [
+      "Social"
+    ],
+    "event_url": "https://www.funpdx.com/e/untapped-trivia-at-von-ebert-mississippi-von-ebert-brewing-mississippi-2027-01-06/",
+    "ticket_url": "",
+    "source": "FunPDX Meet People",
+    "source_url": "https://www.funpdx.com/meet-people-portland",
+    "description": "Free weekly trivia at Von Ebert Brewing's N. Mississippi Ave. taproom.",
+    "endDate": "2027-01-07"
+  },
+  {
+    "id": "thursday-mix-mingle-birdie-time-pub-20270107",
+    "title": "Thursday Mix & Mingle @ Birdie Time Pub",
+    "date": "2027-01-07",
+    "time": "6:00 PM",
+    "venue": "Birdie Time Pub",
+    "category": "Other",
+    "categories": [
+      "Other"
+    ],
+    "adult": false,
+    "tags": [
+      "Other"
+    ],
+    "event_url": "https://www.meetup.com/mixandminglepdx/events/317584868/",
+    "ticket_url": "",
+    "source": "Meetup Portland Singles",
+    "source_url": "https://www.meetup.com/find/?keywords=singles&location=us--or--portland",
+    "description": "**Follow us on IG @mixandminglepdx for event updates and stories!** **\\* Sponsorship requests: mixandminglegroup@gmail.com \\*** Find friends to build your"
   },
   {
     "id": "singles-human-bingo-35-20270107",
@@ -3113,13 +3192,13 @@
     "venue": "Portland",
     "category": "Social",
     "categories": [
-      "Social",
-      "Art"
+      "Art",
+      "Social"
     ],
     "adult": false,
     "tags": [
-      "Social",
-      "Art"
+      "Art",
+      "Social"
     ],
     "event_url": "https://www.meetup.com/rosetown-ramblers-lgbtq-square-dance-club/events/317878893/",
     "ticket_url": "",
@@ -4697,6 +4776,56 @@
     "source": "Helium Comedy Portland",
     "source_url": "https://portland.heliumcomedy.com/",
     "description": "Straight from RuPaul’s Drag Race UK , Baga Chipz is bringing her unmistakable British humour, outrageous personality, and unapologetic attitude to stages across the USA! Best known for her iconic run on Drag Race and her international appearances, Baga has bec"
+  },
+  {
+    "id": "sapphic-singles-monochrome-party-21-20270128",
+    "title": "Sapphic Singles Monochrome Party (21+)",
+    "date": "2027-01-28",
+    "time": "7:00 PM",
+    "venue": "Bar Scorpio",
+    "category": "Singles",
+    "categories": [
+      "Singles",
+      "Social",
+      "Art"
+    ],
+    "adult": false,
+    "tags": [
+      "Singles",
+      "Art",
+      "Social"
+    ],
+    "event_url": "https://www.meetup.com/thursday-portland/events/317953154/",
+    "ticket_url": "",
+    "source": "Meetup Portland Singles",
+    "source_url": "https://www.meetup.com/find/?keywords=singles&location=us--or--portland",
+    "description": "**This is not a free event. *[Grab your tickets here!](https://thecupidsociety.com/events)*** Join us in kicking off our first-ever sapphic event at Bar S"
+  },
+  {
+    "id": "sapphic-singles-monochrome-party-21-20270129",
+    "title": "Sapphic Singles Monochrome Party (21+)",
+    "date": "2027-01-29",
+    "time": "3:00 AM",
+    "venue": "Bar Scorpio",
+    "category": "Singles",
+    "categories": [
+      "Singles",
+      "Social",
+      "Art",
+      "Sports"
+    ],
+    "adult": false,
+    "tags": [
+      "Singles",
+      "Art",
+      "Sports",
+      "Social"
+    ],
+    "event_url": "https://www.meetup.com/thursday-portland/events/317953154/",
+    "ticket_url": "",
+    "source": "Meetup Portland Singles",
+    "source_url": "https://www.meetup.com/find/?keywords=singles&location=us--or--portland",
+    "description": "**This is not a free event. *[Grab your tickets here!](https://thecupidsociety.com/events)*** Join us in kicking off our first-ever sapphic event at Bar Scorpio on **Thursday, Jan 28** 👩‍❤️‍💋‍👩✨ This will be a monochrome event soooo... pick your favorite color"
   },
   {
     "id": "special-event-ify-and-erika-solve-every-problem-20270129",

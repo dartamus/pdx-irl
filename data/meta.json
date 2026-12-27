@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-26T18:09:14.584446+00:00",
-  "eventCount": 404,
-  "rawFound": 317,
+  "updatedAt": "2026-12-27T18:30:00.745058+00:00",
+  "eventCount": 416,
+  "rawFound": 102,
   "duplicatesWithinFresh": 1,
   "sources": [
     {
@@ -24,7 +24,7 @@
     },
     {
       "source": "Portland Events",
-      "found": 31,
+      "found": 30,
       "ok": true,
       "candidatePages": 14,
       "pagesChecked": 14,
@@ -39,16 +39,15 @@
       "pagesChecked": 5,
       "rejectedNoDirectLink": 1,
       "errors": [
-        "404 Client Error: Not Found for url: https://www.portland5.com/arlene-schnitzer-concert-hall/events/moth-mains",
-        "HTTPSConnectionPool(host='www.mcmenamins.com', port=443): Read timed out. (read timeout=12)"
+        "404 Client Error: Not Found for url: https://www.portland5.com/arlene-schnitzer-concert-hall/events/moth-mains"
       ]
     },
     {
       "source": "Shuffle Dating Portland",
       "found": 0,
       "ok": true,
-      "candidatePages": 7,
-      "pagesChecked": 7,
+      "candidatePages": 8,
+      "pagesChecked": 8,
       "rejectedNoDirectLink": 0,
       "errors": []
     },
@@ -147,12 +146,9 @@
     },
     {
       "source": "Helium Comedy Portland",
-      "found": 214,
-      "ok": true,
-      "candidatePages": 9,
-      "pagesChecked": 9,
-      "rejectedNoDirectLink": 0,
-      "errors": []
+      "found": 0,
+      "ok": false,
+      "error": "500 Server Error: Internal Server Error for url: https://portland.heliumcomedy.com/"
     },
     {
       "source": "Portland Art Museum",
@@ -164,8 +160,8 @@
       "source": "Portland5 Events",
       "found": 0,
       "ok": true,
-      "candidatePages": 13,
-      "pagesChecked": 13,
+      "candidatePages": 12,
+      "pagesChecked": 12,
       "rejectedNoDirectLink": 0,
       "errors": [
         "403 Client Error: Forbidden for url: https://portland5.evenue.net/events/BRAD",

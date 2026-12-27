@@ -1,56 +1,5 @@
 [
   {
-    "id": "thursday-night-ride-20261225",
-    "title": "Thursday Night Ride",
-    "date": "2026-12-25",
-    "time": "3:00 AM",
-    "venue": "Salmon Street Springs",
-    "category": "Social",
-    "categories": [
-      "Art",
-      "Outdoors",
-      "Social",
-      "Sports",
-      "Weird"
-    ],
-    "adult": false,
-    "tags": [
-      "Art",
-      "Outdoors",
-      "Social",
-      "Sports",
-      "Weird"
-    ],
-    "event_url": "https://www.funpdx.com/e/thursday-night-ride-salmon-street-springs-2026-12-24/",
-    "ticket_url": "https://shift2bikes.org/calendar/event-25077",
-    "source": "FunPDX Meet People",
-    "source_url": "https://www.funpdx.com/meet-people-portland",
-    "description": "Thursday Night Ride is Portlandâs longest-running weekly social ride, rolling out from Salmon Street Springs every Thursday night since 2015! Routes and ride leaders change weekly, but expect an energetic, party-paced social ride with warmth and weirdness fr"
-  },
-  {
-    "id": "portland-speed-dating-24-32-age-group-20261225",
-    "title": "Portland Speed Dating (24-32 age group)",
-    "date": "2026-12-25",
-    "time": "See event",
-    "venue": "Portland Online Events",
-    "category": "Singles",
-    "categories": [
-      "Singles",
-      "Social"
-    ],
-    "adult": false,
-    "tags": [
-      "Singles",
-      "Social"
-    ],
-    "event_url": "https://www.eventbrite.com/e/portland-speed-dating-24-32-age-group-tickets-1977474809387",
-    "ticket_url": "",
-    "source": "Eventbrite Portland Singles",
-    "source_url": "https://www.eventbrite.com/d/or--portland/singles-events/",
-    "description": "Meet someone special and have fun connecting with new people!",
-    "endDate": "2026-12-25"
-  },
-  {
     "id": "comedy-night-hosted-by-brandon-lyons-20261226",
     "title": "Comedy Night Hosted by Brandon Lyons",
     "date": "2026-12-26",
@@ -1791,11 +1740,11 @@
     "description": "Concert: Oregon Symphony: New Year's Eve with Beethoven's Ninth at Arlene Schnitzer Concert Hall in Portland, OR on Thu, December 31, 2026 at 7:30 PM."
   },
   {
-    "id": "jenny-don-t-and-the-spurs-20261231",
-    "title": "Jenny Don't and the Spurs",
+    "id": "blade-rave-a-vampire-themed-rave-20261231",
+    "title": "Blade Rave - A Vampire Themed Rave",
     "date": "2026-12-31",
     "time": "8:00 PM",
-    "venue": "Aladdin Theater",
+    "venue": "Hawthorne Theatre",
     "category": "Music",
     "categories": [
       "Music",
@@ -1807,10 +1756,72 @@
       "Art"
     ],
     "event_url": "",
+    "ticket_url": "https://portlandevents.org/tickets/blade-rave-a-vampire-themed-rave-portland-hawthorne-theatre-thursday-december-31-2026-8-00-pm/",
+    "source": "Portland Events",
+    "source_url": "https://portlandevents.org/calendar/",
+    "description": "Concert: Blade Rave - A Vampire Themed Rave at Hawthorne Theatre in Portland, OR on Thu, December 31, 2026 at 8:00 PM."
+  },
+  {
+    "id": "flashback-new-years-eve-20261231",
+    "title": "Flashback New Years Eve",
+    "date": "2026-12-31",
+    "time": "8:00 PM",
+    "venue": "McMenamins White Eagle Saloon",
+    "category": "Music",
+    "categories": [
+      "Music"
+    ],
+    "adult": false,
+    "tags": [
+      "Music"
+    ],
+    "event_url": "",
+    "ticket_url": "https://portlandevents.org/tickets/flashback-new-years-eve-portland-mcmenamins-white-eagle-saloon-thursday-december-31-2026-8-00-pm/",
+    "source": "Portland Events",
+    "source_url": "https://portlandevents.org/calendar/",
+    "description": "Concert: Flashback New Years Eve at McMenamins White Eagle Saloon in Portland, OR on Thu, December 31, 2026 at 8:00 PM."
+  },
+  {
+    "id": "jenny-don-t-and-the-spurs-20261231",
+    "title": "Jenny Don't and the Spurs",
+    "date": "2026-12-31",
+    "time": "8:00 PM",
+    "venue": "Aladdin Theater",
+    "category": "Music",
+    "categories": [
+      "Art",
+      "Music"
+    ],
+    "adult": false,
+    "tags": [
+      "Art",
+      "Music"
+    ],
+    "event_url": "",
     "ticket_url": "https://portlandevents.org/tickets/jenny-dont-and-the-spurs-portland-aladdin-theater-thursday-december-31-2026-8-00-pm/",
     "source": "Portland Events",
     "source_url": "https://portlandevents.org/calendar/",
     "description": "Concert: Jenny Don't and the Spurs at Aladdin Theater in Portland, OR on Thu, December 31, 2026 at 8:00 PM."
+  },
+  {
+    "id": "new-year-new-diva-20261231",
+    "title": "New Year, New Diva",
+    "date": "2026-12-31",
+    "time": "8:00 PM",
+    "venue": "Holocene",
+    "category": "Music",
+    "categories": [
+      "Music"
+    ],
+    "adult": false,
+    "tags": [
+      "Music"
+    ],
+    "event_url": "",
+    "ticket_url": "https://portlandevents.org/tickets/new-year-new-diva-portland-holocene-thursday-december-31-2026-8-00-pm/",
+    "source": "Portland Events",
+    "source_url": "https://portlandevents.org/calendar/",
+    "description": "Concert: New Year, New Diva at Holocene in Portland, OR on Thu, December 31, 2026 at 8:00 PM."
   },
   {
     "id": "singles-nye-party-21-20261231",
@@ -1901,6 +1912,26 @@
     "description": "Concert: The Macks - Band at Mississippi Studios in Portland, OR on Thu, December 31, 2026 at 8:00 PM."
   },
   {
+    "id": "2000s-new-years-eve-y2k-ball-20261231",
+    "title": "2000s New Years Eve Y2K Ball",
+    "date": "2026-12-31",
+    "time": "9:00 PM",
+    "venue": "McMenamins Crystal Ballroom",
+    "category": "Music",
+    "categories": [
+      "Music"
+    ],
+    "adult": false,
+    "tags": [
+      "Music"
+    ],
+    "event_url": "",
+    "ticket_url": "https://portlandevents.org/tickets/2000s-new-years-eve-y2k-ball-portland-mcmenamins-crystal-ballroom-thursday-december-31-2026-9-00-pm/",
+    "source": "Portland Events",
+    "source_url": "https://portlandevents.org/calendar/",
+    "description": "Concert: 2000s New Years Eve Y2K Ball at McMenamins Crystal Ballroom in Portland, OR on Thu, December 31, 2026 at 9:00 PM."
+  },
+  {
     "id": "2000s-new-year-8217-s-eve-y2k-ball-20261231",
     "title": "2000s New Year’s Eve Y2K Ball",
     "date": "2026-12-31",
@@ -1923,6 +1954,130 @@
     "source": "Crystal Ballroom",
     "source_url": "https://www.crystalballroompdx.com/",
     "description": "Dance Flashback presents the 2000s Y2k Ball, this New Years Eve at the Crystal Ballroom! Come ring in 2027 with a two floor, massive dance party. Midnight countdown, champagne, drink…"
+  },
+  {
+    "id": "clozee-20261231",
+    "title": "CloZee",
+    "date": "2026-12-31",
+    "time": "9:00 PM",
+    "venue": "Realm - OR",
+    "category": "Music",
+    "categories": [
+      "Music"
+    ],
+    "adult": false,
+    "tags": [
+      "Music"
+    ],
+    "event_url": "",
+    "ticket_url": "https://portlandevents.org/tickets/clozee-portland-realm-or-thursday-december-31-2026-9-00-pm/",
+    "source": "Portland Events",
+    "source_url": "https://portlandevents.org/calendar/",
+    "description": "Concert: CloZee at Realm - OR in Portland, OR on Thu, December 31, 2026 at 9:00 PM."
+  },
+  {
+    "id": "glitterfox-20261231",
+    "title": "Glitterfox",
+    "date": "2026-12-31",
+    "time": "9:00 PM",
+    "venue": "Alberta Rose Theatre",
+    "category": "Music",
+    "categories": [
+      "Music",
+      "Art"
+    ],
+    "adult": false,
+    "tags": [
+      "Music",
+      "Art"
+    ],
+    "event_url": "",
+    "ticket_url": "https://portlandevents.org/tickets/glitterfox-portland-alberta-rose-theatre-thursday-december-31-2026-9-00-pm/",
+    "source": "Portland Events",
+    "source_url": "https://portlandevents.org/calendar/",
+    "description": "Concert: Glitterfox at Alberta Rose Theatre in Portland, OR on Thu, December 31, 2026 at 9:00 PM."
+  },
+  {
+    "id": "jerry-joseph-20261231",
+    "title": "Jerry Joseph",
+    "date": "2026-12-31",
+    "time": "9:00 PM",
+    "venue": "Dante's Caffe Italiano",
+    "category": "Music",
+    "categories": [
+      "Music"
+    ],
+    "adult": false,
+    "tags": [
+      "Music"
+    ],
+    "event_url": "",
+    "ticket_url": "https://portlandevents.org/tickets/jerry-joseph-portland-dantes-caffe-italiano-thursday-december-31-2026-9-00-pm/",
+    "source": "Portland Events",
+    "source_url": "https://portlandevents.org/calendar/",
+    "description": "Concert: Jerry Joseph at Dante's Caffe Italiano in Portland, OR on Thu, December 31, 2026 at 9:00 PM."
+  },
+  {
+    "id": "new-year-s-eve-dj-anjali-and-the-incredible-kid-20261231",
+    "title": "New Year's Eve: DJ Anjali and The Incredible Kid",
+    "date": "2026-12-31",
+    "time": "9:00 PM",
+    "venue": "Polaris Hall",
+    "category": "Music",
+    "categories": [
+      "Music"
+    ],
+    "adult": false,
+    "tags": [
+      "Music"
+    ],
+    "event_url": "",
+    "ticket_url": "https://portlandevents.org/tickets/new-years-eve-dj-anjali-and-the-incredible-kid-portland-polaris-hall-thursday-december-31-2026-9-00-pm/",
+    "source": "Portland Events",
+    "source_url": "https://portlandevents.org/calendar/",
+    "description": "Concert: New Year's Eve: DJ Anjali and The Incredible Kid at Polaris Hall in Portland, OR on Thu, December 31, 2026 at 9:00 PM."
+  },
+  {
+    "id": "nonbinary-girlfriend-band-20261231",
+    "title": "Nonbinary Girlfriend - Band",
+    "date": "2026-12-31",
+    "time": "9:00 PM",
+    "venue": "Show Bar At Revolution Hall - Portland",
+    "category": "Music",
+    "categories": [
+      "Music"
+    ],
+    "adult": false,
+    "tags": [
+      "Music"
+    ],
+    "event_url": "",
+    "ticket_url": "https://portlandevents.org/tickets/nonbinary-girlfriend-band-portland-show-bar-at-revolution-hall-portland-thursday-december-31-2026-9-00-pm/",
+    "source": "Portland Events",
+    "source_url": "https://portlandevents.org/calendar/",
+    "description": "Concert: Nonbinary Girlfriend - Band at Show Bar At Revolution Hall - Portland in Portland, OR on Thu, December 31, 2026 at 9:00 PM."
+  },
+  {
+    "id": "the-bridge-city-sinners-20261231",
+    "title": "The Bridge City Sinners",
+    "date": "2026-12-31",
+    "time": "9:00 PM",
+    "venue": "Roseland Theater",
+    "category": "Music",
+    "categories": [
+      "Music",
+      "Art"
+    ],
+    "adult": false,
+    "tags": [
+      "Music",
+      "Art"
+    ],
+    "event_url": "",
+    "ticket_url": "https://portlandevents.org/tickets/the-bridge-city-sinners-portland-roseland-theater-thursday-december-31-2026-9-00-pm/",
+    "source": "Portland Events",
+    "source_url": "https://portlandevents.org/calendar/",
+    "description": "Concert: The Bridge City Sinners at Roseland Theater in Portland, OR on Thu, December 31, 2026 at 9:00 PM."
   },
   {
     "id": "3rd-annual-nye-glam-slam-with-the-people-s-courts-20261231",
@@ -2947,6 +3102,30 @@
     "endDate": "2027-01-07"
   },
   {
+    "id": "madam-cooper-s-country-cabaret-20270107",
+    "title": "Madam Cooper's Country Cabaret",
+    "date": "2027-01-07",
+    "time": "4:00 AM",
+    "venue": "Showdown Saloon",
+    "category": "Music",
+    "categories": [
+      "Music",
+      "Art",
+      "Nightlife"
+    ],
+    "adult": false,
+    "tags": [
+      "Music",
+      "Art",
+      "Nightlife"
+    ],
+    "event_url": "https://www.funpdx.com/e/madam-coopers-country-cabaret-showdown-saloon-2027-01-06/",
+    "ticket_url": "https://www.ticketweb.com/event/madam-coopers-country-cabaret-showdown-saloon-tickets/14390884",
+    "source": "FunPDX Meet People",
+    "source_url": "https://www.funpdx.com/meet-people-portland",
+    "description": "Madam Cooper's Country Cabaret performs at Showdown Saloon on SE Powell Boulevard. Ticket listings give an 8 p.m. start."
+  },
+  {
     "id": "thursday-mix-mingle-birdie-time-pub-20270107",
     "title": "Thursday Mix & Mingle @ Birdie Time Pub",
     "date": "2027-01-07",
@@ -3033,6 +3212,28 @@
     "description": "**Follow us on IG @mixandminglepdx for event updates and stories!** **\\* Sponsorship requests: mixandminglegroup@gmail.com \\*** Find friends to build your next social circle Find your next business contact Find a fun experience to fill your evening Everyone is"
   },
   {
+    "id": "line-dancing-lessons-with-kat-20270108",
+    "title": "Line Dancing Lessons with Kat",
+    "date": "2027-01-08",
+    "time": "3:00 AM",
+    "venue": "Showdown Saloon",
+    "category": "Social",
+    "categories": [
+      "Social",
+      "Art"
+    ],
+    "adult": false,
+    "tags": [
+      "Social",
+      "Art"
+    ],
+    "event_url": "https://www.funpdx.com/e/line-dancing-lessons-with-kat-showdown-saloon-2027-01-07/",
+    "ticket_url": "https://www.ticketweb.com/event/line-dancing-lessons-with-kat-showdown-saloon-tickets/15101983",
+    "source": "FunPDX Meet People",
+    "source_url": "https://www.funpdx.com/meet-people-portland",
+    "description": "Learn to line dance with Kat at The Showdown! Lessons start at 7PM then we roll right into social dancing! Beginner friendly No Partner Needed Let's dance it out!"
+  },
+  {
     "id": "singles-human-bingo-35-20270108",
     "title": "Singles Human Bingo (35+)",
     "date": "2027-01-08",
@@ -3099,6 +3300,29 @@
     "source": "Crystal Ballroom",
     "source_url": "https://www.crystalballroompdx.com/",
     "description": "Six McMenamins bands battle it out to see which one will take home the gold and which location will earn bragging rights. Your vote counts, so don’t miss out on…"
+  },
+  {
+    "id": "free-trivia-fridays-at-wonderwood-springs-20270109",
+    "title": "Free Trivia Fridays at Wonderwood Springs",
+    "date": "2027-01-09",
+    "time": "2:00 AM",
+    "venue": "Wonderwood Springs",
+    "category": "Social",
+    "categories": [
+      "Social",
+      "Art"
+    ],
+    "adult": false,
+    "tags": [
+      "Social",
+      "Art"
+    ],
+    "event_url": "https://www.funpdx.com/e/free-trivia-fridays-at-wonderwood-springs-2027-01-08/",
+    "ticket_url": "",
+    "source": "FunPDX Meet People",
+    "source_url": "https://www.funpdx.com/meet-people-portland",
+    "description": "Old-school pen-and-paper trivia every Friday at Wonderwood Springs, the fantasy-themed cartoon tavern in St. Johns. Four rounds, prizes for the top 3 teams, always free.",
+    "endDate": "2027-01-09"
   },
   {
     "id": "special-event-beth-stelling-20270109",
@@ -3183,6 +3407,26 @@
     "source": "Helium Comedy Portland",
     "source_url": "https://portland.heliumcomedy.com/",
     "description": "Martin Urbano is a Mexican-American writer and stand-up comedian. He has written for THE TONIGHT SHOW WITH JIMMY FALLON, DANNY BROWN’S HOUSE (Viceland), and the NATIONAL LAMPOON COMEDY HOUR. His stand-up special, The Apology Comeback Tour—filmed in Austin, Tex"
+  },
+  {
+    "id": "coffee-chat-20270109",
+    "title": "Coffee Chat",
+    "date": "2027-01-09",
+    "time": "6:30 PM",
+    "venue": "Portland",
+    "category": "Other",
+    "categories": [
+      "Other"
+    ],
+    "adult": false,
+    "tags": [
+      "Other"
+    ],
+    "event_url": "https://www.meetup.com/pdx-poly-community/events/317827872/",
+    "ticket_url": "",
+    "source": "Meetup Portland Singles",
+    "source_url": "https://www.meetup.com/find/?keywords=singles&location=us--or--portland",
+    "description": ""
   },
   {
     "id": "black-white-ball-with-stephen-cole-caller-20270109",
@@ -4785,14 +5029,14 @@
     "venue": "Bar Scorpio",
     "category": "Singles",
     "categories": [
+      "Art",
       "Singles",
-      "Social",
-      "Art"
+      "Social"
     ],
     "adult": false,
     "tags": [
-      "Singles",
       "Art",
+      "Singles",
       "Social"
     ],
     "event_url": "https://www.meetup.com/thursday-portland/events/317953154/",
@@ -4809,17 +5053,17 @@
     "venue": "Bar Scorpio",
     "category": "Singles",
     "categories": [
+      "Art",
       "Singles",
       "Social",
-      "Art",
       "Sports"
     ],
     "adult": false,
     "tags": [
-      "Singles",
       "Art",
-      "Sports",
-      "Social"
+      "Singles",
+      "Social",
+      "Sports"
     ],
     "event_url": "https://www.meetup.com/thursday-portland/events/317953154/",
     "ticket_url": "",

@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-27T18:30:00.745058+00:00",
-  "eventCount": 416,
-  "rawFound": 102,
+  "updatedAt": "2026-12-28T23:24:42.800094+00:00",
+  "eventCount": 410,
+  "rawFound": 310,
   "duplicatesWithinFresh": 1,
   "sources": [
     {
@@ -24,7 +24,7 @@
     },
     {
       "source": "Portland Events",
-      "found": 30,
+      "found": 28,
       "ok": true,
       "candidatePages": 14,
       "pagesChecked": 14,
@@ -46,8 +46,8 @@
       "source": "Shuffle Dating Portland",
       "found": 0,
       "ok": true,
-      "candidatePages": 8,
-      "pagesChecked": 8,
+      "candidatePages": 7,
+      "pagesChecked": 7,
       "rejectedNoDirectLink": 0,
       "errors": []
     },
@@ -146,9 +146,12 @@
     },
     {
       "source": "Helium Comedy Portland",
-      "found": 0,
-      "ok": false,
-      "error": "500 Server Error: Internal Server Error for url: https://portland.heliumcomedy.com/"
+      "found": 210,
+      "ok": true,
+      "candidatePages": 10,
+      "pagesChecked": 10,
+      "rejectedNoDirectLink": 0,
+      "errors": []
     },
     {
       "source": "Portland Art Museum",

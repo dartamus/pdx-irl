@@ -1,295 +1,5 @@
 [
   {
-    "id": "sinferno-cabaret-20261227",
-    "title": "Sinferno Cabaret",
-    "date": "2026-12-27",
-    "time": "10:00 PM",
-    "venue": "Dante's Caffe Italiano",
-    "category": "Nightlife",
-    "categories": [
-      "Nightlife"
-    ],
-    "adult": false,
-    "tags": [
-      "Nightlife"
-    ],
-    "event_url": "",
-    "ticket_url": "https://portlandevents.org/tickets/sinferno-cabaret-portland-dantes-caffe-italiano-sunday-december-27-2026-10-00-pm/",
-    "source": "Portland Events",
-    "source_url": "https://portlandevents.org/calendar/",
-    "description": "Live event: Sinferno Cabaret at Dante's Caffe Italiano in Portland, OR on Sun, December 27, 2026 at 10:00 PM."
-  },
-  {
-    "id": "amble-ramble-two-lungs-one-park-20261227",
-    "title": "Amble & Ramble: Two Lungs, One Park",
-    "date": "2026-12-27",
-    "time": "11:00 PM",
-    "venue": "Laurelhurst Park Comfort Station",
-    "category": "Social",
-    "categories": [
-      "Outdoors",
-      "Social"
-    ],
-    "adult": false,
-    "tags": [
-      "Outdoors",
-      "Social"
-    ],
-    "event_url": "https://www.meetup.com/portland-amble-ramble/events/317870393/",
-    "ticket_url": "",
-    "source": "Meetup Portland Singles",
-    "source_url": "https://www.meetup.com/find/?keywords=singles&location=us--or--portland",
-    "description": "Here we go, ready for a redo! I was so looking forward to what was going to be one of our largest events ever (270 RSVPs!) on 12/13 when my left lung decided to collapse and I spent the day in the ER. Thankfully I’m good as new and ready to lead us in our seco"
-  },
-  {
-    "id": "helium-presents-stand-up-confidential-20261227",
-    "title": "Helium Presents: Stand-Up Confidential",
-    "date": "2026-12-27",
-    "time": "3:00 AM",
-    "venue": "Helium Comedy Club",
-    "category": "Music",
-    "categories": [
-      "Art",
-      "Comedy",
-      "Food + Drink",
-      "Music",
-      "Nightlife",
-      "Sports"
-    ],
-    "adult": false,
-    "tags": [
-      "Art",
-      "Comedy",
-      "Food + Drink",
-      "Music",
-      "Nightlife",
-      "Sports"
-    ],
-    "event_url": "https://portland.heliumcomedy.com/shows/395321",
-    "ticket_url": "",
-    "source": "Helium Comedy Portland",
-    "source_url": "https://portland.heliumcomedy.com/",
-    "description": "Top comics. Top secret. This one's for the real comedy superfans. We've handpicked some of our favorite stand-up comics from around the country to perform secret, one-off shows right here at Helium. Who do we have lined up? We're not saying and you won't find "
-  },
-  {
-    "id": "the-neon-room-at-helium-kelly-ryan-20261227",
-    "title": "The Neon Room at Helium: Kelly Ryan",
-    "date": "2026-12-27",
-    "time": "3:30 AM",
-    "venue": "Helium Comedy Club",
-    "category": "Comedy",
-    "categories": [
-      "Comedy",
-      "Food + Drink",
-      "Nightlife"
-    ],
-    "adult": false,
-    "tags": [
-      "Comedy",
-      "Food + Drink",
-      "Nightlife"
-    ],
-    "event_url": "https://portland.heliumcomedy.com/shows/395174",
-    "ticket_url": "",
-    "source": "Helium Comedy Portland",
-    "source_url": "https://portland.heliumcomedy.com/",
-    "description": "With a home base at the legendary Hollywood Improv and a coveted spot as a Paid Regular at The Comedy Store, Kelly has cemented her status as one of the best acts in the industry. This past year, Kelly featured for Anthony Jeselnik all over the globe, from Eur"
-  },
-  {
-    "id": "portland-winterhawks-vs-tri-city-americans-20261227",
-    "title": "Portland Winterhawks vs. Tri-City Americans",
-    "date": "2026-12-27",
-    "time": "4:00 PM",
-    "venue": "Portland Veterans Memorial Coliseum",
-    "category": "Sports",
-    "categories": [
-      "Sports"
-    ],
-    "adult": false,
-    "tags": [
-      "Sports"
-    ],
-    "event_url": "",
-    "ticket_url": "https://portlandevents.org/tickets/portland-winterhawks-vs-tri-city-americans-portland-sunday-december-27-2026-400-pm/",
-    "source": "Portland Events",
-    "source_url": "https://portlandevents.org/calendar/",
-    "description": "Sports event: Portland Winterhawks vs. Tri-City Americans at Portland Veterans Memorial Coliseum in Portland, OR on Sun, December 27, 2026 at 4:00 PM."
-  },
-  {
-    "id": "can-can-s-twas-the-night-before-nutcracker-20261227",
-    "title": "Can Can's Twas The Night Before Nutcracker",
-    "date": "2026-12-27",
-    "time": "6:30 PM",
-    "venue": "Paris Theatre - Portland",
-    "category": "Art",
-    "categories": [
-      "Art"
-    ],
-    "adult": false,
-    "tags": [
-      "Art"
-    ],
-    "event_url": "https://portlandevents.org/shows/can-cans-twas-the-night-before-nutcracker/",
-    "ticket_url": "https://portlandevents.org/tickets/can-cans-twas-the-night-before-nutcracker-portland-sunday-december-27-2026-630-pm/",
-    "source": "Portland Events",
-    "source_url": "https://portlandevents.org/calendar/",
-    "description": "Show: Can Can's Twas The Night Before Nutcracker at Paris Theatre - Portland in Portland, OR on Sun, December 27, 2026 at 6:30 PM."
-  },
-  {
-    "id": "the-rocky-horror-picture-show-with-thom-hilton-20261227",
-    "title": "The Rocky Horror Picture Show with Thom Hilton",
-    "date": "2026-12-27",
-    "time": "7:00 AM",
-    "venue": "Clinton Street Theater",
-    "category": "Music",
-    "categories": [
-      "Art",
-      "Music"
-    ],
-    "adult": false,
-    "tags": [
-      "Art",
-      "Music"
-    ],
-    "event_url": "https://www.funpdx.com/e/the-rocky-horror-picture-show-with-thom-hilton-clinton-street-theater-2026-12-26/",
-    "ticket_url": "https://cstpdx.com/event/the-rocky-horror-picture-show-with-thom-hilton-23/",
-    "source": "FunPDX Meet People",
-    "source_url": "https://www.funpdx.com/meet-people-portland",
-    "description": "@ Come watch our intimate, scaled-back screening of the ultimate cult movie that has played weekly at the Clinton Street Theater since 1978. If youâve ever wanted to attend, but didnât know if youâd enjoy your first time, our special host for this evenin",
-    "endDate": "2026-12-27"
-  },
-  {
-    "id": "smash-disco-glam-metal-punk-hiphop-20261227",
-    "title": "SMASH disco~glam~metal~punk-hiphop",
-    "date": "2026-12-27",
-    "time": "7:30 AM",
-    "venue": "Dante's",
-    "category": "Other",
-    "categories": [
-      "Other"
-    ],
-    "adult": false,
-    "tags": [
-      "Other"
-    ],
-    "event_url": "https://www.funpdx.com/e/smash-disco-glam-metal-punk-hiphop-dantes-2026-12-26/",
-    "ticket_url": "https://www.ticketweb.com/event/smash-discoglammetalpunk-hiphop-dantes-tickets/14053144",
-    "source": "FunPDX Meet People",
-    "source_url": "https://www.funpdx.com/meet-people-portland",
-    "description": ""
-  },
-  {
-    "id": "kelly-ryan-20261227",
-    "title": "Kelly Ryan",
-    "date": "2026-12-27",
-    "time": "7:30 PM",
-    "venue": "Neon Room at Helium Comedy Club - Portland",
-    "category": "Comedy",
-    "categories": [
-      "Comedy",
-      "Nightlife"
-    ],
-    "adult": false,
-    "tags": [
-      "Comedy",
-      "Nightlife"
-    ],
-    "event_url": "",
-    "ticket_url": "https://portlandevents.org/tickets/kelly-ryan-portland-neon-room-at-helium-comedy-club-portland-sunday-december-27-2026-7-30-pm/",
-    "source": "Portland Events",
-    "source_url": "https://portlandevents.org/calendar/",
-    "description": "Comedy show: Kelly Ryan at Neon Room at Helium Comedy Club - Portland in Portland, OR on Sun, December 27, 2026 at 7:30 PM."
-  },
-  {
-    "id": "baz-moto-20261227",
-    "title": "Baz Moto",
-    "date": "2026-12-27",
-    "time": "8:00 PM",
-    "venue": "Dante's Caffe Italiano",
-    "category": "Music",
-    "categories": [
-      "Music"
-    ],
-    "adult": false,
-    "tags": [
-      "Music"
-    ],
-    "event_url": "",
-    "ticket_url": "https://portlandevents.org/tickets/baz-moto-portland-dantes-caffe-italiano-sunday-december-27-2026-8-00-pm/",
-    "source": "Portland Events",
-    "source_url": "https://portlandevents.org/calendar/",
-    "description": "Concert: Baz Moto at Dante's Caffe Italiano in Portland, OR on Sun, December 27, 2026 at 8:00 PM."
-  },
-  {
-    "id": "casual-eddie-20261227",
-    "title": "Casual Eddie",
-    "date": "2026-12-27",
-    "time": "8:00 PM",
-    "venue": "Showdown Saloon",
-    "category": "Music",
-    "categories": [
-      "Music"
-    ],
-    "adult": false,
-    "tags": [
-      "Music"
-    ],
-    "event_url": "",
-    "ticket_url": "https://portlandevents.org/tickets/casual-eddie-portland-showdown-saloon-sunday-december-27-2026-8-00-pm/",
-    "source": "Portland Events",
-    "source_url": "https://portlandevents.org/calendar/",
-    "description": "Concert: Casual Eddie at Showdown Saloon in Portland, OR on Sun, December 27, 2026 at 8:00 PM."
-  },
-  {
-    "id": "sunday-funday-drag-brunch-at-darcelle-xv-20261227",
-    "title": "Sunday Funday Drag Brunch at Darcelle XV",
-    "date": "2026-12-27",
-    "time": "8:30 PM",
-    "venue": "Darcelle XV & Co.",
-    "category": "Sports",
-    "categories": [
-      "Nightlife",
-      "Outdoors",
-      "Sports"
-    ],
-    "adult": false,
-    "tags": [
-      "Nightlife",
-      "Outdoors",
-      "Sports"
-    ],
-    "event_url": "https://www.funpdx.com/e/sunday-funday-drag-brunch-at-darcelle-xv-2026-12-27/",
-    "ticket_url": "",
-    "source": "FunPDX Meet People",
-    "source_url": "https://www.funpdx.com/meet-people-portland",
-    "description": "Weekly drag brunch at Darcelle XV & Co., Portland's legendary drag showplace downtown â big performances, bigger laughs. Doors 11:30am, show 12:30pm. 21+.",
-    "endDate": "2026-12-27"
-  },
-  {
-    "id": "church-of-hive-goth-industrial-darkwave-dance-party-20261227",
-    "title": "Church of Hive: Goth-Industrial Darkwave Dance Party",
-    "date": "2026-12-27",
-    "time": "9:00 PM",
-    "venue": "Star Theater Portland",
-    "category": "Music",
-    "categories": [
-      "Art",
-      "Music",
-      "Nightlife"
-    ],
-    "adult": false,
-    "tags": [
-      "Art",
-      "Music",
-      "Nightlife"
-    ],
-    "event_url": "",
-    "ticket_url": "https://portlandevents.org/tickets/church-of-hive-goth-industrial-darkwave-dance-party-portland-star-theater-portland-sunday-december-27-2026-9-00-pm/",
-    "source": "Portland Events",
-    "source_url": "https://portlandevents.org/calendar/",
-    "description": "Concert: Church of Hive: Goth-Industrial Darkwave Dance Party at Star Theater Portland in Portland, OR on Sun, December 27, 2026 at 9:00 PM."
-  },
-  {
     "id": "melange-a-queer-and-p-o-c-variety-show-20261228",
     "title": "Melange: A Queer and P.O.C. Variety Show",
     "date": "2026-12-28",
@@ -1720,13 +1430,13 @@
     "venue": "Ponderosa Lounge & Grill",
     "category": "Music",
     "categories": [
-      "Music",
-      "Art"
+      "Art",
+      "Music"
     ],
     "adult": false,
     "tags": [
-      "Music",
-      "Art"
+      "Art",
+      "Music"
     ],
     "event_url": "",
     "ticket_url": "https://portlandevents.org/tickets/new-years-eve-party-ft-hit-machine-portland-ponderosa-lounge-and-grill-thursday-december-31-2026-9-00-pm/",
@@ -2640,6 +2350,54 @@
     "endDate": "2027-01-04"
   },
   {
+    "id": "meetsies-singles-social-get-to-know-you-20270104",
+    "title": "Meetsies Singles Social:  Get to know you!",
+    "date": "2027-01-04",
+    "time": "6:00 PM",
+    "venue": "Rontoms",
+    "category": "Singles",
+    "categories": [
+      "Singles",
+      "Social"
+    ],
+    "adult": false,
+    "tags": [
+      "Social",
+      "Singles"
+    ],
+    "event_url": "https://www.meetup.com/meetsies-pdx/events/318006967/",
+    "ticket_url": "",
+    "source": "Meetup Portland Singles",
+    "source_url": "https://www.meetup.com/find/?keywords=singles&location=us--or--portland",
+    "description": "***This event is for Millennials & Gen X*** New year, new people. Let's see who else has decided that 2027 is the year they're going to get out more. Joi"
+  },
+  {
+    "id": "meetsies-singles-social-get-to-know-you-20270105",
+    "title": "Meetsies Singles Social:  Get to know you!",
+    "date": "2027-01-05",
+    "time": "2:00 AM",
+    "venue": "Rontoms",
+    "category": "Singles",
+    "categories": [
+      "Singles",
+      "Social",
+      "Food + Drink",
+      "Outdoors"
+    ],
+    "adult": false,
+    "tags": [
+      "Social",
+      "Singles",
+      "Food + Drink",
+      "Outdoors"
+    ],
+    "event_url": "https://www.meetup.com/meetsies-pdx/events/318006967/",
+    "ticket_url": "",
+    "source": "Meetup Portland Singles",
+    "source_url": "https://www.meetup.com/find/?keywords=singles&location=us--or--portland",
+    "description": "***This event is for Millennials & Gen X*** New year, new people. Let's see who else has decided that 2027 is the year they're going to get out more. Join us at Rontoms for drinks, conversation, and a chance to expand your social circle. Come alone or bring a "
+  },
+  {
     "id": "eastside-in-person-life-beyond-breakup-divorce-support-group-20270105",
     "title": "Eastside In-Person Life Beyond Breakup Divorce Support Group",
     "date": "2027-01-05",
@@ -2811,6 +2569,33 @@
     "endDate": "2027-01-06"
   },
   {
+    "id": "b-side-records-vintage-open-mic-all-ages-all-formats-20270107",
+    "title": "B-Side Records & Vintage Open Mic: All Ages, All Formats",
+    "date": "2027-01-07",
+    "time": "2:30 AM",
+    "venue": "B-Side Records & Vintage: Milwaukie",
+    "category": "Music",
+    "categories": [
+      "Music",
+      "Art",
+      "Comedy",
+      "Outdoors"
+    ],
+    "adult": false,
+    "tags": [
+      "Music",
+      "Art",
+      "Comedy",
+      "Outdoors"
+    ],
+    "event_url": "https://www.funpdx.com/e/b-side-records-and-vintage-open-mic-all-ages-all-2027-01-06/",
+    "ticket_url": "https://pdxparent.com/event-single/b-side-records-vintage-open-mic-all-ages-all-formats/2027-01-06/",
+    "source": "FunPDX Meet People",
+    "source_url": "https://www.funpdx.com/meet-people-portland",
+    "description": "Free! Weekly OPEN MIC for all ages and all formats. Youth musicians are encouraged to attend! Musicians, vocalists, comedians, poetry, spoken word, full bands, storytellers, and more! Join us for the B-Side Records & Vintage Open Mic at 6:30pm on Wednesdays ev",
+    "endDate": "2027-01-07"
+  },
+  {
     "id": "special-event-francisco-ramos-20270107",
     "title": "Special Event: Francisco Ramos",
     "date": "2027-01-07",
@@ -2923,6 +2708,27 @@
     "description": "**Follow us on IG @mixandminglepdx for event updates and stories!** **\\* Sponsorship requests: mixandminglegroup@gmail.com \\*** Find friends to build your"
   },
   {
+    "id": "postpartum-yoga-babies-welcome-20270107",
+    "title": "Postpartum Yoga (babies welcome)",
+    "date": "2027-01-07",
+    "time": "6:30 PM",
+    "venue": "Bhakti Yoga Movement Center",
+    "category": "Art",
+    "categories": [
+      "Art"
+    ],
+    "adult": false,
+    "tags": [
+      "Art"
+    ],
+    "event_url": "https://www.funpdx.com/e/postpartum-yoga-babies-welcome-bhakti-yoga-movement-center-2027-01-07/",
+    "ticket_url": "",
+    "source": "FunPDX Meet People",
+    "source_url": "https://www.funpdx.com/meet-people-portland",
+    "description": "This class is designed for folks who are at least 4 weeks postpartum and uses yoga and rehabilitative exercises to regain core strength, relieve pelvic floor imbalances, ease neck and back tension. Class starts with a check-in that fosters community and helps ",
+    "endDate": "2027-01-07"
+  },
+  {
     "id": "singles-human-bingo-35-20270107",
     "title": "Singles Human Bingo (35+)",
     "date": "2027-01-07",
@@ -2963,6 +2769,27 @@
     "source": "Meetup Portland Singles",
     "source_url": "https://www.meetup.com/find/?keywords=singles&location=us--or--portland",
     "description": ""
+  },
+  {
+    "id": "baby-only-open-gym-at-my-gym-children-s-fitness-center-20270108",
+    "title": "Baby Only Open Gym at My Gym Children's Fitness Center",
+    "date": "2027-01-08",
+    "time": "12:00 AM",
+    "venue": "My Gym SW Portland",
+    "category": "Other",
+    "categories": [
+      "Other"
+    ],
+    "adult": false,
+    "tags": [
+      "Other"
+    ],
+    "event_url": "https://www.funpdx.com/e/baby-only-open-gym-at-my-gym-childrens-fitness-center-my-gym-sw-portland-2027-01-07/",
+    "ticket_url": "https://pdxparent.com/event-single/baby-only-open-gym-at-my-gym-childrens-fitness-center-2/2027-01-07/",
+    "source": "FunPDX Meet People",
+    "source_url": "https://www.funpdx.com/meet-people-portland",
+    "description": "Looking for a fun and engaging way to bond with your baby while encouraging their physical and cognitive development? Come play at our Baby Only Open Gym held every Thursday 4-5 pm. Babies and their caregivers can explore our super clean and fun gym space duri",
+    "endDate": "2027-01-08"
   },
   {
     "id": "thursday-mix-mingle-birdie-time-pub-20270108",
@@ -3186,6 +3013,55 @@
     "description": "Martin Urbano is a Mexican-American writer and stand-up comedian. He has written for THE TONIGHT SHOW WITH JIMMY FALLON, DANNY BROWN’S HOUSE (Viceland), and the NATIONAL LAMPOON COMEDY HOUR. His stand-up special, The Apology Comeback Tour—filmed in Austin, Tex"
   },
   {
+    "id": "stripparaoke-at-devils-point-20270109",
+    "title": "Stripparaoke at Devils Point",
+    "date": "2027-01-09",
+    "time": "5:00 AM",
+    "venue": "Devils Point",
+    "category": "Music",
+    "categories": [
+      "Music",
+      "Art",
+      "Sports",
+      "Nightlife",
+      "Outdoors"
+    ],
+    "adult": false,
+    "tags": [
+      "Music",
+      "Art",
+      "Sports",
+      "Nightlife",
+      "Outdoors"
+    ],
+    "event_url": "https://www.funpdx.com/e/stripparaoke-at-devils-point-2027-01-08/",
+    "ticket_url": "",
+    "source": "FunPDX Meet People",
+    "source_url": "https://www.funpdx.com/meet-people-portland",
+    "description": "The only-in-Portland original: karaoke shared with the stage's dancers, running since 2005 at this Foster-Powell punk dive/strip club. $5 cover. 21+.",
+    "endDate": "2027-01-09"
+  },
+  {
+    "id": "southerly-ladies-20270109",
+    "title": "Southerly Ladies",
+    "date": "2027-01-09",
+    "time": "6:00 PM",
+    "venue": "Trolley Trail northern trailhead",
+    "category": "Outdoors",
+    "categories": [
+      "Outdoors"
+    ],
+    "adult": false,
+    "tags": [
+      "Outdoors"
+    ],
+    "event_url": "https://www.funpdx.com/e/southerly-ladies-trolley-trail-northern-trailhead-2027-01-09/",
+    "ticket_url": "https://shift2bikes.org/calendar/event-25323",
+    "source": "FunPDX Meet People",
+    "source_url": "https://www.funpdx.com/meet-people-portland",
+    "description": "C'mon down south and join our ladies ride (trans ladies this means you too!) This ride is âno dudes, no e-bikes, no offenseâ. E-bikes are welcome on the many other public rides I organize, but they are not a good fit for this ride. We meet at the northern "
+  },
+  {
     "id": "coffee-chat-20270109",
     "title": "Coffee Chat",
     "date": "2027-01-09",
@@ -3391,6 +3267,54 @@
     "description": "Martin Urbano is a Mexican-American writer and stand-up comedian. He has written for THE TONIGHT SHOW WITH JIMMY FALLON, DANNY BROWN’S HOUSE (Viceland), and the NATIONAL LAMPOON COMEDY HOUR. His stand-up special, The Apology Comeback Tour—filmed in Austin, Tex"
   },
   {
+    "id": "the-rocky-horror-picture-show-with-sinophelia-20270110",
+    "title": "The Rocky Horror Picture Show with Sinophelia",
+    "date": "2027-01-10",
+    "time": "7:00 AM",
+    "venue": "Clinton Street Theater",
+    "category": "Music",
+    "categories": [
+      "Music",
+      "Art"
+    ],
+    "adult": false,
+    "tags": [
+      "Music",
+      "Art"
+    ],
+    "event_url": "https://www.funpdx.com/e/the-rocky-horror-picture-show-with-sinophelia-clinton-street-theater-2027-01-09/",
+    "ticket_url": "https://cstpdx.com/event/the-rocky-horror-picture-show-with-sinophelia-25/",
+    "source": "FunPDX Meet People",
+    "source_url": "https://www.funpdx.com/meet-people-portland",
+    "description": "@ Come watch our intimate, scaled-back screening of the ultimate cult movie that has played weekly at the Clinton Street Theater since 1978 with everyoneâs ancient royal vampire, Thee Countess Sinophelia! Enjoy the legendary âbadâ movie with props and ca",
+    "endDate": "2027-01-10"
+  },
+  {
+    "id": "sunday-funday-drag-brunch-at-darcelle-xv-20270110",
+    "title": "Sunday Funday Drag Brunch at Darcelle XV",
+    "date": "2027-01-10",
+    "time": "8:30 PM",
+    "venue": "Darcelle XV & Co.",
+    "category": "Sports",
+    "categories": [
+      "Sports",
+      "Nightlife",
+      "Outdoors"
+    ],
+    "adult": false,
+    "tags": [
+      "Sports",
+      "Nightlife",
+      "Outdoors"
+    ],
+    "event_url": "https://www.funpdx.com/e/sunday-funday-drag-brunch-at-darcelle-xv-2027-01-10/",
+    "ticket_url": "",
+    "source": "FunPDX Meet People",
+    "source_url": "https://www.funpdx.com/meet-people-portland",
+    "description": "Weekly drag brunch at Darcelle XV & Co., Portland's legendary drag showplace downtown â big performances, bigger laughs. Doors 11:30am, show 12:30pm. 21+.",
+    "endDate": "2027-01-10"
+  },
+  {
     "id": "drag-brunch-bar-cala-sunday-january-10-20270110",
     "title": "DRAG BRUNCH BAR-CALA (Sunday. January 10)",
     "date": "2027-01-10",
@@ -3530,6 +3454,78 @@
     "description": "Martin Urbano is a Mexican-American writer and stand-up comedian. He has written for THE TONIGHT SHOW WITH JIMMY FALLON, DANNY BROWN’S HOUSE (Viceland), and the NATIONAL LAMPOON COMEDY HOUR. His stand-up special, The Apology Comeback Tour—filmed in Austin, Tex"
   },
   {
+    "id": "sunday-night-open-mic-at-laurelthirst-20270111",
+    "title": "Sunday Night Open Mic at LaurelThirst",
+    "date": "2027-01-11",
+    "time": "4:00 AM",
+    "venue": "LaurelThirst Public House",
+    "category": "Music",
+    "categories": [
+      "Music",
+      "Sports",
+      "Outdoors"
+    ],
+    "adult": false,
+    "tags": [
+      "Music",
+      "Sports",
+      "Outdoors"
+    ],
+    "event_url": "https://www.funpdx.com/e/sunday-night-open-mic-at-laurelthirst-laurelthirst-public-house-2027-01-10/",
+    "ticket_url": "",
+    "source": "FunPDX Meet People",
+    "source_url": "https://www.funpdx.com/meet-people-portland",
+    "description": "A Portland songwriter institution: sign up at 8pm, music runs 9 to 11:30pm at this NE Glisan roadhouse. Famously supportive room for first-timers and regulars alike. Free.",
+    "endDate": "2027-01-11"
+  },
+  {
+    "id": "church-of-hive-20270111",
+    "title": "Church of Hive",
+    "date": "2027-01-11",
+    "time": "5:00 AM",
+    "venue": "Star Theater",
+    "category": "Art",
+    "categories": [
+      "Art",
+      "Nightlife"
+    ],
+    "adult": false,
+    "tags": [
+      "Art",
+      "Nightlife"
+    ],
+    "event_url": "https://www.funpdx.com/e/church-of-hive-star-theater-2027-01-10/",
+    "ticket_url": "https://www.ticketweb.com/event/church-of-hive-star-theater-tickets/14971703",
+    "source": "FunPDX Meet People",
+    "source_url": "https://www.funpdx.com/meet-people-portland",
+    "description": "CHURCH OF HIVEgothic - industrial - darkwave - dance party 9pm : $5 : 21+"
+  },
+  {
+    "id": "drag-aoke-at-suki-s-bar-20270111",
+    "title": "Drag-aoke at Suki's Bar",
+    "date": "2027-01-11",
+    "time": "5:00 AM",
+    "venue": "Suki's Bar",
+    "category": "Music",
+    "categories": [
+      "Music",
+      "Art",
+      "Nightlife"
+    ],
+    "adult": false,
+    "tags": [
+      "Music",
+      "Art",
+      "Nightlife"
+    ],
+    "event_url": "https://www.funpdx.com/e/drag-aoke-at-sukis-bar-2027-01-10/",
+    "ticket_url": "",
+    "source": "FunPDX Meet People",
+    "source_url": "https://www.funpdx.com/meet-people-portland",
+    "description": "Suki's beloved karaoke night gets a drag twist every Sunday at the Hawthorne location â sing your heart out alongside the house queens. 21+.",
+    "endDate": "2027-01-11"
+  },
+  {
     "id": "meet-for-coffee-at-latte-da-20270112",
     "title": "Meet for Coffee at Latte Da",
     "date": "2027-01-12",
@@ -3544,6 +3540,26 @@
       "Other"
     ],
     "event_url": "https://www.meetup.com/social-singles-50-meetup/events/317982728/",
+    "ticket_url": "",
+    "source": "Meetup Portland Singles",
+    "source_url": "https://www.meetup.com/find/?keywords=singles&location=us--or--portland",
+    "description": ""
+  },
+  {
+    "id": "happy-new-year-karaoke-20270113",
+    "title": "Happy New Year Karaoke!",
+    "date": "2027-01-13",
+    "time": "3:00 AM",
+    "venue": "Portland",
+    "category": "Music",
+    "categories": [
+      "Music"
+    ],
+    "adult": false,
+    "tags": [
+      "Music"
+    ],
+    "event_url": "https://www.meetup.com/hillsboro-westside-50-social-group/events/317866849/",
     "ticket_url": "",
     "source": "Meetup Portland Singles",
     "source_url": "https://www.meetup.com/find/?keywords=singles&location=us--or--portland",
@@ -3975,17 +3991,17 @@
     "venue": "Triple Nickel Pub",
     "category": "Singles",
     "categories": [
+      "Music",
       "Singles",
       "Social",
-      "Music",
       "Sports"
     ],
     "adult": false,
     "tags": [
       "Music",
       "Singles",
-      "Sports",
-      "Social"
+      "Social",
+      "Sports"
     ],
     "event_url": "https://www.meetup.com/epiphany-match-pdx-singles-events/events/317662508/",
     "ticket_url": "",
@@ -4137,18 +4153,18 @@
     "venue": "Triple Nickel Pub",
     "category": "Singles",
     "categories": [
+      "Art",
+      "Music",
       "Singles",
       "Social",
-      "Music",
-      "Art",
       "Sports"
     ],
     "adult": false,
     "tags": [
-      "Music",
-      "Social",
-      "Singles",
       "Art",
+      "Music",
+      "Singles",
+      "Social",
       "Sports"
     ],
     "event_url": "https://www.meetup.com/epiphany-match-pdx-singles-events/events/317662508/",

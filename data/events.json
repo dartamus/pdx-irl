@@ -1,360 +1,5 @@
 [
   {
-    "id": "melange-a-queer-and-p-o-c-variety-show-20261228",
-    "title": "Melange: A Queer and P.O.C. Variety Show",
-    "date": "2026-12-28",
-    "time": "2:00 AM",
-    "venue": "Clinton Street Theater",
-    "category": "Music",
-    "categories": [
-      "Art",
-      "Music",
-      "Nightlife"
-    ],
-    "adult": false,
-    "tags": [
-      "Art",
-      "Music",
-      "Nightlife"
-    ],
-    "event_url": "https://www.funpdx.com/e/melange-a-queer-and-p-o-c-variety-show-clinton-street-theater-2026-12-27/",
-    "ticket_url": "https://cstpdx.com/event/melange-a-queer-and-p-o-c-variety-show-14/",
-    "source": "FunPDX Meet People",
-    "source_url": "https://www.funpdx.com/meet-people-portland",
-    "description": "@ 21+ DRAG! BURLESQUE! MUSIC! CIRCUS! RAFFLES! AND SO MUCH MORE! Prepare to be amazed by our vibrant cast, friendly crowd, and interactive production! Whether you're a seasoned fan or new to the scene, Melange is perfect for anyone looking for a night of pure ",
-    "endDate": "2026-12-28"
-  },
-  {
-    "id": "portland-pilots-vs-evergreen-state-geoducks-20261228",
-    "title": "Portland Pilots vs. Evergreen State Geoducks",
-    "date": "2026-12-28",
-    "time": "2:00 PM",
-    "venue": "Earle A. Chiles Center",
-    "category": "Sports",
-    "categories": [
-      "Sports"
-    ],
-    "adult": false,
-    "tags": [
-      "Sports"
-    ],
-    "event_url": "",
-    "ticket_url": "https://portlandevents.org/tickets/portland-pilots-vs-evergreen-state-geoducks-portland-earle-a-chiles-center-monday-december-28-2026-2-00-pm/",
-    "source": "Portland Events",
-    "source_url": "https://portlandevents.org/calendar/",
-    "description": "Sports event: Portland Pilots vs. Evergreen State Geoducks at Earle A. Chiles Center in Portland, OR on Mon, December 28, 2026 at 2:00 PM."
-  },
-  {
-    "id": "helium-presents-nick-thune-20261228",
-    "title": "Helium Presents: Nick Thune",
-    "date": "2026-12-28",
-    "time": "3:00 AM",
-    "venue": "Helium Comedy Club",
-    "category": "Music",
-    "categories": [
-      "Art",
-      "Comedy",
-      "Food + Drink",
-      "Music",
-      "Nightlife"
-    ],
-    "adult": false,
-    "tags": [
-      "Art",
-      "Comedy",
-      "Food + Drink",
-      "Music",
-      "Nightlife"
-    ],
-    "event_url": "https://portland.heliumcomedy.com/shows/399053",
-    "ticket_url": "",
-    "source": "Helium Comedy Portland",
-    "source_url": "https://portland.heliumcomedy.com/",
-    "description": "Nick Thune , comedian/actor, hails from the Great Northwest (Seattle), where he spent his early years growing up. Nick’s absurdest view and deadpan wit combined with the soothing lull of his guitar, have distinguished his unique style of comedy. He has appeare"
-  },
-  {
-    "id": "the-neon-room-at-helium-kelly-ryan-20261228",
-    "title": "The Neon Room at Helium: Kelly Ryan",
-    "date": "2026-12-28",
-    "time": "3:30 AM",
-    "venue": "Helium Comedy Club",
-    "category": "Comedy",
-    "categories": [
-      "Comedy",
-      "Food + Drink",
-      "Nightlife"
-    ],
-    "adult": false,
-    "tags": [
-      "Comedy",
-      "Food + Drink",
-      "Nightlife"
-    ],
-    "event_url": "https://portland.heliumcomedy.com/shows/395176",
-    "ticket_url": "",
-    "source": "Helium Comedy Portland",
-    "source_url": "https://portland.heliumcomedy.com/",
-    "description": "With a home base at the legendary Hollywood Improv and a coveted spot as a Paid Regular at The Comedy Store, Kelly has cemented her status as one of the best acts in the industry. This past year, Kelly featured for Anthony Jeselnik all over the globe, from Eur"
-  },
-  {
-    "id": "sunday-night-open-mic-at-laurelthirst-20261228",
-    "title": "Sunday Night Open Mic at LaurelThirst",
-    "date": "2026-12-28",
-    "time": "4:00 AM",
-    "venue": "LaurelThirst Public House",
-    "category": "Music",
-    "categories": [
-      "Music",
-      "Outdoors",
-      "Sports"
-    ],
-    "adult": false,
-    "tags": [
-      "Music",
-      "Outdoors",
-      "Sports"
-    ],
-    "event_url": "https://www.funpdx.com/e/sunday-night-open-mic-at-laurelthirst-laurelthirst-public-house-2026-12-27/",
-    "ticket_url": "",
-    "source": "FunPDX Meet People",
-    "source_url": "https://www.funpdx.com/meet-people-portland",
-    "description": "A Portland songwriter institution: sign up at 8pm, music runs 9 to 11:30pm at this NE Glisan roadhouse. Famously supportive room for first-timers and regulars alike. Free.",
-    "endDate": "2026-12-28"
-  },
-  {
-    "id": "church-of-hive-20261228",
-    "title": "Church of Hive",
-    "date": "2026-12-28",
-    "time": "5:00 AM",
-    "venue": "Star Theater",
-    "category": "Art",
-    "categories": [
-      "Art",
-      "Nightlife"
-    ],
-    "adult": false,
-    "tags": [
-      "Art",
-      "Nightlife"
-    ],
-    "event_url": "https://www.funpdx.com/e/church-of-hive-star-theater-2026-12-27/",
-    "ticket_url": "https://www.ticketweb.com/event/church-of-hive-star-theater-tickets/14972273",
-    "source": "FunPDX Meet People",
-    "source_url": "https://www.funpdx.com/meet-people-portland",
-    "description": "CHURCH OF HIVEgothic - industrial - darkwave - dance party 9pm : $5 : 21+"
-  },
-  {
-    "id": "drag-aoke-at-suki-s-bar-20261228",
-    "title": "Drag-aoke at Suki's Bar",
-    "date": "2026-12-28",
-    "time": "5:00 AM",
-    "venue": "Suki's Bar",
-    "category": "Music",
-    "categories": [
-      "Art",
-      "Music",
-      "Nightlife"
-    ],
-    "adult": false,
-    "tags": [
-      "Art",
-      "Music",
-      "Nightlife"
-    ],
-    "event_url": "https://www.funpdx.com/e/drag-aoke-at-sukis-bar-2026-12-27/",
-    "ticket_url": "",
-    "source": "FunPDX Meet People",
-    "source_url": "https://www.funpdx.com/meet-people-portland",
-    "description": "Suki's beloved karaoke night gets a drag twist every Sunday at the Hawthorne location â sing your heart out alongside the house queens. 21+.",
-    "endDate": "2026-12-28"
-  },
-  {
-    "id": "stripparaoke-at-devils-point-20261228",
-    "title": "Stripparaoke at Devils Point",
-    "date": "2026-12-28",
-    "time": "5:00 AM",
-    "venue": "Devils Point",
-    "category": "Music",
-    "categories": [
-      "Art",
-      "Music",
-      "Nightlife",
-      "Outdoors",
-      "Sports"
-    ],
-    "adult": false,
-    "tags": [
-      "Art",
-      "Music",
-      "Nightlife",
-      "Outdoors",
-      "Sports"
-    ],
-    "event_url": "https://www.funpdx.com/e/stripparaoke-at-devils-point-2026-12-27/",
-    "ticket_url": "",
-    "source": "FunPDX Meet People",
-    "source_url": "https://www.funpdx.com/meet-people-portland",
-    "description": "The only-in-Portland original: karaoke shared with the stage's dancers, running since 2005 at this Foster-Powell punk dive/strip club. $5 cover. 21+.",
-    "endDate": "2026-12-28"
-  },
-  {
-    "id": "sinferno-cabaret-20261228",
-    "title": "Sinferno Cabaret",
-    "date": "2026-12-28",
-    "time": "6:00 AM",
-    "venue": "Dante's",
-    "category": "Music",
-    "categories": [
-      "Art",
-      "Music",
-      "Nightlife",
-      "Outdoors",
-      "Sports"
-    ],
-    "adult": false,
-    "tags": [
-      "Art",
-      "Music",
-      "Nightlife",
-      "Outdoors",
-      "Sports"
-    ],
-    "event_url": "https://www.funpdx.com/e/sinferno-cabaret-dantes-2026-12-27/",
-    "ticket_url": "https://www.ticketweb.com/event/sinferno-cabaret-dantes-tickets/14230944",
-    "source": "FunPDX Meet People",
-    "source_url": "https://www.funpdx.com/meet-people-portland",
-    "description": "Voted by BURLESQUE MAGAZINE as one of the Top 10 Burlesque shows in the USA! A sinful circus of burlesque, fire-dancing, DJs & debauchery. Every Sunday night for 20 years...the longest-running weekly cabaret show on the west coast! SEATING IS LIMITED and is fi"
-  },
-  {
-    "id": "foodies-new-friends-beaverton-giving-back-edition-20261228",
-    "title": "Foodies + New Friends: Beaverton | Giving Back Edition",
-    "date": "2026-12-28",
-    "time": "7:00 PM",
-    "venue": "Flora",
-    "category": "Food + Drink",
-    "categories": [
-      "Food + Drink"
-    ],
-    "adult": false,
-    "tags": [
-      "Food + Drink"
-    ],
-    "event_url": "https://www.funpdx.com/e/foodies-new-friends-beaverton-giving-back-edition-flora-2026-12-28/",
-    "ticket_url": "",
-    "source": "FunPDX Meet People",
-    "source_url": "https://www.funpdx.com/meet-people-portland",
-    "description": "Life can get lonely, especially when youâre always working. Make new friends, support a local business, and give back!"
-  },
-  {
-    "id": "lavelle-dontae-20261228",
-    "title": "Lavelle Dontae",
-    "date": "2026-12-28",
-    "time": "7:30 PM",
-    "venue": "Helium Comedy Club - Portland",
-    "category": "Comedy",
-    "categories": [
-      "Comedy",
-      "Nightlife"
-    ],
-    "adult": false,
-    "tags": [
-      "Comedy",
-      "Nightlife"
-    ],
-    "event_url": "",
-    "ticket_url": "https://portlandevents.org/tickets/lavelle-dontae-portland-helium-comedy-club-portland-monday-december-28-2026-7-30-pm/",
-    "source": "Portland Events",
-    "source_url": "https://portlandevents.org/calendar/",
-    "description": "Comedy show: Lavelle Dontae at Helium Comedy Club - Portland in Portland, OR on Mon, December 28, 2026 at 7:30 PM."
-  },
-  {
-    "id": "queer-eye-for-the-magi-20261228",
-    "title": "Queer Eye For The Magi",
-    "date": "2026-12-28",
-    "time": "7:30 PM",
-    "venue": "Alberta Rose Theatre",
-    "category": "Art",
-    "categories": [
-      "Art"
-    ],
-    "adult": false,
-    "tags": [
-      "Art"
-    ],
-    "event_url": "",
-    "ticket_url": "https://portlandevents.org/tickets/queer-eye-for-the-magi-portland-alberta-rose-theatre-monday-december-28-2026-7-30-pm/",
-    "source": "Portland Events",
-    "source_url": "https://portlandevents.org/calendar/",
-    "description": "Live event: Queer Eye For The Magi at Alberta Rose Theatre in Portland, OR on Mon, December 28, 2026 at 7:30 PM."
-  },
-  {
-    "id": "kelly-ryan-20261228",
-    "title": "Kelly Ryan",
-    "date": "2026-12-28",
-    "time": "8:00 PM",
-    "venue": "Neon Room at Helium Comedy Club - Portland",
-    "category": "Comedy",
-    "categories": [
-      "Comedy",
-      "Nightlife"
-    ],
-    "adult": false,
-    "tags": [
-      "Comedy",
-      "Nightlife"
-    ],
-    "event_url": "",
-    "ticket_url": "https://portlandevents.org/tickets/kelly-ryan-portland-neon-room-at-helium-comedy-club-portland-monday-december-28-2026-8-00-pm/",
-    "source": "Portland Events",
-    "source_url": "https://portlandevents.org/calendar/",
-    "description": "Comedy show: Kelly Ryan at Neon Room at Helium Comedy Club - Portland in Portland, OR on Mon, December 28, 2026 at 8:00 PM."
-  },
-  {
-    "id": "karaoke-from-hell-20261228",
-    "title": "Karaoke From Hell",
-    "date": "2026-12-28",
-    "time": "9:00 PM",
-    "venue": "Dante's Caffe Italiano",
-    "category": "Music",
-    "categories": [
-      "Music"
-    ],
-    "adult": false,
-    "tags": [
-      "Music"
-    ],
-    "event_url": "",
-    "ticket_url": "https://portlandevents.org/tickets/karaoke-from-hell-portland-monday-december-28-2026-900-pm/",
-    "source": "Portland Events",
-    "source_url": "https://portlandevents.org/calendar/",
-    "description": "Concert: Karaoke From Hell at Dante's Caffe Italiano in Portland, OR on Mon, December 28, 2026 at 9:00 PM."
-  },
-  {
-    "id": "conversational-lube-new-venue-ur-fav-live-comedy-dating-show-20261228",
-    "title": "Conversational Lube - *NEW VENUE!!!* ur fav LIVE comedy dating show!!",
-    "date": "2026-12-28",
-    "time": "See event",
-    "venue": "Shanghai Tunnel Bar",
-    "category": "Singles",
-    "categories": [
-      "Comedy",
-      "Singles",
-      "Social"
-    ],
-    "adult": false,
-    "tags": [
-      "Comedy",
-      "Singles",
-      "Social"
-    ],
-    "event_url": "https://www.eventbrite.com/e/conversational-lube-new-venue-ur-fav-live-comedy-dating-show-tickets-2004986472512",
-    "ticket_url": "",
-    "source": "Eventbrite Portland Speed Dating",
-    "source_url": "https://www.eventbrite.com/d/or--portland/speed-dating/",
-    "description": "CONVERSATIONAL LUBE: The first LIVE comedy dating show!! All for YOUR pleasure....",
-    "endDate": "2026-12-28"
-  },
-  {
     "id": "beaverton-bike-happy-hour-20261229",
     "title": "Beaverton Bike Happy Hour",
     "date": "2026-12-29",
@@ -1846,6 +1491,30 @@
     "description": "Known For: \"The Greg Fitzsimmons Show\" Greg Fitzsimmons is a comic that doesn't need a fancy gimmick or schtick to rouse a crowd. He simply opens his mouth, the perfectly crafted jokes fly out, and the crowd is in stitches. A mix of incisive wit with scathing "
   },
   {
+    "id": "special-event-new-year-s-eve-with-greg-fitzsimmons-20270101",
+    "title": "Special Event: New Year's Eve with Greg Fitzsimmons",
+    "date": "2027-01-01",
+    "time": "3:30 AM",
+    "venue": "Helium Comedy Club",
+    "category": "Comedy",
+    "categories": [
+      "Comedy",
+      "Food + Drink",
+      "Nightlife"
+    ],
+    "adult": false,
+    "tags": [
+      "Comedy",
+      "Food + Drink",
+      "Nightlife"
+    ],
+    "event_url": "https://portland.heliumcomedy.com/shows/393630",
+    "ticket_url": "",
+    "source": "Helium Comedy Portland",
+    "source_url": "https://portland.heliumcomedy.com/",
+    "description": "Known For: \"The Greg Fitzsimmons Show\" Greg Fitzsimmons is a comic that doesn't need a fancy gimmick or schtick to rouse a crowd. He simply opens his mouth, the perfectly crafted jokes fly out, and the crowd is in stitches. A mix of incisive wit with scathing "
+  },
+  {
     "id": "nopo-night-ride-20270101",
     "title": "NoPo Night Ride",
     "date": "2027-01-01",
@@ -1923,6 +1592,148 @@
     "description": "**This is not a free event. *[Grab your tickets here!](https://thecupidsociety.com/events)*** Looking for your 2027 New Year's Eve kiss? 👀 Maybe you'll find it at our Singles New Year's Eve Party! ✨🥂 We'll be ringing in the New Year at Rhinestone Bar, starting"
   },
   {
+    "id": "d-l-hughley-20270101",
+    "title": "D.L. Hughley",
+    "date": "2027-01-01",
+    "time": "7:00 PM",
+    "venue": "Helium Comedy Club - Portland",
+    "category": "Comedy",
+    "categories": [
+      "Comedy",
+      "Nightlife"
+    ],
+    "adult": false,
+    "tags": [
+      "Comedy",
+      "Nightlife"
+    ],
+    "event_url": "",
+    "ticket_url": "https://portlandevents.org/tickets/dl-hughley-portland-helium-comedy-club-portland-friday-january-1-2027-7-00-pm/",
+    "source": "Portland Events",
+    "source_url": "https://portlandevents.org/calendar/",
+    "description": "Comedy show: D.L. Hughley at Helium Comedy Club - Portland in Portland, OR on Fri, January 1, 2027 at 7:00 PM."
+  },
+  {
+    "id": "jerry-joseph-and-the-jackmormons-20270101",
+    "title": "Jerry Joseph and The Jackmormons",
+    "date": "2027-01-01",
+    "time": "8:00 PM",
+    "venue": "Showdown Saloon",
+    "category": "Music",
+    "categories": [
+      "Music"
+    ],
+    "adult": false,
+    "tags": [
+      "Music"
+    ],
+    "event_url": "",
+    "ticket_url": "https://portlandevents.org/tickets/jerry-joseph-and-the-jackmormons-portland-showdown-saloon-friday-january-1-2027-8-00-pm/",
+    "source": "Portland Events",
+    "source_url": "https://portlandevents.org/calendar/",
+    "description": "Concert: Jerry Joseph and The Jackmormons at Showdown Saloon in Portland, OR on Fri, January 1, 2027 at 8:00 PM."
+  },
+  {
+    "id": "the-disco-biscuits-20270101",
+    "title": "The Disco Biscuits",
+    "date": "2027-01-01",
+    "time": "8:00 PM",
+    "venue": "Revolution Hall - Portland",
+    "category": "Music",
+    "categories": [
+      "Music"
+    ],
+    "adult": false,
+    "tags": [
+      "Music"
+    ],
+    "event_url": "",
+    "ticket_url": "https://portlandevents.org/tickets/the-disco-biscuits-portland-revolution-hall-portland-friday-january-1-2027-8-00-pm/",
+    "source": "Portland Events",
+    "source_url": "https://portlandevents.org/calendar/",
+    "description": "Concert: The Disco Biscuits at Revolution Hall - Portland in Portland, OR on Fri, January 1, 2027 at 8:00 PM."
+  },
+  {
+    "id": "clozee-20270101",
+    "title": "CloZee",
+    "date": "2027-01-01",
+    "time": "9:00 PM",
+    "venue": "Realm - OR",
+    "category": "Music",
+    "categories": [
+      "Music"
+    ],
+    "adult": false,
+    "tags": [
+      "Music"
+    ],
+    "event_url": "",
+    "ticket_url": "https://portlandevents.org/tickets/clozee-portland-realm-or-friday-january-1-2027-9-00-pm/",
+    "source": "Portland Events",
+    "source_url": "https://portlandevents.org/calendar/",
+    "description": "Concert: CloZee at Realm - OR in Portland, OR on Fri, January 1, 2027 at 9:00 PM."
+  },
+  {
+    "id": "emo-nite-la-20270101",
+    "title": "Emo Nite LA",
+    "date": "2027-01-01",
+    "time": "9:00 PM",
+    "venue": "Holocene",
+    "category": "Music",
+    "categories": [
+      "Music"
+    ],
+    "adult": false,
+    "tags": [
+      "Music"
+    ],
+    "event_url": "",
+    "ticket_url": "https://portlandevents.org/tickets/emo-nite-la-portland-holocene-friday-january-1-2027-9-00-pm/",
+    "source": "Portland Events",
+    "source_url": "https://portlandevents.org/calendar/",
+    "description": "Concert: Emo Nite LA at Holocene in Portland, OR on Fri, January 1, 2027 at 9:00 PM."
+  },
+  {
+    "id": "pdx-rated-20270101",
+    "title": "PDX Rated",
+    "date": "2027-01-01",
+    "time": "9:00 PM",
+    "venue": "NOVA PDX",
+    "category": "Other",
+    "categories": [
+      "Other"
+    ],
+    "adult": false,
+    "tags": [
+      "Other"
+    ],
+    "event_url": "",
+    "ticket_url": "https://portlandevents.org/tickets/pdx-rated-portland-nova-pdx-friday-january-1-2027-9-00-pm/",
+    "source": "Portland Events",
+    "source_url": "https://portlandevents.org/calendar/",
+    "description": "Live event: PDX Rated at NOVA PDX in Portland, OR on Fri, January 1, 2027 at 9:00 PM."
+  },
+  {
+    "id": "tezeta-band-20270101",
+    "title": "Tezeta Band",
+    "date": "2027-01-01",
+    "time": "9:00 PM",
+    "venue": "Mississippi Studios",
+    "category": "Music",
+    "categories": [
+      "Music"
+    ],
+    "adult": false,
+    "tags": [
+      "Music"
+    ],
+    "event_url": "",
+    "ticket_url": "https://portlandevents.org/tickets/tezeta-band-portland-mississippi-studios-friday-january-1-2027-9-00-pm/",
+    "source": "Portland Events",
+    "source_url": "https://portlandevents.org/calendar/",
+    "description": "Concert: Tezeta Band at Mississippi Studios in Portland, OR on Fri, January 1, 2027 at 9:00 PM."
+  },
+  {
     "id": "2nd-annual-dry-january-fest-20270102",
     "title": "2nd Annual Dry January Fest",
     "date": "2027-01-02",
@@ -1941,6 +1752,26 @@
     "source": "Crystal Ballroom",
     "source_url": "https://www.crystalballroompdx.com/",
     "description": "Whether you don’t drink alcohol, are observing Dry January or just want to explore all the fun options non-alcoholic (NA) beverages have to offer, this fest is for you! Sample…"
+  },
+  {
+    "id": "na-beverage-fest-20270102",
+    "title": "NA Beverage Fest",
+    "date": "2027-01-02",
+    "time": "11:00 AM",
+    "venue": "Portland",
+    "category": "Food + Drink",
+    "categories": [
+      "Food + Drink"
+    ],
+    "adult": false,
+    "tags": [
+      "Food + Drink"
+    ],
+    "event_url": "https://www.crystalballroompdx.com/events/273672-na-beverage-fest/",
+    "ticket_url": "",
+    "source": "PDX Pipeline",
+    "source_url": "https://www.pdxpipeline.com/",
+    "description": "Whether you don’t drink alcohol or just want to explore all the fun options non-alcoholic (NA) beverages have to offer, this fest is for you! Sample from NA products such…"
   },
   {
     "id": "free-trivia-fridays-at-wonderwood-springs-20270102",
@@ -2061,6 +1892,26 @@
     "description": "Show: Can Can's Twas The Night Before Nutcracker at Paris Theatre - Portland in Portland, OR on Sat, January 2, 2027 at 6:30 PM."
   },
   {
+    "id": "hotwax-disco-glam-metal-punk-hiphop-20270102",
+    "title": "HOTWAX disco~glam~metal~punk~hiphop",
+    "date": "2027-01-02",
+    "time": "7:55 AM",
+    "venue": "Dante's",
+    "category": "Other",
+    "categories": [
+      "Other"
+    ],
+    "adult": false,
+    "tags": [
+      "Other"
+    ],
+    "event_url": "https://www.funpdx.com/e/hotwax-disco-glam-metal-punk-hiphop-dantes-2027-01-01/",
+    "ticket_url": "https://www.ticketweb.com/event/hotwax-discoglammetalpunkhiphop-dantes-tickets/15149853",
+    "source": "FunPDX Meet People",
+    "source_url": "https://www.funpdx.com/meet-people-portland",
+    "description": ""
+  },
+  {
     "id": "amble-ramble-second-wind-20270103",
     "title": "Amble & Ramble: Second Wind",
     "date": "2027-01-03",
@@ -2176,6 +2027,26 @@
     "source": "Portland Events",
     "source_url": "https://portlandevents.org/calendar/",
     "description": "Show: Can Can's Twas The Night Before Nutcracker at Paris Theatre - Portland in Portland, OR on Sun, January 3, 2027 at 6:30 PM."
+  },
+  {
+    "id": "smash-disco-glam-metal-punk-hiphop-20270103",
+    "title": "SMASH disco~glam~metal~punk-hiphop",
+    "date": "2027-01-03",
+    "time": "7:55 AM",
+    "venue": "Dante's",
+    "category": "Other",
+    "categories": [
+      "Other"
+    ],
+    "adult": false,
+    "tags": [
+      "Other"
+    ],
+    "event_url": "https://www.funpdx.com/e/smash-disco-glam-metal-punk-hiphop-dantes-2027-01-02/",
+    "ticket_url": "https://www.ticketweb.com/event/smash-discoglammetalpunk-hiphop-dantes-tickets/15149873",
+    "source": "FunPDX Meet People",
+    "source_url": "https://www.funpdx.com/meet-people-portland",
+    "description": ""
   },
   {
     "id": "sunday-funday-drag-brunch-at-darcelle-xv-20270103",
@@ -2321,6 +2192,34 @@
     "endDate": "2027-01-04"
   },
   {
+    "id": "sinferno-cabaret-20270104",
+    "title": "Sinferno Cabaret",
+    "date": "2027-01-04",
+    "time": "5:00 AM",
+    "venue": "Dante's",
+    "category": "Music",
+    "categories": [
+      "Music",
+      "Art",
+      "Sports",
+      "Nightlife",
+      "Outdoors"
+    ],
+    "adult": false,
+    "tags": [
+      "Music",
+      "Art",
+      "Sports",
+      "Nightlife",
+      "Outdoors"
+    ],
+    "event_url": "https://www.funpdx.com/e/sinferno-cabaret-dantes-2027-01-03/",
+    "ticket_url": "https://www.ticketweb.com/event/sinferno-cabaret-dantes-tickets/15149153",
+    "source": "FunPDX Meet People",
+    "source_url": "https://www.funpdx.com/meet-people-portland",
+    "description": "Voted by BURLESQUE MAGAZINE as one of the Top 10 Burlesque shows in the USA! A sinful circus of burlesque, fire-dancing, DJs & debauchery. Every Sunday night for 20 years...the longest-running weekly cabaret show on the west coast! SEATING IS LIMITED and is fi"
+  },
+  {
     "id": "stripparaoke-at-devils-point-20270104",
     "title": "Stripparaoke at Devils Point",
     "date": "2027-01-04",
@@ -2396,6 +2295,26 @@
     "source": "Meetup Portland Singles",
     "source_url": "https://www.meetup.com/find/?keywords=singles&location=us--or--portland",
     "description": "***This event is for Millennials & Gen X*** New year, new people. Let's see who else has decided that 2027 is the year they're going to get out more. Join us at Rontoms for drinks, conversation, and a chance to expand your social circle. Come alone or bring a "
+  },
+  {
+    "id": "karaoke-from-hell-20270105",
+    "title": "Karaoke from Hell",
+    "date": "2027-01-05",
+    "time": "5:00 AM",
+    "venue": "Dante's",
+    "category": "Music",
+    "categories": [
+      "Music"
+    ],
+    "adult": false,
+    "tags": [
+      "Music"
+    ],
+    "event_url": "https://www.funpdx.com/e/karaoke-from-hell-dantes-2027-01-04/",
+    "ticket_url": "https://www.ticketweb.com/event/karaoke-from-hell-dantes-tickets/15149773",
+    "source": "FunPDX Meet People",
+    "source_url": "https://www.funpdx.com/meet-people-portland",
+    "description": "The original live karaoke band, rocking in Portland for 25 years and counting. Come see us every Monday at Dante's!"
   },
   {
     "id": "eastside-in-person-life-beyond-breakup-divorce-support-group-20270105",
@@ -2576,16 +2495,16 @@
     "venue": "B-Side Records & Vintage: Milwaukie",
     "category": "Music",
     "categories": [
-      "Music",
       "Art",
       "Comedy",
+      "Music",
       "Outdoors"
     ],
     "adult": false,
     "tags": [
-      "Music",
       "Art",
       "Comedy",
+      "Music",
       "Outdoors"
     ],
     "event_url": "https://www.funpdx.com/e/b-side-records-and-vintage-open-mic-all-ages-all-2027-01-06/",
@@ -2790,6 +2709,28 @@
     "source_url": "https://www.funpdx.com/meet-people-portland",
     "description": "Looking for a fun and engaging way to bond with your baby while encouraging their physical and cognitive development? Come play at our Baby Only Open Gym held every Thursday 4-5 pm. Babies and their caregivers can explore our super clean and fun gym space duri",
     "endDate": "2027-01-08"
+  },
+  {
+    "id": "food-truck-social-20270108",
+    "title": "Food Truck Social",
+    "date": "2027-01-08",
+    "time": "2:00 AM",
+    "venue": "Portland",
+    "category": "Social",
+    "categories": [
+      "Social",
+      "Food + Drink"
+    ],
+    "adult": false,
+    "tags": [
+      "Social",
+      "Food + Drink"
+    ],
+    "event_url": "https://www.meetup.com/pdx-poly-community/events/317739216/",
+    "ticket_url": "",
+    "source": "Meetup Portland Singles",
+    "source_url": "https://www.meetup.com/find/?keywords=singles&location=us--or--portland",
+    "description": ""
   },
   {
     "id": "thursday-mix-mingle-birdie-time-pub-20270108",
@@ -3020,19 +2961,19 @@
     "venue": "Devils Point",
     "category": "Music",
     "categories": [
-      "Music",
       "Art",
-      "Sports",
+      "Music",
       "Nightlife",
-      "Outdoors"
+      "Outdoors",
+      "Sports"
     ],
     "adult": false,
     "tags": [
-      "Music",
       "Art",
-      "Sports",
+      "Music",
       "Nightlife",
-      "Outdoors"
+      "Outdoors",
+      "Sports"
     ],
     "event_url": "https://www.funpdx.com/e/stripparaoke-at-devils-point-2027-01-08/",
     "ticket_url": "",
@@ -3102,6 +3043,26 @@
     "source": "Meetup Portland Singles",
     "source_url": "https://www.meetup.com/find/?keywords=singles&location=us--or--portland",
     "description": "Stephen Cole is returning (YAY!!!!) to call at our Black and White dance on January 9th--our first monthly social dance of the new year. He's a Rambler fav"
+  },
+  {
+    "id": "hotwax-disco-glam-metal-punk-hiphop-20270109",
+    "title": "HOTWAX disco~glam~metal~punk~hiphop",
+    "date": "2027-01-09",
+    "time": "7:55 AM",
+    "venue": "Dante's",
+    "category": "Other",
+    "categories": [
+      "Other"
+    ],
+    "adult": false,
+    "tags": [
+      "Other"
+    ],
+    "event_url": "https://www.funpdx.com/e/hotwax-disco-glam-metal-punk-hiphop-dantes-2027-01-08/",
+    "ticket_url": "https://www.ticketweb.com/event/hotwax-discoglammetalpunkhiphop-dantes-tickets/15150493",
+    "source": "FunPDX Meet People",
+    "source_url": "https://www.funpdx.com/meet-people-portland",
+    "description": ""
   },
   {
     "id": "salem-speed-dating-ages-24-39-20270109",
@@ -3274,13 +3235,13 @@
     "venue": "Clinton Street Theater",
     "category": "Music",
     "categories": [
-      "Music",
-      "Art"
+      "Art",
+      "Music"
     ],
     "adult": false,
     "tags": [
-      "Music",
-      "Art"
+      "Art",
+      "Music"
     ],
     "event_url": "https://www.funpdx.com/e/the-rocky-horror-picture-show-with-sinophelia-clinton-street-theater-2027-01-09/",
     "ticket_url": "https://cstpdx.com/event/the-rocky-horror-picture-show-with-sinophelia-25/",
@@ -3546,6 +3507,60 @@
     "description": ""
   },
   {
+    "id": "learn-grow-spc-book-club-20270112",
+    "title": "Learn & Grow: SPC Book Club!",
+    "date": "2027-01-12",
+    "time": "6:30 PM",
+    "venue": "Portland",
+    "category": "Singles",
+    "categories": [
+      "Singles",
+      "Social",
+      "Art",
+      "Nightlife"
+    ],
+    "adult": false,
+    "tags": [
+      "Social",
+      "Singles",
+      "Art",
+      "Nightlife"
+    ],
+    "event_url": "https://www.meetup.com/single-parents-collective/events/317116790/",
+    "ticket_url": "",
+    "source": "Meetup Portland Singles",
+    "source_url": "https://www.meetup.com/find/?keywords=singles&location=us--or--portland",
+    "description": "Our first SPC Book Club is officially happening! **Men, women, and all single parents are welcome.** No assigned reading this time — our first meetup is ab"
+  },
+  {
+    "id": "learn-grow-spc-book-club-20270113",
+    "title": "Learn & Grow: SPC Book Club!",
+    "date": "2027-01-13",
+    "time": "2:30 AM",
+    "venue": "Portland",
+    "category": "Singles",
+    "categories": [
+      "Singles",
+      "Social",
+      "Art",
+      "Sports",
+      "Nightlife"
+    ],
+    "adult": false,
+    "tags": [
+      "Social",
+      "Singles",
+      "Art",
+      "Sports",
+      "Nightlife"
+    ],
+    "event_url": "https://www.meetup.com/single-parents-collective/events/317116790/",
+    "ticket_url": "",
+    "source": "Meetup Portland Singles",
+    "source_url": "https://www.meetup.com/find/?keywords=singles&location=us--or--portland",
+    "description": "Our first SPC Book Club is officially happening! **Men, women, and all single parents are welcome.** No assigned reading this time — our first meetup is about meeting each other, swapping ideas, and choosing our very first book together. Bring a book (or a few"
+  },
+  {
     "id": "happy-new-year-karaoke-20270113",
     "title": "Happy New Year Karaoke!",
     "date": "2027-01-13",
@@ -3738,6 +3753,32 @@
     "endDate": "2027-01-14"
   },
   {
+    "id": "karaoke-and-connections-delta-cafe-20270115",
+    "title": "Karaoke and Connections! 🥳 - Delta Cafe",
+    "date": "2027-01-15",
+    "time": "3:00 AM",
+    "venue": "Delta Cafe",
+    "category": "Music",
+    "categories": [
+      "Social",
+      "Music",
+      "Food + Drink",
+      "Nightlife"
+    ],
+    "adult": false,
+    "tags": [
+      "Music",
+      "Social",
+      "Food + Drink",
+      "Nightlife"
+    ],
+    "event_url": "https://www.meetup.com/pdx-social-club/events/317186923/",
+    "ticket_url": "",
+    "source": "Meetup Portland Singles",
+    "source_url": "https://www.meetup.com/find/?keywords=singles&location=us--or--portland",
+    "description": "Sometimes the best connections happen over good food, music, and great company! Join PDX Social Club at Delta Café for a laid-back night of karaoke, delicious food, and meeting new people. Whether you come to sing or simply enjoy the atmosphere, this is an opp"
+  },
+  {
     "id": "special-event-learnmore-jonasi-20270115",
     "title": "Special Event: Learnmore Jonasi",
     "date": "2027-01-15",
@@ -3857,6 +3898,46 @@
     "source": "Helium Comedy Portland",
     "source_url": "https://portland.heliumcomedy.com/",
     "description": "Cactus Tate is a fearless performer who tackles taboo topics with wit and charm, winning over audiences with her refreshing honesty and undeniable charisma. Known for her bold approach and unique perspective, she effortlessly navigates through sensitive subjec"
+  },
+  {
+    "id": "west-side-in-person-life-beyond-breakup-divorce-support-group-20270116",
+    "title": "WEST SIDE IN-PERSON Life Beyond Breakup Divorce Support Group",
+    "date": "2027-01-16",
+    "time": "6:30 PM",
+    "venue": "Portland",
+    "category": "Other",
+    "categories": [
+      "Other"
+    ],
+    "adult": false,
+    "tags": [
+      "Other"
+    ],
+    "event_url": "https://www.meetup.com/lifebeyondbreakup/events/317980763/",
+    "ticket_url": "",
+    "source": "Meetup Portland Singles",
+    "source_url": "https://www.meetup.com/find/?keywords=singles&location=us--or--portland",
+    "description": ""
+  },
+  {
+    "id": "hotwax-disco-glam-metal-punk-hiphop-20270116",
+    "title": "HOTWAX disco~glam~metal~punk~hiphop",
+    "date": "2027-01-16",
+    "time": "7:55 AM",
+    "venue": "Dante's",
+    "category": "Other",
+    "categories": [
+      "Other"
+    ],
+    "adult": false,
+    "tags": [
+      "Other"
+    ],
+    "event_url": "https://www.funpdx.com/e/hotwax-disco-glam-metal-punk-hiphop-dantes-2027-01-15/",
+    "ticket_url": "https://www.ticketweb.com/event/hotwax-discoglammetalpunkhiphop-dantes-tickets/15150593",
+    "source": "FunPDX Meet People",
+    "source_url": "https://www.funpdx.com/meet-people-portland",
+    "description": ""
   },
   {
     "id": "decadent-80s-dance-party-20270116",
@@ -4557,6 +4638,26 @@
     "description": "An uncanny tribute to beloved master singer/songwriter/performer, American pop icon Neil Diamond – Super Diamond has appeared on The Late Show with David Letterman, CNN, VH1, Fox News, and Comedy…"
   },
   {
+    "id": "hotwax-disco-glam-metal-punk-hiphop-20270123",
+    "title": "HOTWAX disco~glam~metal~punk~hiphop",
+    "date": "2027-01-23",
+    "time": "7:55 AM",
+    "venue": "Dante's",
+    "category": "Other",
+    "categories": [
+      "Other"
+    ],
+    "adult": false,
+    "tags": [
+      "Other"
+    ],
+    "event_url": "https://www.funpdx.com/e/hotwax-disco-glam-metal-punk-hiphop-dantes-2027-01-22/",
+    "ticket_url": "https://www.ticketweb.com/event/hotwax-discoglammetalpunkhiphop-dantes-tickets/15150523",
+    "source": "FunPDX Meet People",
+    "source_url": "https://www.funpdx.com/meet-people-portland",
+    "description": ""
+  },
+  {
     "id": "club-privata-playboy-tribute-single-ladies-couples-only-20270123",
     "title": "Club Privata: Playboy Tribute - Single Ladies & Couples Only",
     "date": "2027-01-23",
@@ -4933,6 +5034,26 @@
     "description": "**This is not a free event. *[Grab your tickets here!](https://thecupidsociety.com/events)*** Join us in kicking off our first-ever sapphic event at Bar S"
   },
   {
+    "id": "fruition-20270128",
+    "title": "Fruition",
+    "date": "2027-01-28",
+    "time": "8:00 PM",
+    "venue": "Portland",
+    "category": "Music",
+    "categories": [
+      "Music"
+    ],
+    "adult": false,
+    "tags": [
+      "Music"
+    ],
+    "event_url": "https://www.crystalballroompdx.com/events/278536-fruition/",
+    "ticket_url": "",
+    "source": "Crystal Ballroom",
+    "source_url": "https://www.crystalballroompdx.com/",
+    "description": "As Fruition releases its eighth studio album, Something More, via Bloodshot Records, the acclaimed Americana band is also announcing plans to step away from touring following the scheduled tour dates,…"
+  },
+  {
     "id": "sapphic-singles-monochrome-party-21-20270129",
     "title": "Sapphic Singles Monochrome Party (21+)",
     "date": "2027-01-29",
@@ -5059,6 +5180,26 @@
     "source": "Helium Comedy Portland",
     "source_url": "https://portland.heliumcomedy.com/",
     "description": "Reg Thomas has been building his reputation in comedy for nine years and has traveled the country opening for some of the biggest names in comedy including star of HBO’s Insecure, Amanda Seales to Chris Redd from Saturday Night Live and Comedian CP. His comedy"
+  },
+  {
+    "id": "hotwax-disco-glam-metal-punk-hiphop-20270130",
+    "title": "HOTWAX disco~glam~metal~punk~hiphop",
+    "date": "2027-01-30",
+    "time": "7:55 AM",
+    "venue": "Dante's",
+    "category": "Other",
+    "categories": [
+      "Other"
+    ],
+    "adult": false,
+    "tags": [
+      "Other"
+    ],
+    "event_url": "https://www.funpdx.com/e/hotwax-disco-glam-metal-punk-hiphop-dantes-2027-01-29/",
+    "ticket_url": "https://www.ticketweb.com/event/hotwax-discoglammetalpunkhiphop-dantes-tickets/15150533",
+    "source": "FunPDX Meet People",
+    "source_url": "https://www.funpdx.com/meet-people-portland",
+    "description": ""
   },
   {
     "id": "drag-brunch-bar-cala-taylor-swift-show-saturday-january-30-20270130",
@@ -7258,6 +7399,30 @@
     "description": "Janet McNamara is a Boston-bred comedian now based in New York City, where she recently became a regular at The Comedy Cellar following the viral success of her debut special, Not Smart Enough . Her special was also just featured on Vulture’s 2026 “9 New Comed"
   },
   {
+    "id": "helium-presents-stand-up-101-graduation-showcase-20270316",
+    "title": "Helium Presents: Stand-up 101 Graduation Showcase",
+    "date": "2027-03-16",
+    "time": "2:00 AM",
+    "venue": "Helium Comedy Club",
+    "category": "Art",
+    "categories": [
+      "Art",
+      "Comedy",
+      "Nightlife"
+    ],
+    "adult": false,
+    "tags": [
+      "Art",
+      "Comedy",
+      "Nightlife"
+    ],
+    "event_url": "https://portland.heliumcomedy.com/shows/402423",
+    "ticket_url": "",
+    "source": "Helium Comedy Portland",
+    "source_url": "https://portland.heliumcomedy.com/",
+    "description": "The Helium Comedy Academy is an ongoing monthly class which focuses on developing and honing a range of skills in various comedic disciplines including stand-up, improv, and sketch. Our philosophy in teaching comedy is understanding that training is essential."
+  },
+  {
     "id": "special-event-baga-chipz-20270317",
     "title": "Special Event: Baga Chipz",
     "date": "2027-03-17",
@@ -7632,6 +7797,34 @@
     "source": "Helium Comedy Portland",
     "source_url": "https://portland.heliumcomedy.com/",
     "description": "Andrea Jin is a stand-up comedian and writer born in Shanghai, relocated to Canada, and currently based in Los Angeles. She gained recognition in the comedy scene after winning Comedy Album of the Year in 2021 at the Juno Awards from the Canadian Academy of Re"
+  },
+  {
+    "id": "the-neon-room-at-helium-santi-espinosa-20270321",
+    "title": "The Neon Room at Helium: Santi Espinosa",
+    "date": "2027-03-21",
+    "time": "2:30 AM",
+    "venue": "Helium Comedy Club",
+    "category": "Sports",
+    "categories": [
+      "Sports",
+      "Comedy",
+      "Food + Drink",
+      "Nightlife",
+      "Outdoors"
+    ],
+    "adult": false,
+    "tags": [
+      "Sports",
+      "Comedy",
+      "Food + Drink",
+      "Nightlife",
+      "Outdoors"
+    ],
+    "event_url": "https://portland.heliumcomedy.com/shows/402432",
+    "ticket_url": "",
+    "source": "Helium Comedy Portland",
+    "source_url": "https://portland.heliumcomedy.com/",
+    "description": "Based in NEW YORK CITY, Santi is a multilingual stand-up comedian who is taking his show on tour this year. He has been doing standup comedy for over a decade and his comedy can be described as honest, anecdotal and personal. He is the host of the very success"
   },
   {
     "id": "the-neon-room-shafi-hossain-20270321",
@@ -8782,6 +8975,32 @@
     "description": "Julian Cross is a Charlotte, North Carolina native whose razor-sharp observations, machine-gun punchlines, and commanding stage presence have built a rapidly growing audience across Instagram, Facebook, TikTok, and YouTube. Julian’s high-energy, fast-paced per"
   },
   {
+    "id": "special-event-ralph-barbosa-20270416",
+    "title": "Special Event: Ralph Barbosa",
+    "date": "2027-04-16",
+    "time": "2:00 AM",
+    "venue": "Helium Comedy Club",
+    "category": "Art",
+    "categories": [
+      "Art",
+      "Comedy",
+      "Food + Drink",
+      "Nightlife"
+    ],
+    "adult": false,
+    "tags": [
+      "Art",
+      "Comedy",
+      "Food + Drink",
+      "Nightlife"
+    ],
+    "event_url": "https://portland.heliumcomedy.com/shows/401326",
+    "ticket_url": "",
+    "source": "Helium Comedy Portland",
+    "source_url": "https://portland.heliumcomedy.com/",
+    "description": "One of the shyest attention hogs to ever do comedy, Ralph Barbosa ’s disarming and laid-back style has made him a stand-out on stage, on TV and as host of the Formula Bean YouTube channel with Luis Cisneros. On August 8, Ralph premiered his second hour-long st"
+  },
+  {
     "id": "the-neon-room-andrew-packer-20270416",
     "title": "The Neon Room: Andrew Packer",
     "date": "2027-04-16",
@@ -8810,6 +9029,32 @@
     "description": "Andrew Packer is an award winning stand up comedian with one of the largest comedy social media followings in the country. You may recognize Andrew as the Lead Anchor of “MAN NEWS” , where he has amassed +2.9M followers on TikTok, 1.3M on Youtube and over a bi"
   },
   {
+    "id": "special-event-ralph-barbosa-20270417",
+    "title": "Special Event: Ralph Barbosa",
+    "date": "2027-04-17",
+    "time": "2:00 AM",
+    "venue": "Helium Comedy Club",
+    "category": "Art",
+    "categories": [
+      "Art",
+      "Comedy",
+      "Food + Drink",
+      "Nightlife"
+    ],
+    "adult": false,
+    "tags": [
+      "Art",
+      "Comedy",
+      "Food + Drink",
+      "Nightlife"
+    ],
+    "event_url": "https://portland.heliumcomedy.com/shows/401324",
+    "ticket_url": "",
+    "source": "Helium Comedy Portland",
+    "source_url": "https://portland.heliumcomedy.com/",
+    "description": "One of the shyest attention hogs to ever do comedy, Ralph Barbosa ’s disarming and laid-back style has made him a stand-out on stage, on TV and as host of the Formula Bean YouTube channel with Luis Cisneros. On August 8, Ralph premiered his second hour-long st"
+  },
+  {
     "id": "the-neon-room-andrew-packer-20270417",
     "title": "The Neon Room: Andrew Packer",
     "date": "2027-04-17",
@@ -8836,6 +9081,32 @@
     "source": "Helium Comedy Portland",
     "source_url": "https://portland.heliumcomedy.com/",
     "description": "Andrew Packer is an award winning stand up comedian with one of the largest comedy social media followings in the country. You may recognize Andrew as the Lead Anchor of “MAN NEWS” , where he has amassed +2.9M followers on TikTok, 1.3M on Youtube and over a bi"
+  },
+  {
+    "id": "special-event-ralph-barbosa-20270418",
+    "title": "Special Event: Ralph Barbosa",
+    "date": "2027-04-18",
+    "time": "2:00 AM",
+    "venue": "Helium Comedy Club",
+    "category": "Art",
+    "categories": [
+      "Art",
+      "Comedy",
+      "Food + Drink",
+      "Nightlife"
+    ],
+    "adult": false,
+    "tags": [
+      "Art",
+      "Comedy",
+      "Food + Drink",
+      "Nightlife"
+    ],
+    "event_url": "https://portland.heliumcomedy.com/shows/401327",
+    "ticket_url": "",
+    "source": "Helium Comedy Portland",
+    "source_url": "https://portland.heliumcomedy.com/",
+    "description": "One of the shyest attention hogs to ever do comedy, Ralph Barbosa ’s disarming and laid-back style has made him a stand-out on stage, on TV and as host of the Formula Bean YouTube channel with Luis Cisneros. On August 8, Ralph premiered his second hour-long st"
   },
   {
     "id": "the-neon-room-andrew-packer-20270418",

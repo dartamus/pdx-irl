@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-29T20:48:49.261186+00:00",
-  "eventCount": 410,
-  "rawFound": 309,
+  "updatedAt": "2026-12-30T23:34:16.818319+00:00",
+  "eventCount": 423,
+  "rawFound": 311,
   "duplicatesWithinFresh": 1,
   "sources": [
     {
@@ -29,7 +29,9 @@
       "candidatePages": 14,
       "pagesChecked": 14,
       "rejectedNoDirectLink": 0,
-      "errors": []
+      "errors": [
+        "404 Client Error: Not Found for url: https://portlandevents.org/tickets/high-on-fire-portland-roseland-theater"
+      ]
     },
     {
       "source": "PDX Pipeline",
@@ -37,7 +39,7 @@
       "ok": true,
       "candidatePages": 5,
       "pagesChecked": 5,
-      "rejectedNoDirectLink": 0,
+      "rejectedNoDirectLink": 2,
       "errors": [
         "404 Client Error: Not Found for url: https://www.portland5.com/arlene-schnitzer-concert-hall/events/moth-mains"
       ]
@@ -46,8 +48,8 @@
       "source": "Shuffle Dating Portland",
       "found": 0,
       "ok": true,
-      "candidatePages": 6,
-      "pagesChecked": 6,
+      "candidatePages": 8,
+      "pagesChecked": 8,
       "rejectedNoDirectLink": 0,
       "errors": []
     },
@@ -137,7 +139,7 @@
     },
     {
       "source": "FunPDX Meet People",
-      "found": 30,
+      "found": 33,
       "ok": true,
       "candidatePages": 14,
       "pagesChecked": 14,
@@ -146,7 +148,7 @@
     },
     {
       "source": "Helium Comedy Portland",
-      "found": 209,
+      "found": 208,
       "ok": true,
       "candidatePages": 10,
       "pagesChecked": 10,
@@ -163,8 +165,8 @@
       "source": "Portland5 Events",
       "found": 0,
       "ok": true,
-      "candidatePages": 14,
-      "pagesChecked": 14,
+      "candidatePages": 12,
+      "pagesChecked": 12,
       "rejectedNoDirectLink": 0,
       "errors": [
         "403 Client Error: Forbidden for url: https://portland5.evenue.net/events/BRAD",

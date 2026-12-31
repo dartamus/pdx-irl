@@ -1,253 +1,5 @@
 [
   {
-    "id": "beaverton-bike-happy-hour-20261229",
-    "title": "Beaverton Bike Happy Hour",
-    "date": "2026-12-29",
-    "time": "12:30 AM",
-    "venue": "BGs Food Cartel",
-    "category": "Art",
-    "categories": [
-      "Art",
-      "Food + Drink"
-    ],
-    "adult": false,
-    "tags": [
-      "Art",
-      "Food + Drink"
-    ],
-    "event_url": "https://www.funpdx.com/e/beaverton-bike-happy-hour-bgs-food-cartel-2026-12-28/",
-    "ticket_url": "https://shift2bikes.org/calendar/event-23115",
-    "source": "FunPDX Meet People",
-    "source_url": "https://www.funpdx.com/meet-people-portland",
-    "description": "Join us on the westside for Bike Happy Hour, hosted by Ride_Westside Meet new friends and old, hang out, grab a beverage (alcoholic or not), grab some food (optional), and let's talk bikes! Everyone welcome! Every 2nd and 4th Monday, 4:30 to 7 p.m. We are usua"
-  },
-  {
-    "id": "ridewestside-post-happy-hour-casual-ride-beaverton-20261229",
-    "title": "RideWestside: Post Happy Hour Casual Ride (Beaverton)",
-    "date": "2026-12-29",
-    "time": "3:00 AM",
-    "venue": "BGs Food Cartel",
-    "category": "Art",
-    "categories": [
-      "Art",
-      "Food + Drink"
-    ],
-    "adult": false,
-    "tags": [
-      "Art",
-      "Food + Drink"
-    ],
-    "event_url": "https://www.funpdx.com/e/ridewestside-post-happy-hour-casual-ride-beaverton-bgs-food-cartel-2026-12-28/",
-    "ticket_url": "https://shift2bikes.org/calendar/event-23139",
-    "source": "FunPDX Meet People",
-    "source_url": "https://www.funpdx.com/meet-people-portland",
-    "description": "Its a Ride after the Westside Bike Happy Hour! Meet at the BGs Food Cartel Western Bike Rack (near the SW Rose Biggi Ave entrance) Come for HH 4:30-7. Find your bike at 7, we'll ride by 7:10! This will be a casual pace loop ride exploring around Beaverton & Hi"
-  },
-  {
-    "id": "special-event-lavelle-dontae-20261229",
-    "title": "Special Event: Lavelle Dontae",
-    "date": "2026-12-29",
-    "time": "3:30 AM",
-    "venue": "Helium Comedy Club",
-    "category": "Music",
-    "categories": [
-      "Comedy",
-      "Food + Drink",
-      "Music",
-      "Nightlife"
-    ],
-    "adult": false,
-    "tags": [
-      "Comedy",
-      "Food + Drink",
-      "Music",
-      "Nightlife"
-    ],
-    "event_url": "https://portland.heliumcomedy.com/shows/395784",
-    "ticket_url": "",
-    "source": "Helium Comedy Portland",
-    "source_url": "https://portland.heliumcomedy.com/",
-    "description": "Lavelle Dontae made his comedic debut in October 2023. Since has been performing across the country, including a sold-out tour earlier this year with stops in major cities such as Atlanta, Houston, Chicago, and Fort Lauderdale. Over the summer, Lavelle was als"
-  },
-  {
-    "id": "the-neon-room-at-helium-kelly-ryan-20261229",
-    "title": "The Neon Room at Helium: Kelly Ryan",
-    "date": "2026-12-29",
-    "time": "4:00 AM",
-    "venue": "Helium Comedy Club",
-    "category": "Comedy",
-    "categories": [
-      "Comedy",
-      "Food + Drink",
-      "Nightlife"
-    ],
-    "adult": false,
-    "tags": [
-      "Comedy",
-      "Food + Drink",
-      "Nightlife"
-    ],
-    "event_url": "https://portland.heliumcomedy.com/shows/395177",
-    "ticket_url": "",
-    "source": "Helium Comedy Portland",
-    "source_url": "https://portland.heliumcomedy.com/",
-    "description": "With a home base at the legendary Hollywood Improv and a coveted spot as a Paid Regular at The Comedy Store, Kelly has cemented her status as one of the best acts in the industry. This past year, Kelly featured for Anthony Jeselnik all over the globe, from Eur"
-  },
-  {
-    "id": "karaoke-from-hell-20261229",
-    "title": "Karaoke from Hell",
-    "date": "2026-12-29",
-    "time": "5:00 AM",
-    "venue": "Dante's",
-    "category": "Music",
-    "categories": [
-      "Music"
-    ],
-    "adult": false,
-    "tags": [
-      "Music"
-    ],
-    "event_url": "https://www.funpdx.com/e/karaoke-from-hell-dantes-2026-12-28/",
-    "ticket_url": "https://www.ticketweb.com/event/karaoke-from-hell-dantes-tickets/13972364",
-    "source": "FunPDX Meet People",
-    "source_url": "https://www.funpdx.com/meet-people-portland",
-    "description": "The original live karaoke band, rocking in Portland for 25 years and counting. Come see us every Monday at Dante's!"
-  },
-  {
-    "id": "cribbage-lucky-lab-hawthorne-20261229",
-    "title": "Cribbage @ Lucky Lab Hawthorne!",
-    "date": "2026-12-29",
-    "time": "6:00 PM",
-    "venue": "Portland",
-    "category": "Other",
-    "categories": [
-      "Other"
-    ],
-    "adult": false,
-    "tags": [
-      "Other"
-    ],
-    "event_url": "https://www.meetup.com/40plus-singles-portland-vancouver/events/316397050/",
-    "ticket_url": "",
-    "source": "Meetup Portland Singles",
-    "source_url": "https://www.meetup.com/find/?keywords=singles&location=us--or--portland",
-    "description": ""
-  },
-  {
-    "id": "learn-grow-spc-book-club-20261229",
-    "title": "Learn & Grow: SPC Book Club!",
-    "date": "2026-12-29",
-    "time": "6:30 PM",
-    "venue": "Portland",
-    "category": "Singles",
-    "categories": [
-      "Art",
-      "Nightlife",
-      "Singles",
-      "Social"
-    ],
-    "adult": false,
-    "tags": [
-      "Art",
-      "Nightlife",
-      "Singles",
-      "Social"
-    ],
-    "event_url": "https://www.meetup.com/single-parents-collective/events/316789395/",
-    "ticket_url": "",
-    "source": "Meetup Portland Singles",
-    "source_url": "https://www.meetup.com/find/?keywords=singles&location=us--or--portland",
-    "description": "Our first SPC Book Club is officially happening! **Men, women, and all single parents are welcome.** No assigned reading this time — our first meetup is ab"
-  },
-  {
-    "id": "janine-harouni-20261229",
-    "title": "Janine Harouni",
-    "date": "2026-12-29",
-    "time": "7:00 PM",
-    "venue": "Helium Comedy Club - Portland",
-    "category": "Comedy",
-    "categories": [
-      "Comedy",
-      "Nightlife"
-    ],
-    "adult": false,
-    "tags": [
-      "Comedy",
-      "Nightlife"
-    ],
-    "event_url": "",
-    "ticket_url": "https://portlandevents.org/tickets/janine-harouni-portland-helium-comedy-club-portland-tuesday-december-29-2026-7-00-pm/",
-    "source": "Portland Events",
-    "source_url": "https://portlandevents.org/calendar/",
-    "description": "Comedy show: Janine Harouni at Helium Comedy Club - Portland in Portland, OR on Tue, December 29, 2026 at 7:00 PM."
-  },
-  {
-    "id": "kat-edmonson-20261229",
-    "title": "Kat Edmonson",
-    "date": "2026-12-29",
-    "time": "7:00 PM",
-    "venue": "Alberta Rose Theatre",
-    "category": "Music",
-    "categories": [
-      "Art",
-      "Music"
-    ],
-    "adult": false,
-    "tags": [
-      "Art",
-      "Music"
-    ],
-    "event_url": "",
-    "ticket_url": "https://portlandevents.org/tickets/kat-edmonson-portland-tuesday-december-29-2026-700-pm/",
-    "source": "Portland Events",
-    "source_url": "https://portlandevents.org/calendar/",
-    "description": "Concert: Kat Edmonson at Alberta Rose Theatre in Portland, OR on Tue, December 29, 2026 at 7:00 PM."
-  },
-  {
-    "id": "portland-trail-blazers-vs-brooklyn-nets-20261229",
-    "title": "Portland Trail Blazers vs. Brooklyn Nets",
-    "date": "2026-12-29",
-    "time": "7:00 PM",
-    "venue": "Moda Center at the Rose Quarter",
-    "category": "Art",
-    "categories": [
-      "Art",
-      "Outdoors",
-      "Sports"
-    ],
-    "adult": false,
-    "tags": [
-      "Art",
-      "Outdoors",
-      "Sports"
-    ],
-    "event_url": "",
-    "ticket_url": "https://portlandevents.org/tickets/portland-trail-blazers-vs-brooklyn-nets-portland-moda-center-at-the-rose-quarter-tuesday-december-29-2026-7-00-pm/",
-    "source": "Portland Events",
-    "source_url": "https://portlandevents.org/calendar/",
-    "description": "Sports event: Portland Trail Blazers vs. Brooklyn Nets at Moda Center at the Rose Quarter in Portland, OR on Tue, December 29, 2026 at 7:00 PM."
-  },
-  {
-    "id": "the-sean-holmes-band-20261229",
-    "title": "The Sean Holmes Band",
-    "date": "2026-12-29",
-    "time": "8:00 PM",
-    "venue": "Jack London Revue",
-    "category": "Music",
-    "categories": [
-      "Music"
-    ],
-    "adult": false,
-    "tags": [
-      "Music"
-    ],
-    "event_url": "",
-    "ticket_url": "https://portlandevents.org/tickets/the-sean-holmes-band-portland-jack-london-revue-tuesday-december-29-2026-8-00-pm/",
-    "source": "Portland Events",
-    "source_url": "https://portlandevents.org/calendar/",
-    "description": "Concert: The Sean Holmes Band at Jack London Revue in Portland, OR on Tue, December 29, 2026 at 8:00 PM."
-  },
-  {
     "id": "cribbage-lucky-lab-hawthorne-20261230",
     "title": "Cribbage @ Lucky Lab Hawthorne!",
     "date": "2026-12-30",
@@ -1797,6 +1549,26 @@
     "endDate": "2027-01-02"
   },
   {
+    "id": "portland-state-vikings-women-s-basketball-vs-montana-grizzlies-20270102",
+    "title": "Portland State Vikings Women's Basketball vs. Montana Grizzlies",
+    "date": "2027-01-02",
+    "time": "2:00 PM",
+    "venue": "Portland State's Viking Pavilion",
+    "category": "Sports",
+    "categories": [
+      "Sports"
+    ],
+    "adult": false,
+    "tags": [
+      "Sports"
+    ],
+    "event_url": "",
+    "ticket_url": "https://portlandevents.org/tickets/portland-state-vikings-womens-basketball-vs-montana-grizzlies-portland-portland-states-viking-pavilion-saturday-january-2-2027-2-00-pm/",
+    "source": "Portland Events",
+    "source_url": "https://portlandevents.org/calendar/",
+    "description": "Sports event: Portland State Vikings Women's Basketball vs. Montana Grizzlies at Portland State's Viking Pavilion in Portland, OR on Sat, January 2, 2027 at 2:00 PM."
+  },
+  {
     "id": "special-event-d-l-hughley-20270102",
     "title": "Special Event: D.L. Hughley",
     "date": "2027-01-02",
@@ -1892,6 +1664,72 @@
     "description": "Show: Can Can's Twas The Night Before Nutcracker at Paris Theatre - Portland in Portland, OR on Sat, January 2, 2027 at 6:30 PM."
   },
   {
+    "id": "d-l-hughley-20270102",
+    "title": "D.L. Hughley",
+    "date": "2027-01-02",
+    "time": "7:00 PM",
+    "venue": "Helium Comedy Club - Portland",
+    "category": "Comedy",
+    "categories": [
+      "Comedy",
+      "Nightlife"
+    ],
+    "adult": false,
+    "tags": [
+      "Comedy",
+      "Nightlife"
+    ],
+    "event_url": "",
+    "ticket_url": "https://portlandevents.org/tickets/dl-hughley-portland-helium-comedy-club-portland-saturday-january-2-2027-7-00-pm/",
+    "source": "Portland Events",
+    "source_url": "https://portlandevents.org/calendar/",
+    "description": "Comedy show: D.L. Hughley at Helium Comedy Club - Portland in Portland, OR on Sat, January 2, 2027 at 7:00 PM."
+  },
+  {
+    "id": "dead-in-the-den-20270102",
+    "title": "Dead In The Den",
+    "date": "2027-01-02",
+    "time": "7:00 PM",
+    "venue": "McMenamins Al's Den",
+    "category": "Music",
+    "categories": [
+      "Music"
+    ],
+    "adult": false,
+    "tags": [
+      "Music"
+    ],
+    "event_url": "",
+    "ticket_url": "https://portlandevents.org/tickets/dead-in-the-den-portland-mcmenamins-als-den-saturday-january-2-2027-7-00-pm/",
+    "source": "Portland Events",
+    "source_url": "https://portlandevents.org/calendar/",
+    "description": "Concert: Dead In The Den at McMenamins Al's Den in Portland, OR on Sat, January 2, 2027 at 7:00 PM."
+  },
+  {
+    "id": "portland-trail-blazers-vs-boston-celtics-20270102",
+    "title": "Portland Trail Blazers vs. Boston Celtics",
+    "date": "2027-01-02",
+    "time": "7:00 PM",
+    "venue": "Moda Center at the Rose Quarter",
+    "category": "Art",
+    "categories": [
+      "Art",
+      "Sports",
+      "Outdoors"
+    ],
+    "adult": false,
+    "tags": [
+      "Art",
+      "Sports",
+      "Outdoors"
+    ],
+    "event_url": "",
+    "ticket_url": "https://portlandevents.org/tickets/portland-trail-blazers-vs-boston-celtics-portland-moda-center-at-the-rose-quarter-saturday-january-2-2027-7-00-pm/",
+    "source": "Portland Events",
+    "source_url": "https://portlandevents.org/calendar/",
+    "description": "Sports event: Portland Trail Blazers vs. Boston Celtics at Moda Center at the Rose Quarter in Portland, OR on Sat, January 2, 2027 at 7:00 PM."
+  },
+  {
     "id": "hotwax-disco-glam-metal-punk-hiphop-20270102",
     "title": "HOTWAX disco~glam~metal~punk~hiphop",
     "date": "2027-01-02",
@@ -1910,6 +1748,108 @@
     "source": "FunPDX Meet People",
     "source_url": "https://www.funpdx.com/meet-people-portland",
     "description": ""
+  },
+  {
+    "id": "chronic-illness-20270102",
+    "title": "Chronic Illness",
+    "date": "2027-01-02",
+    "time": "8:00 PM",
+    "venue": "Dante's Caffe Italiano",
+    "category": "Music",
+    "categories": [
+      "Music"
+    ],
+    "adult": false,
+    "tags": [
+      "Music"
+    ],
+    "event_url": "",
+    "ticket_url": "https://portlandevents.org/tickets/chronic-illness-portland-dantes-caffe-italiano-saturday-january-2-2027-8-00-pm/",
+    "source": "Portland Events",
+    "source_url": "https://portlandevents.org/calendar/",
+    "description": "Concert: Chronic Illness at Dante's Caffe Italiano in Portland, OR on Sat, January 2, 2027 at 8:00 PM."
+  },
+  {
+    "id": "jerry-joseph-20270102",
+    "title": "Jerry Joseph",
+    "date": "2027-01-02",
+    "time": "8:00 PM",
+    "venue": "Star Theater Portland",
+    "category": "Music",
+    "categories": [
+      "Music",
+      "Art"
+    ],
+    "adult": false,
+    "tags": [
+      "Music",
+      "Art"
+    ],
+    "event_url": "",
+    "ticket_url": "https://portlandevents.org/tickets/jerry-joseph-portland-star-theater-portland-saturday-january-2-2027-8-00-pm/",
+    "source": "Portland Events",
+    "source_url": "https://portlandevents.org/calendar/",
+    "description": "Concert: Jerry Joseph at Star Theater Portland in Portland, OR on Sat, January 2, 2027 at 8:00 PM."
+  },
+  {
+    "id": "kota-dosa-20270102",
+    "title": "Kota Dosa",
+    "date": "2027-01-02",
+    "time": "8:00 PM",
+    "venue": "Jack London Revue",
+    "category": "Music",
+    "categories": [
+      "Music"
+    ],
+    "adult": false,
+    "tags": [
+      "Music"
+    ],
+    "event_url": "",
+    "ticket_url": "https://portlandevents.org/tickets/kota-dosa-portland-jack-london-revue-saturday-january-2-2027-8-00-pm/",
+    "source": "Portland Events",
+    "source_url": "https://portlandevents.org/calendar/",
+    "description": "Concert: Kota Dosa at Jack London Revue in Portland, OR on Sat, January 2, 2027 at 8:00 PM."
+  },
+  {
+    "id": "talks-to-plants-20270102",
+    "title": "Talks to Plants",
+    "date": "2027-01-02",
+    "time": "8:00 PM",
+    "venue": "McMenamins White Eagle Saloon",
+    "category": "Music",
+    "categories": [
+      "Music"
+    ],
+    "adult": false,
+    "tags": [
+      "Music"
+    ],
+    "event_url": "",
+    "ticket_url": "https://portlandevents.org/tickets/talks-to-plants-portland-mcmenamins-white-eagle-saloon-saturday-january-2-2027-8-00-pm/",
+    "source": "Portland Events",
+    "source_url": "https://portlandevents.org/calendar/",
+    "description": "Concert: Talks to Plants at McMenamins White Eagle Saloon in Portland, OR on Sat, January 2, 2027 at 8:00 PM."
+  },
+  {
+    "id": "the-disco-biscuits-20270102",
+    "title": "The Disco Biscuits",
+    "date": "2027-01-02",
+    "time": "8:00 PM",
+    "venue": "Revolution Hall - Portland",
+    "category": "Music",
+    "categories": [
+      "Music"
+    ],
+    "adult": false,
+    "tags": [
+      "Music"
+    ],
+    "event_url": "",
+    "ticket_url": "https://portlandevents.org/tickets/the-disco-biscuits-portland-revolution-hall-portland-saturday-january-2-2027-8-00-pm/",
+    "source": "Portland Events",
+    "source_url": "https://portlandevents.org/calendar/",
+    "description": "Concert: The Disco Biscuits at Revolution Hall - Portland in Portland, OR on Sat, January 2, 2027 at 8:00 PM."
   },
   {
     "id": "amble-ramble-second-wind-20270103",
@@ -2199,19 +2139,19 @@
     "venue": "Dante's",
     "category": "Music",
     "categories": [
-      "Music",
       "Art",
-      "Sports",
+      "Music",
       "Nightlife",
-      "Outdoors"
+      "Outdoors",
+      "Sports"
     ],
     "adult": false,
     "tags": [
-      "Music",
       "Art",
-      "Sports",
+      "Music",
       "Nightlife",
-      "Outdoors"
+      "Outdoors",
+      "Sports"
     ],
     "event_url": "https://www.funpdx.com/e/sinferno-cabaret-dantes-2027-01-03/",
     "ticket_url": "https://www.ticketweb.com/event/sinferno-cabaret-dantes-tickets/15149153",
@@ -3251,6 +3191,26 @@
     "endDate": "2027-01-10"
   },
   {
+    "id": "smash-disco-glam-metal-punk-hiphop-20270110",
+    "title": "SMASH disco~glam~metal~punk-hiphop",
+    "date": "2027-01-10",
+    "time": "7:55 AM",
+    "venue": "Dante's",
+    "category": "Other",
+    "categories": [
+      "Other"
+    ],
+    "adult": false,
+    "tags": [
+      "Other"
+    ],
+    "event_url": "https://www.funpdx.com/e/smash-disco-glam-metal-punk-hiphop-dantes-2027-01-09/",
+    "ticket_url": "https://www.ticketweb.com/event/smash-discoglammetalpunk-hiphop-dantes-tickets/15151033",
+    "source": "FunPDX Meet People",
+    "source_url": "https://www.funpdx.com/meet-people-portland",
+    "description": ""
+  },
+  {
     "id": "sunday-funday-drag-brunch-at-darcelle-xv-20270110",
     "title": "Sunday Funday Drag Brunch at Darcelle XV",
     "date": "2027-01-10",
@@ -3258,15 +3218,15 @@
     "venue": "Darcelle XV & Co.",
     "category": "Sports",
     "categories": [
-      "Sports",
       "Nightlife",
-      "Outdoors"
+      "Outdoors",
+      "Sports"
     ],
     "adult": false,
     "tags": [
-      "Sports",
       "Nightlife",
-      "Outdoors"
+      "Outdoors",
+      "Sports"
     ],
     "event_url": "https://www.funpdx.com/e/sunday-funday-drag-brunch-at-darcelle-xv-2027-01-10/",
     "ticket_url": "",
@@ -3423,14 +3383,14 @@
     "category": "Music",
     "categories": [
       "Music",
-      "Sports",
-      "Outdoors"
+      "Outdoors",
+      "Sports"
     ],
     "adult": false,
     "tags": [
       "Music",
-      "Sports",
-      "Outdoors"
+      "Outdoors",
+      "Sports"
     ],
     "event_url": "https://www.funpdx.com/e/sunday-night-open-mic-at-laurelthirst-laurelthirst-public-house-2027-01-10/",
     "ticket_url": "",
@@ -3514,17 +3474,17 @@
     "venue": "Portland",
     "category": "Singles",
     "categories": [
-      "Singles",
-      "Social",
       "Art",
-      "Nightlife"
+      "Nightlife",
+      "Singles",
+      "Social"
     ],
     "adult": false,
     "tags": [
-      "Social",
-      "Singles",
       "Art",
-      "Nightlife"
+      "Nightlife",
+      "Singles",
+      "Social"
     ],
     "event_url": "https://www.meetup.com/single-parents-collective/events/317116790/",
     "ticket_url": "",
@@ -3540,19 +3500,19 @@
     "venue": "Portland",
     "category": "Singles",
     "categories": [
+      "Art",
+      "Nightlife",
       "Singles",
       "Social",
-      "Art",
-      "Sports",
-      "Nightlife"
+      "Sports"
     ],
     "adult": false,
     "tags": [
-      "Social",
-      "Singles",
       "Art",
-      "Sports",
-      "Nightlife"
+      "Nightlife",
+      "Singles",
+      "Social",
+      "Sports"
     ],
     "event_url": "https://www.meetup.com/single-parents-collective/events/317116790/",
     "ticket_url": "",
@@ -3588,12 +3548,14 @@
     "venue": "Helium Comedy Club",
     "category": "Comedy",
     "categories": [
+      "Art",
       "Comedy",
       "Food + Drink",
       "Nightlife"
     ],
     "adult": false,
     "tags": [
+      "Art",
       "Comedy",
       "Food + Drink",
       "Nightlife"
@@ -3760,17 +3722,17 @@
     "venue": "Delta Cafe",
     "category": "Music",
     "categories": [
-      "Social",
-      "Music",
       "Food + Drink",
-      "Nightlife"
+      "Music",
+      "Nightlife",
+      "Social"
     ],
     "adult": false,
     "tags": [
-      "Music",
-      "Social",
       "Food + Drink",
-      "Nightlife"
+      "Music",
+      "Nightlife",
+      "Social"
     ],
     "event_url": "https://www.meetup.com/pdx-social-club/events/317186923/",
     "ticket_url": "",
@@ -3848,6 +3810,26 @@
     "endDate": "2027-01-15"
   },
   {
+    "id": "bar-social-20270116",
+    "title": "Bar Social",
+    "date": "2027-01-16",
+    "time": "2:00 AM",
+    "venue": "Portland",
+    "category": "Social",
+    "categories": [
+      "Social"
+    ],
+    "adult": false,
+    "tags": [
+      "Social"
+    ],
+    "event_url": "https://www.meetup.com/pdx-poly-community/events/316669249/",
+    "ticket_url": "",
+    "source": "Meetup Portland Singles",
+    "source_url": "https://www.meetup.com/find/?keywords=singles&location=us--or--portland",
+    "description": ""
+  },
+  {
     "id": "helium-presents-liam-cullagh-20270116",
     "title": "Helium Presents: Liam Cullagh",
     "date": "2027-01-16",
@@ -3857,6 +3839,7 @@
     "categories": [
       "Art",
       "Comedy",
+      "Food + Drink",
       "Music",
       "Nightlife"
     ],
@@ -3864,6 +3847,7 @@
     "tags": [
       "Art",
       "Comedy",
+      "Food + Drink",
       "Music",
       "Nightlife"
     ],
@@ -3898,6 +3882,34 @@
     "source": "Helium Comedy Portland",
     "source_url": "https://portland.heliumcomedy.com/",
     "description": "Cactus Tate is a fearless performer who tackles taboo topics with wit and charm, winning over audiences with her refreshing honesty and undeniable charisma. Known for her bold approach and unique perspective, she effortlessly navigates through sensitive subjec"
+  },
+  {
+    "id": "read-strangers-by-belle-burden-20270116",
+    "title": "Read Strangers by Belle Burden",
+    "date": "2027-01-16",
+    "time": "5:30 PM",
+    "venue": "Elephants on Corbett",
+    "category": "Music",
+    "categories": [
+      "Music",
+      "Art",
+      "Sports",
+      "Food + Drink",
+      "Weird"
+    ],
+    "adult": false,
+    "tags": [
+      "Music",
+      "Art",
+      "Sports",
+      "Food + Drink",
+      "Weird"
+    ],
+    "event_url": "https://www.meetup.com/middle-aged-punk-rock-book-club-meetup/events/317557102/",
+    "ticket_url": "",
+    "source": "Meetup Portland Singles",
+    "source_url": "https://www.meetup.com/find/?keywords=singles&location=us--or--portland",
+    "description": "Hello Middle-Aged Punk Rock Women! For January, we've got a non-fiction memoir from a fellow middle-aged traveler. **“Riveting . . . examines the very nature of intimacy.”—Joyce Carol Oates** *Strangers: A Memoir of Marriage* by Belle Burden is a recently-publ"
   },
   {
     "id": "west-side-in-person-life-beyond-breakup-divorce-support-group-20270116",
@@ -4022,6 +4034,7 @@
     "categories": [
       "Art",
       "Comedy",
+      "Food + Drink",
       "Music",
       "Nightlife"
     ],
@@ -4029,6 +4042,7 @@
     "tags": [
       "Art",
       "Comedy",
+      "Food + Drink",
       "Music",
       "Nightlife"
     ],
@@ -4098,6 +4112,7 @@
     "venue": "Helium Comedy Club",
     "category": "Sports",
     "categories": [
+      "Art",
       "Comedy",
       "Food + Drink",
       "Nightlife",
@@ -4106,6 +4121,7 @@
     ],
     "adult": false,
     "tags": [
+      "Art",
       "Comedy",
       "Food + Drink",
       "Nightlife",
@@ -4264,6 +4280,7 @@
     "categories": [
       "Art",
       "Comedy",
+      "Food + Drink",
       "Music",
       "Nightlife"
     ],
@@ -4271,6 +4288,7 @@
     "tags": [
       "Art",
       "Comedy",
+      "Food + Drink",
       "Music",
       "Nightlife"
     ],
@@ -5612,6 +5630,26 @@
     "source": "Helium Comedy Portland",
     "source_url": "https://portland.heliumcomedy.com/",
     "description": "Vlad Caamaño is a standup, writer, and actor from the Bronx, NY. After his stand out performance as a New Face at Montreal’s Just for Laughs in 2015, Vlad co-wrote and starred in his pilot \"A Bronx Life\" for NBC and WBTV. He’s also made appearances on Comedy C"
+  },
+  {
+    "id": "hotwax-disco-glam-metal-punk-hiphop-20270206",
+    "title": "HOTWAX disco~glam~metal~punk~hiphop",
+    "date": "2027-02-06",
+    "time": "7:55 AM",
+    "venue": "Dante's",
+    "category": "Other",
+    "categories": [
+      "Other"
+    ],
+    "adult": false,
+    "tags": [
+      "Other"
+    ],
+    "event_url": "https://www.funpdx.com/e/hotwax-disco-glam-metal-punk-hiphop-dantes-2027-02-05/",
+    "ticket_url": "https://www.ticketweb.com/event/hotwax-discoglammetalpunkhiphop-dantes-tickets/15150763",
+    "source": "FunPDX Meet People",
+    "source_url": "https://www.funpdx.com/meet-people-portland",
+    "description": ""
   },
   {
     "id": "special-event-martin-amini-20270207",
@@ -7806,19 +7844,19 @@
     "venue": "Helium Comedy Club",
     "category": "Sports",
     "categories": [
-      "Sports",
       "Comedy",
       "Food + Drink",
       "Nightlife",
-      "Outdoors"
+      "Outdoors",
+      "Sports"
     ],
     "adult": false,
     "tags": [
-      "Sports",
       "Comedy",
       "Food + Drink",
       "Nightlife",
-      "Outdoors"
+      "Outdoors",
+      "Sports"
     ],
     "event_url": "https://portland.heliumcomedy.com/shows/402432",
     "ticket_url": "",

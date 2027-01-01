@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2027-01-01T02:44:56.529162+00:00",
-  "eventCount": 427,
-  "rawFound": 309,
+  "updatedAt": "2027-01-01T20:53:53.738278+00:00",
+  "eventCount": 435,
+  "rawFound": 308,
   "duplicatesWithinFresh": 1,
   "sources": [
     {
@@ -98,7 +98,7 @@
     },
     {
       "source": "Crystal Ballroom",
-      "found": 7,
+      "found": 8,
       "ok": true,
       "candidatePages": 14,
       "pagesChecked": 14,
@@ -128,7 +128,7 @@
     },
     {
       "source": "Meetup Portland Singles",
-      "found": 30,
+      "found": 31,
       "ok": true,
       "candidatePages": 14,
       "pagesChecked": 14,
@@ -137,7 +137,7 @@
     },
     {
       "source": "FunPDX Meet People",
-      "found": 34,
+      "found": 33,
       "ok": true,
       "candidatePages": 14,
       "pagesChecked": 14,
@@ -146,10 +146,10 @@
     },
     {
       "source": "Helium Comedy Portland",
-      "found": 208,
+      "found": 206,
       "ok": true,
-      "candidatePages": 10,
-      "pagesChecked": 10,
+      "candidatePages": 12,
+      "pagesChecked": 12,
       "rejectedNoDirectLink": 0,
       "errors": []
     },
@@ -163,12 +163,13 @@
       "source": "Portland5 Events",
       "found": 0,
       "ok": true,
-      "candidatePages": 12,
-      "pagesChecked": 12,
+      "candidatePages": 13,
+      "pagesChecked": 13,
       "rejectedNoDirectLink": 0,
       "errors": [
+        "403 Client Error: Forbidden for url: https://portland5.evenue.net/events/BRAD",
         "403 Client Error: Forbidden for url: https://portland5.evenue.net/events/JCOOK",
-        "403 Client Error: Forbidden for url: https://portland5.evenue.net/events/BRAD"
+        "403 Client Error: Forbidden for url: https://portland5.evenue.net/events/IGLAZER"
       ]
     }
   ]

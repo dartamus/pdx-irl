@@ -1943,14 +1943,14 @@
     "venue": "Star Theater Portland",
     "category": "Music",
     "categories": [
-      "Music",
       "Art",
+      "Music",
       "Nightlife"
     ],
     "adult": false,
     "tags": [
-      "Music",
       "Art",
+      "Music",
       "Nightlife"
     ],
     "event_url": "",
@@ -2145,20 +2145,40 @@
     "category": "Art",
     "categories": [
       "Art",
-      "Sports",
-      "Outdoors"
+      "Outdoors",
+      "Sports"
     ],
     "adult": false,
     "tags": [
       "Art",
-      "Sports",
-      "Outdoors"
+      "Outdoors",
+      "Sports"
     ],
     "event_url": "",
     "ticket_url": "https://portlandevents.org/tickets/portland-trail-blazers-vs-new-york-knicks-portland-moda-center-at-the-rose-quarter-monday-january-4-2027-7-00-pm/",
     "source": "Portland Events",
     "source_url": "https://portlandevents.org/calendar/",
     "description": "Sports event: Portland Trail Blazers vs. New York Knicks at Moda Center at the Rose Quarter in Portland, OR on Mon, January 4, 2027 at 7:00 PM."
+  },
+  {
+    "id": "karaoke-from-hell-20270104",
+    "title": "Karaoke From Hell",
+    "date": "2027-01-04",
+    "time": "9:00 PM",
+    "venue": "Dante's Caffe Italiano",
+    "category": "Music",
+    "categories": [
+      "Music"
+    ],
+    "adult": false,
+    "tags": [
+      "Music"
+    ],
+    "event_url": "",
+    "ticket_url": "https://portlandevents.org/tickets/karaoke-from-hell-portland-dantes-caffe-italiano-monday-january-4-2027-9-00-pm/",
+    "source": "Portland Events",
+    "source_url": "https://portlandevents.org/calendar/",
+    "description": "Concert: Karaoke From Hell at Dante's Caffe Italiano in Portland, OR on Mon, January 4, 2027 at 9:00 PM."
   },
   {
     "id": "meetsies-singles-social-get-to-know-you-20270105",
@@ -2353,6 +2373,28 @@
     "endDate": "2027-01-06"
   },
   {
+    "id": "francisco-ramos-20270106",
+    "title": "Francisco Ramos",
+    "date": "2027-01-06",
+    "time": "7:00 PM",
+    "venue": "Helium Comedy Club - Portland",
+    "category": "Comedy",
+    "categories": [
+      "Comedy",
+      "Nightlife"
+    ],
+    "adult": false,
+    "tags": [
+      "Comedy",
+      "Nightlife"
+    ],
+    "event_url": "",
+    "ticket_url": "https://portlandevents.org/tickets/francisco-ramos-portland-helium-comedy-club-portland-wednesday-january-6-2027-7-00-pm/",
+    "source": "Portland Events",
+    "source_url": "https://portlandevents.org/calendar/",
+    "description": "Comedy show: Francisco Ramos at Helium Comedy Club - Portland in Portland, OR on Wed, January 6, 2027 at 7:00 PM."
+  },
+  {
     "id": "portland-pilots-vs-pacific-tigers-20270106",
     "title": "Portland Pilots vs. Pacific Tigers",
     "date": "2027-01-06",
@@ -2371,6 +2413,26 @@
     "source": "Portland Events",
     "source_url": "https://portlandevents.org/calendar/",
     "description": "Sports event: Portland Pilots vs. Pacific Tigers at Earle A. Chiles Center in Portland, OR on Wed, January 6, 2027 at 7:00 PM."
+  },
+  {
+    "id": "beauty-and-the-beast-20270106",
+    "title": "Beauty and The Beast",
+    "date": "2027-01-06",
+    "time": "7:30 PM",
+    "venue": "Keller Auditorium",
+    "category": "Other",
+    "categories": [
+      "Other"
+    ],
+    "adult": false,
+    "tags": [
+      "Other"
+    ],
+    "event_url": "",
+    "ticket_url": "https://portlandevents.org/tickets/beauty-and-the-beast-portland-wednesday-january-6-2027-730-pm/",
+    "source": "Portland Events",
+    "source_url": "https://portlandevents.org/calendar/",
+    "description": "Show: Beauty and The Beast at Keller Auditorium in Portland, OR on Wed, January 6, 2027 at 7:30 PM."
   },
   {
     "id": "madam-cooper-s-country-cabaret-20270106",
@@ -2393,6 +2455,26 @@
     "source": "Portland Events",
     "source_url": "https://portlandevents.org/calendar/",
     "description": "Live event: Madam Cooper's Country Cabaret at Showdown Saloon in Portland, OR on Wed, January 6, 2027 at 8:00 PM."
+  },
+  {
+    "id": "mike-dillon-band-20270106",
+    "title": "Mike Dillon Band",
+    "date": "2027-01-06",
+    "time": "8:00 PM",
+    "venue": "Jack London Revue",
+    "category": "Music",
+    "categories": [
+      "Music"
+    ],
+    "adult": false,
+    "tags": [
+      "Music"
+    ],
+    "event_url": "",
+    "ticket_url": "https://portlandevents.org/tickets/mike-dillon-band-portland-jack-london-revue-wednesday-january-6-2027-8-00-pm/",
+    "source": "Portland Events",
+    "source_url": "https://portlandevents.org/calendar/",
+    "description": "Concert: Mike Dillon Band at Jack London Revue in Portland, OR on Wed, January 6, 2027 at 8:00 PM."
   },
   {
     "id": "new-year-speed-dating-in-north-east-cityswoon-ages-50-65-20270106",
@@ -3419,14 +3501,14 @@
     "venue": "Suki's Bar",
     "category": "Music",
     "categories": [
-      "Music",
       "Art",
+      "Music",
       "Nightlife"
     ],
     "adult": false,
     "tags": [
-      "Music",
       "Art",
+      "Music",
       "Nightlife"
     ],
     "event_url": "https://www.funpdx.com/e/drag-aoke-at-sukis-bar-2027-01-10/",
@@ -4438,6 +4520,30 @@
     "description": "This event is for singles ages 45-60. To create the best possible matches and experience for everyone attending, registrations are limited to this age range. Tickets purchased by those outside the age range may be canceled and refunded at the organizer’s discr"
   },
   {
+    "id": "single-to-soulmate-90-minute-free-masterclass-for-women-20270119",
+    "title": "'Single To Soulmate!' - 90 Minute Free Masterclass for Women",
+    "date": "2027-01-19",
+    "time": "5:00 PM",
+    "venue": "Portland",
+    "category": "Singles",
+    "categories": [
+      "Singles",
+      "Social",
+      "Art"
+    ],
+    "adult": false,
+    "tags": [
+      "Singles",
+      "Art",
+      "Social"
+    ],
+    "event_url": "https://www.meetup.com/conscious-women-manifesting-abundance-portland/events/317917496/",
+    "ticket_url": "",
+    "source": "Meetup Portland Singles",
+    "source_url": "https://www.meetup.com/find/?keywords=singles&location=us--or--portland",
+    "description": "You know it's time to do something different to bring in your 'person'..? ⁣ You watch others find their partners and wonder when it is going to be your tur"
+  },
+  {
     "id": "so-you-want-to-write-a-novel-developing-an-idea-tuesday-20270119",
     "title": "So You Want to Write a Novel:  Developing an Idea (Tuesday)",
     "date": "2027-01-19",
@@ -4456,6 +4562,32 @@
     "source": "Eventbrite Portland Speed Dating",
     "source_url": "https://www.eventbrite.com/d/or--portland/speed-dating/",
     "description": "Every novel begins with a spark. Understand where ideas come from and how to develop and shape them."
+  },
+  {
+    "id": "single-to-soulmate-90-minute-free-masterclass-for-women-20270120",
+    "title": "'Single To Soulmate!' - 90 Minute Free Masterclass for Women",
+    "date": "2027-01-20",
+    "time": "1:00 AM",
+    "venue": "Portland",
+    "category": "Singles",
+    "categories": [
+      "Singles",
+      "Social",
+      "Art",
+      "Sports"
+    ],
+    "adult": false,
+    "tags": [
+      "Singles",
+      "Art",
+      "Sports",
+      "Social"
+    ],
+    "event_url": "https://www.meetup.com/conscious-women-manifesting-abundance-portland/events/317917496/",
+    "ticket_url": "",
+    "source": "Meetup Portland Singles",
+    "source_url": "https://www.meetup.com/find/?keywords=singles&location=us--or--portland",
+    "description": "You know it's time to do something different to bring in your 'person'..? ⁣ You watch others find their partners and wonder when it is going to be your turn. ⁣ I've met and spoken to thousands of singles who are over being single, but unsure how to change thin"
   },
   {
     "id": "special-event-kevin-james-thornton-20270120",
@@ -5186,6 +5318,28 @@
     "description": "Austin Kress aka STONEY MCBLAZE is a Los Angeles-based comedian. Austin was recently a featured comedian at the Asheville Comedy Festival. He recently starred in a viral commercial for Toon Blast opposite Giancarlo Esposito. He was a correspondent for the X GA"
   },
   {
+    "id": "portland-8217-s-folk-festival-20270129",
+    "title": "Portland’s Folk Festival",
+    "date": "2027-01-29",
+    "time": "6:00 PM",
+    "venue": "Portland",
+    "category": "Music",
+    "categories": [
+      "Music",
+      "Art"
+    ],
+    "adult": false,
+    "tags": [
+      "Music",
+      "Art"
+    ],
+    "event_url": "https://www.crystalballroompdx.com/events/276751-portlands-folk-festival/",
+    "ticket_url": "",
+    "source": "Crystal Ballroom",
+    "source_url": "https://www.crystalballroompdx.com/",
+    "description": "An annual celebration of folk and Americana music showcasing 30 local and national artists hosted by the historic Crystal Ballroom. More information on Portland’s Folk Festival’s website! Portland’s Folk Festival…"
+  },
+  {
     "id": "special-event-ralph-barbosa-20270130",
     "title": "Special Event: Ralph Barbosa",
     "date": "2027-01-30",
@@ -5210,6 +5364,28 @@
     "source": "Helium Comedy Portland",
     "source_url": "https://portland.heliumcomedy.com/",
     "description": "One of the shyest attention hogs to ever do comedy, Ralph Barbosa ’s disarming and laid-back style has made him a stand-out on stage, on TV and as host of the Formula Bean YouTube channel with Luis Cisneros. On August 8, Ralph premiered his second hour-long st"
+  },
+  {
+    "id": "portland-8217-s-folk-festival-20270130",
+    "title": "Portland’s Folk Festival",
+    "date": "2027-01-30",
+    "time": "3:00 PM",
+    "venue": "Portland",
+    "category": "Music",
+    "categories": [
+      "Music",
+      "Art"
+    ],
+    "adult": false,
+    "tags": [
+      "Music",
+      "Art"
+    ],
+    "event_url": "https://www.crystalballroompdx.com/events/276749-portlands-folk-festival/",
+    "ticket_url": "",
+    "source": "Crystal Ballroom",
+    "source_url": "https://www.crystalballroompdx.com/",
+    "description": "An annual celebration of folk and Americana music showcasing 30 local and national artists hosted by the historic Crystal Ballroom. More information on Portland’s Folk Festival’s website! Portland’s Folk Festival…"
   },
   {
     "id": "the-neon-room-reg-thomas-20270130",

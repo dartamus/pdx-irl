@@ -1,878 +1,5 @@
 [
   {
-    "id": "dj-mandy-20261231",
-    "title": "DJ Mandy",
-    "date": "2026-12-31",
-    "time": "10:00 PM",
-    "venue": "45 East",
-    "category": "Music",
-    "categories": [
-      "Music"
-    ],
-    "adult": false,
-    "tags": [
-      "Music"
-    ],
-    "event_url": "",
-    "ticket_url": "https://portlandevents.org/tickets/dj-mandy-portland-45-east-thursday-december-31-2026-10-00-pm/",
-    "source": "Portland Events",
-    "source_url": "https://portlandevents.org/calendar/",
-    "description": "Concert: DJ Mandy at 45 East in Portland, OR on Thu, December 31, 2026 at 10:00 PM."
-  },
-  {
-    "id": "portland-state-vikings-women-s-basketball-vs-montana-state-bobcats-20261231",
-    "title": "Portland State Vikings Women's Basketball vs. Montana State Bobcats",
-    "date": "2026-12-31",
-    "time": "2:00 PM",
-    "venue": "Portland State's Viking Pavilion",
-    "category": "Sports",
-    "categories": [
-      "Sports"
-    ],
-    "adult": false,
-    "tags": [
-      "Sports"
-    ],
-    "event_url": "",
-    "ticket_url": "https://portlandevents.org/tickets/portland-state-vikings-womens-basketball-vs-montana-state-bobcats-portland-portland-states-viking-pavilion-thursday-december-31-2026-2-00-pm/",
-    "source": "Portland Events",
-    "source_url": "https://portlandevents.org/calendar/",
-    "description": "Sports event: Portland State Vikings Women's Basketball vs. Montana State Bobcats at Portland State's Viking Pavilion in Portland, OR on Thu, December 31, 2026 at 2:00 PM."
-  },
-  {
-    "id": "b-side-records-vintage-open-mic-all-ages-all-formats-20261231",
-    "title": "B-Side Records & Vintage Open Mic: All Ages, All Formats",
-    "date": "2026-12-31",
-    "time": "2:30 AM",
-    "venue": "B-Side Records & Vintage: Milwaukie",
-    "category": "Music",
-    "categories": [
-      "Art",
-      "Comedy",
-      "Music",
-      "Outdoors"
-    ],
-    "adult": false,
-    "tags": [
-      "Art",
-      "Comedy",
-      "Music",
-      "Outdoors"
-    ],
-    "event_url": "https://www.funpdx.com/e/b-side-records-and-vintage-open-mic-all-ages-all-2026-12-30/",
-    "ticket_url": "https://pdxparent.com/event-single/b-side-records-vintage-open-mic-all-ages-all-formats/2026-12-30/",
-    "source": "FunPDX Meet People",
-    "source_url": "https://www.funpdx.com/meet-people-portland",
-    "description": "Free! Weekly OPEN MIC for all ages and all formats. Youth musicians are encouraged to attend! Musicians, vocalists, comedians, poetry, spoken word, full bands, storytellers, and more! Join us for the B-Side Records & Vintage Open Mic at 6:30pm on Wednesdays ev",
-    "endDate": "2026-12-31"
-  },
-  {
-    "id": "untapped-trivia-at-bye-and-bye-20261231",
-    "title": "Untapped Trivia at Bye and Bye",
-    "date": "2026-12-31",
-    "time": "3:00 AM",
-    "venue": "The Bye and Bye",
-    "category": "Social",
-    "categories": [
-      "Social"
-    ],
-    "adult": false,
-    "tags": [
-      "Social"
-    ],
-    "event_url": "https://www.funpdx.com/e/untapped-trivia-at-bye-and-bye-2026-12-30/",
-    "ticket_url": "",
-    "source": "FunPDX Meet People",
-    "source_url": "https://www.funpdx.com/meet-people-portland",
-    "description": "Free trivia every Wednesday at the Bye and Bye, the longtime Alberta Street vegan bar. Voted one of Portland's best trivia nights.",
-    "endDate": "2026-12-31"
-  },
-  {
-    "id": "untapped-trivia-at-von-ebert-mississippi-20261231",
-    "title": "Untapped Trivia at Von Ebert Mississippi",
-    "date": "2026-12-31",
-    "time": "3:00 AM",
-    "venue": "Von Ebert Brewing â Mississippi",
-    "category": "Social",
-    "categories": [
-      "Social"
-    ],
-    "adult": false,
-    "tags": [
-      "Social"
-    ],
-    "event_url": "https://www.funpdx.com/e/untapped-trivia-at-von-ebert-mississippi-von-ebert-brewing-mississippi-2026-12-30/",
-    "ticket_url": "",
-    "source": "FunPDX Meet People",
-    "source_url": "https://www.funpdx.com/meet-people-portland",
-    "description": "Free weekly trivia at Von Ebert Brewing's N. Mississippi Ave. taproom.",
-    "endDate": "2026-12-31"
-  },
-  {
-    "id": "can-can-s-twas-the-night-before-nutcracker-20261231",
-    "title": "Can Can's Twas The Night Before Nutcracker",
-    "date": "2026-12-31",
-    "time": "5:00 PM",
-    "venue": "Paris Theatre - Portland",
-    "category": "Art",
-    "categories": [
-      "Art"
-    ],
-    "adult": false,
-    "tags": [
-      "Art"
-    ],
-    "event_url": "https://portlandevents.org/shows/can-cans-twas-the-night-before-nutcracker/",
-    "ticket_url": "https://portlandevents.org/tickets/can-cans-twas-the-night-before-nutcracker-portland-thursday-december-31-2026-500-pm/",
-    "source": "Portland Events",
-    "source_url": "https://portlandevents.org/calendar/",
-    "description": "Show: Can Can's Twas The Night Before Nutcracker at Paris Theatre - Portland in Portland, OR on Thu, December 31, 2026 at 11:00 PM."
-  },
-  {
-    "id": "portland-winterhawks-vs-edmonton-oil-kings-20261231",
-    "title": "Portland Winterhawks vs. Edmonton Oil Kings",
-    "date": "2026-12-31",
-    "time": "5:00 PM",
-    "venue": "Portland Veterans Memorial Coliseum",
-    "category": "Sports",
-    "categories": [
-      "Sports"
-    ],
-    "adult": false,
-    "tags": [
-      "Sports"
-    ],
-    "event_url": "",
-    "ticket_url": "https://portlandevents.org/tickets/portland-winterhawks-vs-edmonton-oil-kings-portland-thursday-december-31-2026-500-pm/",
-    "source": "Portland Events",
-    "source_url": "https://portlandevents.org/calendar/",
-    "description": "Sports event: Portland Winterhawks vs. Edmonton Oil Kings at Portland Veterans Memorial Coliseum in Portland, OR on Thu, December 31, 2026 at 5:00 PM."
-  },
-  {
-    "id": "new-year-s-eve-dinner-at-hudson-s-bar-grill-20261231",
-    "title": "New Year's Eve Dinner at Hudson's Bar & Grill",
-    "date": "2026-12-31",
-    "time": "6:15 PM",
-    "venue": "Portland",
-    "category": "Food + Drink",
-    "categories": [
-      "Food + Drink"
-    ],
-    "adult": false,
-    "tags": [
-      "Food + Drink"
-    ],
-    "event_url": "https://www.meetup.com/social-singles-50-meetup/events/317584548/",
-    "ticket_url": "",
-    "source": "Meetup Portland Singles",
-    "source_url": "https://www.meetup.com/find/?keywords=singles&location=us--or--portland",
-    "description": ""
-  },
-  {
-    "id": "postpartum-yoga-babies-welcome-20261231",
-    "title": "Postpartum Yoga (babies welcome)",
-    "date": "2026-12-31",
-    "time": "6:30 PM",
-    "venue": "Bhakti Yoga Movement Center",
-    "category": "Art",
-    "categories": [
-      "Art"
-    ],
-    "adult": false,
-    "tags": [
-      "Art"
-    ],
-    "event_url": "https://www.funpdx.com/e/postpartum-yoga-babies-welcome-bhakti-yoga-movement-center-2026-12-31/",
-    "ticket_url": "",
-    "source": "FunPDX Meet People",
-    "source_url": "https://www.funpdx.com/meet-people-portland",
-    "description": "This class is designed for folks who are at least 4 weeks postpartum and uses yoga and rehabilitative exercises to regain core strength, relieve pelvic floor imbalances, ease neck and back tension. Class starts with a check-in that fosters community and helps ",
-    "endDate": "2026-12-31"
-  },
-  {
-    "id": "thursday-mix-mingle-paymaster-lounge-20261231",
-    "title": "Thursday Mix & Mingle @ Paymaster Lounge",
-    "date": "2026-12-31",
-    "time": "6:30 PM",
-    "venue": "Paymaster Lounge",
-    "category": "Other",
-    "categories": [
-      "Other"
-    ],
-    "adult": false,
-    "tags": [
-      "Other"
-    ],
-    "event_url": "https://www.meetup.com/mixandminglepdx/events/317584865/",
-    "ticket_url": "",
-    "source": "Meetup Portland Singles",
-    "source_url": "https://www.meetup.com/find/?keywords=singles&location=us--or--portland",
-    "description": "**Follow us on IG @mixandminglepdx for event updates and stories!** **\\* Sponsorship requests: mixandminglegroup@gmail.com \\*** Find friends to build your"
-  },
-  {
-    "id": "logan-guntzelman-20261231",
-    "title": "Logan Guntzelman",
-    "date": "2026-12-31",
-    "time": "7:00 PM",
-    "venue": "Neon Room at Helium Comedy Club - Portland",
-    "category": "Comedy",
-    "categories": [
-      "Comedy",
-      "Nightlife"
-    ],
-    "adult": false,
-    "tags": [
-      "Comedy",
-      "Nightlife"
-    ],
-    "event_url": "",
-    "ticket_url": "https://portlandevents.org/tickets/logan-guntzelman-portland-neon-room-at-helium-comedy-club-portland-thursday-december-31-2026-7-00-pm/",
-    "source": "Portland Events",
-    "source_url": "https://portlandevents.org/calendar/",
-    "description": "Comedy show: Logan Guntzelman at Neon Room at Helium Comedy Club - Portland in Portland, OR on Thu, December 31, 2026 at 7:00 PM."
-  },
-  {
-    "id": "sticky-wicket-nye-party-20261231",
-    "title": "Sticky Wicket NYE Party",
-    "date": "2026-12-31",
-    "time": "7:00 PM",
-    "venue": "Sticky Wicket",
-    "category": "Music",
-    "categories": [
-      "Art",
-      "Music"
-    ],
-    "adult": false,
-    "tags": [
-      "Art",
-      "Music"
-    ],
-    "event_url": "https://www.eventbrite.com/e/sticky-wicket-nye-party-tickets-2007054396729",
-    "ticket_url": "https://www.eventbrite.com/e/sticky-wicket-nye-party-tickets-2007054396729",
-    "source": "PDX Pipeline",
-    "source_url": "https://www.pdxpipeline.com/",
-    "description": "New Years Eve Party at Sticky Wicket with Live DJs. $5 in advance on Eventbrite. $10 tickets at the door."
-  },
-  {
-    "id": "greg-fitzsimmons-20261231",
-    "title": "Greg Fitzsimmons",
-    "date": "2026-12-31",
-    "time": "7:30 PM",
-    "venue": "Helium Comedy Club - Portland",
-    "category": "Comedy",
-    "categories": [
-      "Comedy",
-      "Nightlife"
-    ],
-    "adult": false,
-    "tags": [
-      "Comedy",
-      "Nightlife"
-    ],
-    "event_url": "",
-    "ticket_url": "https://portlandevents.org/tickets/greg-fitzsimmons-portland-helium-comedy-club-portland-thursday-december-31-2026-7-30-pm/",
-    "source": "Portland Events",
-    "source_url": "https://portlandevents.org/calendar/",
-    "description": "Comedy show: Greg Fitzsimmons at Helium Comedy Club - Portland in Portland, OR on Thu, December 31, 2026 at 7:30 PM."
-  },
-  {
-    "id": "oregon-symphony-new-year-s-eve-with-beethoven-s-ninth-20261231",
-    "title": "Oregon Symphony: New Year's Eve with Beethoven's Ninth",
-    "date": "2026-12-31",
-    "time": "7:30 PM",
-    "venue": "Arlene Schnitzer Concert Hall",
-    "category": "Music",
-    "categories": [
-      "Music"
-    ],
-    "adult": false,
-    "tags": [
-      "Music"
-    ],
-    "event_url": "",
-    "ticket_url": "https://portlandevents.org/tickets/oregon-symphony-new-years-eve-with-beethovens-ninth-portland-thursday-december-31-2026-730-pm/",
-    "source": "Portland Events",
-    "source_url": "https://portlandevents.org/calendar/",
-    "description": "Concert: Oregon Symphony: New Year's Eve with Beethoven's Ninth at Arlene Schnitzer Concert Hall in Portland, OR on Thu, December 31, 2026 at 7:30 PM."
-  },
-  {
-    "id": "blade-rave-a-vampire-themed-rave-20261231",
-    "title": "Blade Rave - A Vampire Themed Rave",
-    "date": "2026-12-31",
-    "time": "8:00 PM",
-    "venue": "Hawthorne Theatre",
-    "category": "Music",
-    "categories": [
-      "Art",
-      "Music"
-    ],
-    "adult": false,
-    "tags": [
-      "Art",
-      "Music"
-    ],
-    "event_url": "",
-    "ticket_url": "https://portlandevents.org/tickets/blade-rave-a-vampire-themed-rave-portland-hawthorne-theatre-thursday-december-31-2026-8-00-pm/",
-    "source": "Portland Events",
-    "source_url": "https://portlandevents.org/calendar/",
-    "description": "Concert: Blade Rave - A Vampire Themed Rave at Hawthorne Theatre in Portland, OR on Thu, December 31, 2026 at 8:00 PM."
-  },
-  {
-    "id": "flashback-new-years-eve-20261231",
-    "title": "Flashback New Years Eve",
-    "date": "2026-12-31",
-    "time": "8:00 PM",
-    "venue": "McMenamins White Eagle Saloon",
-    "category": "Music",
-    "categories": [
-      "Music"
-    ],
-    "adult": false,
-    "tags": [
-      "Music"
-    ],
-    "event_url": "",
-    "ticket_url": "https://portlandevents.org/tickets/flashback-new-years-eve-portland-mcmenamins-white-eagle-saloon-thursday-december-31-2026-8-00-pm/",
-    "source": "Portland Events",
-    "source_url": "https://portlandevents.org/calendar/",
-    "description": "Concert: Flashback New Years Eve at McMenamins White Eagle Saloon in Portland, OR on Thu, December 31, 2026 at 8:00 PM."
-  },
-  {
-    "id": "jenny-don-t-and-the-spurs-20261231",
-    "title": "Jenny Don't and the Spurs",
-    "date": "2026-12-31",
-    "time": "8:00 PM",
-    "venue": "Aladdin Theater",
-    "category": "Music",
-    "categories": [
-      "Art",
-      "Music"
-    ],
-    "adult": false,
-    "tags": [
-      "Art",
-      "Music"
-    ],
-    "event_url": "",
-    "ticket_url": "https://portlandevents.org/tickets/jenny-dont-and-the-spurs-portland-aladdin-theater-thursday-december-31-2026-8-00-pm/",
-    "source": "Portland Events",
-    "source_url": "https://portlandevents.org/calendar/",
-    "description": "Concert: Jenny Don't and the Spurs at Aladdin Theater in Portland, OR on Thu, December 31, 2026 at 8:00 PM."
-  },
-  {
-    "id": "new-year-new-diva-20261231",
-    "title": "New Year, New Diva",
-    "date": "2026-12-31",
-    "time": "8:00 PM",
-    "venue": "Holocene",
-    "category": "Music",
-    "categories": [
-      "Music"
-    ],
-    "adult": false,
-    "tags": [
-      "Music"
-    ],
-    "event_url": "",
-    "ticket_url": "https://portlandevents.org/tickets/new-year-new-diva-portland-holocene-thursday-december-31-2026-8-00-pm/",
-    "source": "Portland Events",
-    "source_url": "https://portlandevents.org/calendar/",
-    "description": "Concert: New Year, New Diva at Holocene in Portland, OR on Thu, December 31, 2026 at 8:00 PM."
-  },
-  {
-    "id": "singles-nye-party-21-20261231",
-    "title": "Singles NYE Party (21+)",
-    "date": "2026-12-31",
-    "time": "8:00 PM",
-    "venue": "Portland",
-    "category": "Singles",
-    "categories": [
-      "Art",
-      "Singles",
-      "Social"
-    ],
-    "adult": false,
-    "tags": [
-      "Art",
-      "Singles",
-      "Social"
-    ],
-    "event_url": "https://www.meetup.com/thursday-portland/events/317547492/",
-    "ticket_url": "",
-    "source": "Meetup Portland Singles",
-    "source_url": "https://www.meetup.com/find/?keywords=singles&location=us--or--portland",
-    "description": "Details Coming Soon..."
-  },
-  {
-    "id": "singles-nye-party-21-20261231",
-    "title": "Singles NYE Party (21+)",
-    "date": "2026-12-31",
-    "time": "8:00 PM",
-    "venue": "Rhinestone",
-    "category": "Singles",
-    "categories": [
-      "Art",
-      "Singles",
-      "Social"
-    ],
-    "adult": false,
-    "tags": [
-      "Art",
-      "Singles",
-      "Social"
-    ],
-    "event_url": "https://www.meetup.com/thursday-portland/events/317547492/",
-    "ticket_url": "",
-    "source": "Meetup Portland Singles",
-    "source_url": "https://www.meetup.com/find/?keywords=singles&location=us--or--portland",
-    "description": "**This is not a free event. *[Grab your tickets here!](https://thecupidsociety.com/events)*** Looking for your 2027 New Year's Eve kiss? 👀 Maybe you'll f"
-  },
-  {
-    "id": "the-disco-biscuits-20261231",
-    "title": "The Disco Biscuits",
-    "date": "2026-12-31",
-    "time": "8:00 PM",
-    "venue": "Revolution Hall - Portland",
-    "category": "Music",
-    "categories": [
-      "Music"
-    ],
-    "adult": false,
-    "tags": [
-      "Music"
-    ],
-    "event_url": "",
-    "ticket_url": "https://portlandevents.org/tickets/the-disco-biscuits-portland-revolution-hall-portland-thursday-december-31-2026-8-00-pm/",
-    "source": "Portland Events",
-    "source_url": "https://portlandevents.org/calendar/",
-    "description": "Concert: The Disco Biscuits at Revolution Hall - Portland in Portland, OR on Thu, December 31, 2026 at 8:00 PM."
-  },
-  {
-    "id": "the-macks-band-20261231",
-    "title": "The Macks - Band",
-    "date": "2026-12-31",
-    "time": "8:00 PM",
-    "venue": "Mississippi Studios",
-    "category": "Music",
-    "categories": [
-      "Music"
-    ],
-    "adult": false,
-    "tags": [
-      "Music"
-    ],
-    "event_url": "",
-    "ticket_url": "https://portlandevents.org/tickets/the-macks-band-portland-mississippi-studios-thursday-december-31-2026-8-00-pm/",
-    "source": "Portland Events",
-    "source_url": "https://portlandevents.org/calendar/",
-    "description": "Concert: The Macks - Band at Mississippi Studios in Portland, OR on Thu, December 31, 2026 at 8:00 PM."
-  },
-  {
-    "id": "2000s-new-years-eve-y2k-ball-20261231",
-    "title": "2000s New Years Eve Y2K Ball",
-    "date": "2026-12-31",
-    "time": "9:00 PM",
-    "venue": "McMenamins Crystal Ballroom",
-    "category": "Music",
-    "categories": [
-      "Music"
-    ],
-    "adult": false,
-    "tags": [
-      "Music"
-    ],
-    "event_url": "",
-    "ticket_url": "https://portlandevents.org/tickets/2000s-new-years-eve-y2k-ball-portland-mcmenamins-crystal-ballroom-thursday-december-31-2026-9-00-pm/",
-    "source": "Portland Events",
-    "source_url": "https://portlandevents.org/calendar/",
-    "description": "Concert: 2000s New Years Eve Y2K Ball at McMenamins Crystal Ballroom in Portland, OR on Thu, December 31, 2026 at 9:00 PM."
-  },
-  {
-    "id": "2000s-new-year-8217-s-eve-y2k-ball-20261231",
-    "title": "2000s New Year’s Eve Y2K Ball",
-    "date": "2026-12-31",
-    "time": "9:00 PM",
-    "venue": "Portland",
-    "category": "Art",
-    "categories": [
-      "Art",
-      "Food + Drink",
-      "Nightlife"
-    ],
-    "adult": false,
-    "tags": [
-      "Art",
-      "Food + Drink",
-      "Nightlife"
-    ],
-    "event_url": "https://www.crystalballroompdx.com/events/278431-2000s-new-years-eve-y2k-ball/",
-    "ticket_url": "",
-    "source": "Crystal Ballroom",
-    "source_url": "https://www.crystalballroompdx.com/",
-    "description": "Dance Flashback presents the 2000s Y2k Ball, this New Years Eve at the Crystal Ballroom! Come ring in 2027 with a two floor, massive dance party. Midnight countdown, champagne, drink…"
-  },
-  {
-    "id": "clozee-20261231",
-    "title": "CloZee",
-    "date": "2026-12-31",
-    "time": "9:00 PM",
-    "venue": "Realm - OR",
-    "category": "Music",
-    "categories": [
-      "Music"
-    ],
-    "adult": false,
-    "tags": [
-      "Music"
-    ],
-    "event_url": "",
-    "ticket_url": "https://portlandevents.org/tickets/clozee-portland-realm-or-thursday-december-31-2026-9-00-pm/",
-    "source": "Portland Events",
-    "source_url": "https://portlandevents.org/calendar/",
-    "description": "Concert: CloZee at Realm - OR in Portland, OR on Thu, December 31, 2026 at 9:00 PM."
-  },
-  {
-    "id": "glitterfox-20261231",
-    "title": "Glitterfox",
-    "date": "2026-12-31",
-    "time": "9:00 PM",
-    "venue": "Alberta Rose Theatre",
-    "category": "Music",
-    "categories": [
-      "Art",
-      "Music"
-    ],
-    "adult": false,
-    "tags": [
-      "Art",
-      "Music"
-    ],
-    "event_url": "",
-    "ticket_url": "https://portlandevents.org/tickets/glitterfox-portland-alberta-rose-theatre-thursday-december-31-2026-9-00-pm/",
-    "source": "Portland Events",
-    "source_url": "https://portlandevents.org/calendar/",
-    "description": "Concert: Glitterfox at Alberta Rose Theatre in Portland, OR on Thu, December 31, 2026 at 9:00 PM."
-  },
-  {
-    "id": "jerry-joseph-20261231",
-    "title": "Jerry Joseph",
-    "date": "2026-12-31",
-    "time": "9:00 PM",
-    "venue": "Dante's Caffe Italiano",
-    "category": "Music",
-    "categories": [
-      "Music"
-    ],
-    "adult": false,
-    "tags": [
-      "Music"
-    ],
-    "event_url": "",
-    "ticket_url": "https://portlandevents.org/tickets/jerry-joseph-portland-dantes-caffe-italiano-thursday-december-31-2026-9-00-pm/",
-    "source": "Portland Events",
-    "source_url": "https://portlandevents.org/calendar/",
-    "description": "Concert: Jerry Joseph at Dante's Caffe Italiano in Portland, OR on Thu, December 31, 2026 at 9:00 PM."
-  },
-  {
-    "id": "new-year-s-eve-party-ft-hit-machine-20261231",
-    "title": "New Year's Eve Party ft. Hit Machine",
-    "date": "2026-12-31",
-    "time": "9:00 PM",
-    "venue": "Ponderosa Lounge & Grill",
-    "category": "Music",
-    "categories": [
-      "Art",
-      "Music"
-    ],
-    "adult": false,
-    "tags": [
-      "Art",
-      "Music"
-    ],
-    "event_url": "",
-    "ticket_url": "https://portlandevents.org/tickets/new-years-eve-party-ft-hit-machine-portland-ponderosa-lounge-and-grill-thursday-december-31-2026-9-00-pm/",
-    "source": "Portland Events",
-    "source_url": "https://portlandevents.org/calendar/",
-    "description": "Concert: New Year's Eve Party ft. Hit Machine at Ponderosa Lounge & Grill in Portland, OR on Thu, December 31, 2026 at 9:00 PM."
-  },
-  {
-    "id": "new-year-s-eve-dj-anjali-and-the-incredible-kid-20261231",
-    "title": "New Year's Eve: DJ Anjali and The Incredible Kid",
-    "date": "2026-12-31",
-    "time": "9:00 PM",
-    "venue": "Polaris Hall",
-    "category": "Music",
-    "categories": [
-      "Music"
-    ],
-    "adult": false,
-    "tags": [
-      "Music"
-    ],
-    "event_url": "",
-    "ticket_url": "https://portlandevents.org/tickets/new-years-eve-dj-anjali-and-the-incredible-kid-portland-polaris-hall-thursday-december-31-2026-9-00-pm/",
-    "source": "Portland Events",
-    "source_url": "https://portlandevents.org/calendar/",
-    "description": "Concert: New Year's Eve: DJ Anjali and The Incredible Kid at Polaris Hall in Portland, OR on Thu, December 31, 2026 at 9:00 PM."
-  },
-  {
-    "id": "nonbinary-girlfriend-band-20261231",
-    "title": "Nonbinary Girlfriend - Band",
-    "date": "2026-12-31",
-    "time": "9:00 PM",
-    "venue": "Show Bar At Revolution Hall - Portland",
-    "category": "Music",
-    "categories": [
-      "Music"
-    ],
-    "adult": false,
-    "tags": [
-      "Music"
-    ],
-    "event_url": "",
-    "ticket_url": "https://portlandevents.org/tickets/nonbinary-girlfriend-band-portland-show-bar-at-revolution-hall-portland-thursday-december-31-2026-9-00-pm/",
-    "source": "Portland Events",
-    "source_url": "https://portlandevents.org/calendar/",
-    "description": "Concert: Nonbinary Girlfriend - Band at Show Bar At Revolution Hall - Portland in Portland, OR on Thu, December 31, 2026 at 9:00 PM."
-  },
-  {
-    "id": "sweet-n-juicy-20261231",
-    "title": "Sweet 'N Juicy",
-    "date": "2026-12-31",
-    "time": "9:00 PM",
-    "venue": "McMenamins Al's Den",
-    "category": "Music",
-    "categories": [
-      "Music"
-    ],
-    "adult": false,
-    "tags": [
-      "Music"
-    ],
-    "event_url": "",
-    "ticket_url": "https://portlandevents.org/tickets/sweet-n-juicy-portland-mcmenamins-als-den-thursday-december-31-2026-9-00-pm/",
-    "source": "Portland Events",
-    "source_url": "https://portlandevents.org/calendar/",
-    "description": "Concert: Sweet 'N Juicy at McMenamins Al's Den in Portland, OR on Thu, December 31, 2026 at 9:00 PM."
-  },
-  {
-    "id": "temp-lez-bar-nye-20261231",
-    "title": "Temp Lez Bar: NYE",
-    "date": "2026-12-31",
-    "time": "9:00 PM",
-    "venue": "Atlantis Lounge",
-    "category": "Music",
-    "categories": [
-      "Music"
-    ],
-    "adult": false,
-    "tags": [
-      "Music"
-    ],
-    "event_url": "",
-    "ticket_url": "https://portlandevents.org/tickets/temp-lez-bar-nye-portland-atlantis-lounge-thursday-december-31-2026-9-00-pm/",
-    "source": "Portland Events",
-    "source_url": "https://portlandevents.org/calendar/",
-    "description": "Concert: Temp Lez Bar: NYE at Atlantis Lounge in Portland, OR on Thu, December 31, 2026 at 9:00 PM."
-  },
-  {
-    "id": "the-bridge-city-sinners-20261231",
-    "title": "The Bridge City Sinners",
-    "date": "2026-12-31",
-    "time": "9:00 PM",
-    "venue": "Roseland Theater",
-    "category": "Music",
-    "categories": [
-      "Art",
-      "Music"
-    ],
-    "adult": false,
-    "tags": [
-      "Art",
-      "Music"
-    ],
-    "event_url": "",
-    "ticket_url": "https://portlandevents.org/tickets/the-bridge-city-sinners-portland-roseland-theater-thursday-december-31-2026-9-00-pm/",
-    "source": "Portland Events",
-    "source_url": "https://portlandevents.org/calendar/",
-    "description": "Concert: The Bridge City Sinners at Roseland Theater in Portland, OR on Thu, December 31, 2026 at 9:00 PM."
-  },
-  {
-    "id": "3rd-annual-nye-glam-slam-with-the-people-s-courts-20261231",
-    "title": "3rd Annual NYE Glam Slam with The People's Courts",
-    "date": "2026-12-31",
-    "time": "See event",
-    "venue": "The People's Courts, Northeast 82nd Avenue, Portland, OR, USA",
-    "category": "Art",
-    "categories": [
-      "Art",
-      "Sports"
-    ],
-    "adult": false,
-    "tags": [
-      "Art",
-      "Sports"
-    ],
-    "event_url": "https://www.eventbrite.com/e/3rd-annual-nye-glam-slam-with-the-peoples-courts-tickets-2003217502475",
-    "ticket_url": "",
-    "source": "Eventbrite Portland Singles",
-    "source_url": "https://www.eventbrite.com/d/or--portland/singles-events/",
-    "description": "Celebrate NYE the active way! Court play, party vibes, games, prizes & a champagne toast at midnight. Glam Slam is the way to welcome 2026.",
-    "endDate": "2027-01-01"
-  },
-  {
-    "id": "kiss-on-the-lips-departure-nye-20261231",
-    "title": "KISS ON THE LIPS - DEPARTURE NYE",
-    "date": "2026-12-31",
-    "time": "See event",
-    "venue": "Departure Restaurant + Lounge",
-    "category": "Music",
-    "categories": [
-      "Music",
-      "Art"
-    ],
-    "adult": false,
-    "tags": [
-      "Music",
-      "Art"
-    ],
-    "event_url": "https://www.eventbrite.com/e/kiss-on-the-lips-departure-nye-tickets-2005064815839",
-    "ticket_url": "",
-    "source": "Eventbrite Portland Singles",
-    "source_url": "https://www.eventbrite.com/d/or--portland/singles-events/",
-    "description": "Ring in 2027 above Portland at Kiss on the Lips, CIRCUIT’s fifth NYE at Departure. An epic rooftop masquerade with 15 DJ's across 3 stages!",
-    "endDate": "2027-01-01"
-  },
-  {
-    "id": "nye-sapphic-singles-mixer-20261231",
-    "title": "NYE Sapphic Singles Mixer",
-    "date": "2026-12-31",
-    "time": "See event",
-    "venue": "Escape Bar & Grill, Northeast Sandy Boulevard, Portland, OR, USA",
-    "category": "Singles",
-    "categories": [
-      "Music",
-      "Singles",
-      "Social",
-      "Sports"
-    ],
-    "adult": false,
-    "tags": [
-      "Music",
-      "Singles",
-      "Social",
-      "Sports"
-    ],
-    "event_url": "https://www.eventbrite.com/e/nye-sapphic-singles-mixer-registration-2003683567488",
-    "ticket_url": "",
-    "source": "Eventbrite Portland Singles",
-    "source_url": "https://www.eventbrite.com/d/or--portland/singles-events/",
-    "description": "Games, Music, Karaoke, Community and Vibes.",
-    "endDate": "2027-01-01"
-  },
-  {
-    "id": "new-year-s-eve-party-at-the-hoxton-20261231",
-    "title": "New Year's Eve Party at The Hoxton",
-    "date": "2026-12-31",
-    "time": "See event",
-    "venue": "The Hoxton, Portland",
-    "category": "Music",
-    "categories": [
-      "Music",
-      "Art",
-      "Food + Drink"
-    ],
-    "adult": false,
-    "tags": [
-      "Music",
-      "Art",
-      "Food + Drink"
-    ],
-    "event_url": "https://www.eventbrite.com/e/new-years-eve-party-at-the-hoxton-tickets-2004870198734",
-    "ticket_url": "",
-    "source": "Eventbrite Portland Singles",
-    "source_url": "https://www.eventbrite.com/d/or--portland/singles-events/",
-    "description": "Join us for a hotel-wide party at the Hoxton, Portland and say hello to 2027 with live music, food, and complimentary toast at midnight!",
-    "endDate": "2027-01-01"
-  },
-  {
-    "id": "portland-bar-takeover-party-meet-new-people-in-person-on-nye-20261231",
-    "title": "PORTLAND |  Bar Takeover Party - Meet New People in Person on NYE",
-    "date": "2026-12-31",
-    "time": "See event",
-    "venue": "Hearth & Vine",
-    "category": "Singles",
-    "categories": [
-      "Art",
-      "Outdoors",
-      "Singles",
-      "Social"
-    ],
-    "adult": false,
-    "tags": [
-      "Art",
-      "Outdoors",
-      "Singles",
-      "Social"
-    ],
-    "event_url": "https://www.eventbrite.com/e/portland-bar-takeover-party-meet-new-people-in-person-on-nye-tickets-2005669527548",
-    "ticket_url": "",
-    "source": "Eventbrite Portland Singles",
-    "source_url": "https://www.eventbrite.com/d/or--portland/singles-events/",
-    "description": "Walk into a FREE New Year's Eve party. Know who's single and who's looking for friends. Stickers show who everyone wants to meet.",
-    "endDate": "2027-01-01"
-  },
-  {
-    "id": "portland-delete-the-apps-meet-new-people-in-person-on-nye-20261231",
-    "title": "PORTLAND | Delete the Apps - Meet New People in Person on NYE",
-    "date": "2026-12-31",
-    "time": "See event",
-    "venue": "Hearth & Vine",
-    "category": "Singles",
-    "categories": [
-      "Singles",
-      "Social",
-      "Art",
-      "Outdoors"
-    ],
-    "adult": false,
-    "tags": [
-      "Singles",
-      "Art",
-      "Outdoors",
-      "Social"
-    ],
-    "event_url": "https://www.eventbrite.com/e/portland-delete-the-apps-meet-new-people-in-person-on-nye-tickets-2005669527548",
-    "ticket_url": "",
-    "source": "Eventbrite Portland Singles",
-    "source_url": "https://www.eventbrite.com/d/or--portland/singles-events/",
-    "description": "Walk into a New Year's Eve party. Know who's single and who's looking for friends. Stickers show who everyone wants to meet.",
-    "endDate": "2027-01-01"
-  },
-  {
-    "id": "royal-masquerade-nye-party-20261231",
-    "title": "Royal Masquerade NYE party",
-    "date": "2026-12-31",
-    "time": "See event",
-    "venue": "Trio Lounge",
-    "category": "Music",
-    "categories": [
-      "Music",
-      "Art"
-    ],
-    "adult": false,
-    "tags": [
-      "Music",
-      "Art"
-    ],
-    "event_url": "https://www.eventbrite.com/e/royal-masquerade-nye-party-tickets-2005175144836",
-    "ticket_url": "",
-    "source": "Eventbrite Portland Singles",
-    "source_url": "https://www.eventbrite.com/d/or--portland/singles-events/",
-    "description": "Why party with us? 3 Rooms, that means 3 different parties at once, we have a karaoke room-International party room and 80-90-2000-EDM-party",
-    "endDate": "2027-01-01"
-  },
-  {
     "id": "new-year-s-eve-dinner-at-hudson-s-bar-grill-20270101",
     "title": "New Year's Eve Dinner at Hudson's Bar & Grill",
     "date": "2027-01-01",
@@ -1442,6 +569,26 @@
     "description": "Show: Can Can's Twas The Night Before Nutcracker at Paris Theatre - Portland in Portland, OR on Sat, January 2, 2027 at 6:30 PM."
   },
   {
+    "id": "billy-blues-ants-in-the-kitchen-20270102",
+    "title": "Billy Blues!  ANTS IN THE KITCHEN",
+    "date": "2027-01-02",
+    "time": "7:00 PM",
+    "venue": "Portland",
+    "category": "Other",
+    "categories": [
+      "Other"
+    ],
+    "adult": false,
+    "tags": [
+      "Other"
+    ],
+    "event_url": "https://www.meetup.com/social-singles-50-meetup/events/318048126/",
+    "ticket_url": "",
+    "source": "Meetup Portland Singles",
+    "source_url": "https://www.meetup.com/find/?keywords=singles&location=us--or--portland",
+    "description": ""
+  },
+  {
     "id": "d-l-hughley-20270102",
     "title": "D.L. Hughley",
     "date": "2027-01-02",
@@ -1670,6 +817,75 @@
     "description": "Concert: Cumbiatron at Holocene in Portland, OR on Sat, January 2, 2027 at 9:00 PM."
   },
   {
+    "id": "portland-new-friends-single-professionals-mixer-33-42-group-20270102",
+    "title": "Portland New Friends - Single Professionals Mixer (33-42 group)",
+    "date": "2027-01-02",
+    "time": "See event",
+    "venue": "Portland Online Events",
+    "category": "Singles",
+    "categories": [
+      "Singles",
+      "Social"
+    ],
+    "adult": false,
+    "tags": [
+      "Social",
+      "Singles"
+    ],
+    "event_url": "https://www.eventbrite.com/e/portland-new-friends-single-professionals-mixer-33-42-group-tickets-2006484681696",
+    "ticket_url": "",
+    "source": "Eventbrite Portland Singles",
+    "source_url": "https://www.eventbrite.com/d/or--portland/singles-events/",
+    "description": "Join for a social singles mixer and make new friends!",
+    "endDate": "2027-01-02"
+  },
+  {
+    "id": "portland-new-single-friends-social-mixer-24-32-group-20270102",
+    "title": "Portland New Single Friends - Social Mixer (24-32 group)",
+    "date": "2027-01-02",
+    "time": "See event",
+    "venue": "Portland Online Events",
+    "category": "Singles",
+    "categories": [
+      "Singles",
+      "Social"
+    ],
+    "adult": false,
+    "tags": [
+      "Social",
+      "Singles"
+    ],
+    "event_url": "https://www.eventbrite.com/e/portland-new-single-friends-social-mixer-24-32-group-tickets-2006484038773",
+    "ticket_url": "",
+    "source": "Eventbrite Portland Singles",
+    "source_url": "https://www.eventbrite.com/d/or--portland/singles-events/",
+    "description": "Join for a social singles mixer and make new friends!",
+    "endDate": "2027-01-02"
+  },
+  {
+    "id": "portland-singles-make-new-friends-56-group-20270102",
+    "title": "Portland Singles - Make New Friends (56+ group)",
+    "date": "2027-01-02",
+    "time": "See event",
+    "venue": "Portland Online Events",
+    "category": "Singles",
+    "categories": [
+      "Singles",
+      "Social"
+    ],
+    "adult": false,
+    "tags": [
+      "Social",
+      "Singles"
+    ],
+    "event_url": "https://www.eventbrite.com/e/portland-singles-make-new-friends-56-group-tickets-2006484805065",
+    "ticket_url": "",
+    "source": "Eventbrite Portland Singles",
+    "source_url": "https://www.eventbrite.com/d/or--portland/singles-events/",
+    "description": "Join for a social singles mixer and make new friends!",
+    "endDate": "2027-01-02"
+  },
+  {
     "id": "amble-ramble-second-wind-20270103",
     "title": "Amble & Ramble: Second Wind",
     "date": "2027-01-03",
@@ -1714,6 +930,26 @@
     "source": "Meetup Portland Singles",
     "source_url": "https://www.meetup.com/find/?keywords=singles&location=us--or--portland",
     "description": "**Swing & Standards Trio NASO WINE BAR. 5-8 pm, Saturday Jan 2 2027, 1744 SE Hawthorne Blvd, Portland, Or. Bill Coones singer/bass, Dan Donahue piano, Goose Gersing sax.. Romantic American Songbook #pdxjazz #swingstandards #winetasting #livemusic #portlandoreg"
+  },
+  {
+    "id": "billy-blues-ants-in-the-kitchen-20270103",
+    "title": "Billy Blues!  ANTS IN THE KITCHEN",
+    "date": "2027-01-03",
+    "time": "3:00 AM",
+    "venue": "Portland",
+    "category": "Other",
+    "categories": [
+      "Other"
+    ],
+    "adult": false,
+    "tags": [
+      "Other"
+    ],
+    "event_url": "https://www.meetup.com/social-singles-50-meetup/events/318048126/",
+    "ticket_url": "",
+    "source": "Meetup Portland Singles",
+    "source_url": "https://www.meetup.com/find/?keywords=singles&location=us--or--portland",
+    "description": ""
   },
   {
     "id": "special-event-d-l-hughley-20270103",
@@ -2500,6 +1736,29 @@
     "endDate": "2027-01-06"
   },
   {
+    "id": "portland-singles-meet-cute-speed-date-millennials-and-gen-z-20270106",
+    "title": "Portland Singles Meet Cute Speed Date - Millennials and Gen Z",
+    "date": "2027-01-06",
+    "time": "See event",
+    "venue": "QD's Bar",
+    "category": "Singles",
+    "categories": [
+      "Singles",
+      "Social"
+    ],
+    "adult": false,
+    "tags": [
+      "Singles",
+      "Social"
+    ],
+    "event_url": "https://www.eventbrite.com/e/portland-singles-meet-cute-speed-date-millennials-and-gen-z-tickets-2006822362709",
+    "ticket_url": "",
+    "source": "Eventbrite Portland Singles",
+    "source_url": "https://www.eventbrite.com/d/or--portland/singles-events/",
+    "description": "Portland Singles - Millennials and Gen Z - Meet someone amazing the modern way!",
+    "endDate": "2027-01-06"
+  },
+  {
     "id": "b-side-records-vintage-open-mic-all-ages-all-formats-20270107",
     "title": "B-Side Records & Vintage Open Mic: All Ages, All Formats",
     "date": "2027-01-07",
@@ -2660,6 +1919,48 @@
     "endDate": "2027-01-07"
   },
   {
+    "id": "chuck-israels-jazz-orchestra-20270107",
+    "title": "Chuck Israels Jazz Orchestra",
+    "date": "2027-01-07",
+    "time": "7:00 PM",
+    "venue": "Jack London Revue",
+    "category": "Music",
+    "categories": [
+      "Music"
+    ],
+    "adult": false,
+    "tags": [
+      "Music"
+    ],
+    "event_url": "",
+    "ticket_url": "https://portlandevents.org/tickets/chuck-israels-jazz-orchestra-portland-jack-london-revue-thursday-january-7-2027-7-00-pm/",
+    "source": "Portland Events",
+    "source_url": "https://portlandevents.org/calendar/",
+    "description": "Concert: Chuck Israels Jazz Orchestra at Jack London Revue in Portland, OR on Thu, January 7, 2027 at 7:00 PM."
+  },
+  {
+    "id": "portland-state-vikings-women-s-basketball-vs-utah-tech-trailblazers-20270107",
+    "title": "Portland State Vikings Women's Basketball vs. Utah Tech Trailblazers",
+    "date": "2027-01-07",
+    "time": "7:00 PM",
+    "venue": "Portland State's Viking Pavilion",
+    "category": "Sports",
+    "categories": [
+      "Sports",
+      "Outdoors"
+    ],
+    "adult": false,
+    "tags": [
+      "Sports",
+      "Outdoors"
+    ],
+    "event_url": "",
+    "ticket_url": "https://portlandevents.org/tickets/portland-state-vikings-womens-basketball-vs-utah-tech-trailblazers-portland-portland-states-viking-pavilion-thursday-january-7-2027-7-00-pm/",
+    "source": "Portland Events",
+    "source_url": "https://portlandevents.org/calendar/",
+    "description": "Sports event: Portland State Vikings Women's Basketball vs. Utah Tech Trailblazers at Portland State's Viking Pavilion in Portland, OR on Thu, January 7, 2027 at 7:00 PM."
+  },
+  {
     "id": "singles-human-bingo-35-20270107",
     "title": "Singles Human Bingo (35+)",
     "date": "2027-01-07",
@@ -2682,6 +1983,68 @@
     "description": "**This is not a free event. *[Grab your tickets here!](https://thecupidsociety.com/events)*** Singles over the age of 35, this one's for you 😉💘 We'll be"
   },
   {
+    "id": "beauty-and-the-beast-20270107",
+    "title": "Beauty and The Beast",
+    "date": "2027-01-07",
+    "time": "7:30 PM",
+    "venue": "Keller Auditorium",
+    "category": "Other",
+    "categories": [
+      "Other"
+    ],
+    "adult": false,
+    "tags": [
+      "Other"
+    ],
+    "event_url": "",
+    "ticket_url": "https://portlandevents.org/tickets/beauty-and-the-beast-portland-thursday-january-7-2027-730-pm/",
+    "source": "Portland Events",
+    "source_url": "https://portlandevents.org/calendar/",
+    "description": "Show: Beauty and The Beast at Keller Auditorium in Portland, OR on Thu, January 7, 2027 at 7:30 PM."
+  },
+  {
+    "id": "oregon-symphony-shiyeon-sung-shostakovich-rachmaninoff-20270107",
+    "title": "Oregon Symphony: Shiyeon Sung - Shostakovich & Rachmaninoff",
+    "date": "2027-01-07",
+    "time": "7:30 PM",
+    "venue": "Arlene Schnitzer Concert Hall",
+    "category": "Music",
+    "categories": [
+      "Music"
+    ],
+    "adult": false,
+    "tags": [
+      "Music"
+    ],
+    "event_url": "",
+    "ticket_url": "https://portlandevents.org/tickets/oregon-symphony-shiyeon-sung-shostakovich-and-rachmaninoff-portland-thursday-january-7-2027-730-pm/",
+    "source": "Portland Events",
+    "source_url": "https://portlandevents.org/calendar/",
+    "description": "Concert: Oregon Symphony: Shiyeon Sung - Shostakovich & Rachmaninoff at Arlene Schnitzer Concert Hall in Portland, OR on Thu, January 7, 2027 at 7:30 PM."
+  },
+  {
+    "id": "stoney-mcblaze-20270107",
+    "title": "Stoney McBlaze",
+    "date": "2027-01-07",
+    "time": "7:30 PM",
+    "venue": "Neon Room at Helium Comedy Club - Portland",
+    "category": "Comedy",
+    "categories": [
+      "Comedy",
+      "Nightlife"
+    ],
+    "adult": false,
+    "tags": [
+      "Comedy",
+      "Nightlife"
+    ],
+    "event_url": "",
+    "ticket_url": "https://portlandevents.org/tickets/stoney-mcblaze-portland-neon-room-at-helium-comedy-club-portland-thursday-january-7-2027-7-30-pm/",
+    "source": "Portland Events",
+    "source_url": "https://portlandevents.org/calendar/",
+    "description": "Comedy show: Stoney McBlaze at Neon Room at Helium Comedy Club - Portland in Portland, OR on Thu, January 7, 2027 at 7:30 PM."
+  },
+  {
     "id": "portlanddancing-com-where-to-go-for-all-of-portland-s-dance-communitie-20270107",
     "title": "Portlanddancing.com Where to go for all of Portland's Dance Communities",
     "date": "2027-01-07",
@@ -2700,6 +2063,109 @@
     "source": "Meetup Portland Singles",
     "source_url": "https://www.meetup.com/find/?keywords=singles&location=us--or--portland",
     "description": ""
+  },
+  {
+    "id": "alpha-cricket-20270107",
+    "title": "Alpha Cricket",
+    "date": "2027-01-07",
+    "time": "8:00 PM",
+    "venue": "McMenamins White Eagle Saloon",
+    "category": "Music",
+    "categories": [
+      "Music"
+    ],
+    "adult": false,
+    "tags": [
+      "Music"
+    ],
+    "event_url": "",
+    "ticket_url": "https://portlandevents.org/tickets/alpha-cricket-portland-mcmenamins-white-eagle-saloon-thursday-january-7-2027-8-00-pm/",
+    "source": "Portland Events",
+    "source_url": "https://portlandevents.org/calendar/",
+    "description": "Concert: Alpha Cricket at McMenamins White Eagle Saloon in Portland, OR on Thu, January 7, 2027 at 8:00 PM."
+  },
+  {
+    "id": "dalaran-20270107",
+    "title": "Dalaran",
+    "date": "2027-01-07",
+    "time": "8:00 PM",
+    "venue": "Dante's Caffe Italiano",
+    "category": "Music",
+    "categories": [
+      "Music"
+    ],
+    "adult": false,
+    "tags": [
+      "Music"
+    ],
+    "event_url": "",
+    "ticket_url": "https://portlandevents.org/tickets/dalaran-portland-dantes-caffe-italiano-thursday-january-7-2027-8-00-pm/",
+    "source": "Portland Events",
+    "source_url": "https://portlandevents.org/calendar/",
+    "description": "Concert: Dalaran at Dante's Caffe Italiano in Portland, OR on Thu, January 7, 2027 at 8:00 PM."
+  },
+  {
+    "id": "jacqueline-hyde-20270107",
+    "title": "Jacqueline Hyde",
+    "date": "2027-01-07",
+    "time": "8:00 PM",
+    "venue": "Mississippi Studios",
+    "category": "Music",
+    "categories": [
+      "Music"
+    ],
+    "adult": false,
+    "tags": [
+      "Music"
+    ],
+    "event_url": "",
+    "ticket_url": "https://portlandevents.org/tickets/jacqueline-hyde-portland-mississippi-studios-thursday-january-7-2027-8-00-pm/",
+    "source": "Portland Events",
+    "source_url": "https://portlandevents.org/calendar/",
+    "description": "Concert: Jacqueline Hyde at Mississippi Studios in Portland, OR on Thu, January 7, 2027 at 8:00 PM."
+  },
+  {
+    "id": "the-tenants-20270107",
+    "title": "The Tenants",
+    "date": "2027-01-07",
+    "time": "8:00 PM",
+    "venue": "Holocene",
+    "category": "Music",
+    "categories": [
+      "Music"
+    ],
+    "adult": false,
+    "tags": [
+      "Music"
+    ],
+    "event_url": "",
+    "ticket_url": "https://portlandevents.org/tickets/the-tenants-portland-holocene-thursday-january-7-2027-8-00-pm/",
+    "source": "Portland Events",
+    "source_url": "https://portlandevents.org/calendar/",
+    "description": "Concert: The Tenants at Holocene in Portland, OR on Thu, January 7, 2027 at 8:00 PM."
+  },
+  {
+    "id": "skip-the-small-talk-night-at-powell-s-city-of-books-20270107",
+    "title": "Skip the Small Talk Night at Powell's City of Books",
+    "date": "2027-01-07",
+    "time": "See event",
+    "venue": "Powell's City of Books",
+    "category": "Art",
+    "categories": [
+      "Art",
+      "Outdoors"
+    ],
+    "adult": false,
+    "tags": [
+      "Art",
+      "Outdoors"
+    ],
+    "event_url": "https://www.eventbrite.com/e/skip-the-small-talk-night-at-powells-city-of-books-tickets-2005156781912",
+    "ticket_url": "",
+    "source": "Eventbrite Portland Speed Dating",
+    "source_url": "https://www.eventbrite.com/d/or--portland/speed-dating/",
+    "description": "Meaningful conversations with strangers that don't leave you drained. We use question prompts to spark unique convos.",
+    "endDate": "2027-01-07"
   },
   {
     "id": "baby-only-open-gym-at-my-gym-children-s-fitness-center-20270108",
@@ -2730,13 +2196,13 @@
     "venue": "Portland",
     "category": "Social",
     "categories": [
-      "Social",
-      "Food + Drink"
+      "Food + Drink",
+      "Social"
     ],
     "adult": false,
     "tags": [
-      "Social",
-      "Food + Drink"
+      "Food + Drink",
+      "Social"
     ],
     "event_url": "https://www.meetup.com/pdx-poly-community/events/317739216/",
     "ticket_url": "",
@@ -2839,6 +2305,26 @@
     "description": "Austin Kress aka STONEY MCBLAZE is a Los Angeles-based comedian. Austin was recently a featured comedian at the Asheville Comedy Festival. He recently starred in a viral commercial for Toon Blast opposite Giancarlo Esposito. He was a correspondent for the X GA"
   },
   {
+    "id": "winterfest-day-1-20270108",
+    "title": "Winterfest - Day 1",
+    "date": "2027-01-08",
+    "time": "6:30 PM",
+    "venue": "Dante's Caffe Italiano",
+    "category": "Music",
+    "categories": [
+      "Music"
+    ],
+    "adult": false,
+    "tags": [
+      "Music"
+    ],
+    "event_url": "",
+    "ticket_url": "https://portlandevents.org/tickets/winterfest-day-1-portland-dantes-caffe-italiano-friday-january-8-2027-6-30-pm/",
+    "source": "Portland Events",
+    "source_url": "https://portlandevents.org/calendar/",
+    "description": "Concert: Winterfest - Day 1 at Dante's Caffe Italiano in Portland, OR on Fri, January 8, 2027 at 6:30 PM."
+  },
+  {
     "id": "battle-of-the-mcmenamins-bands-20270108",
     "title": "Battle of the McMenamins Bands",
     "date": "2027-01-08",
@@ -2857,6 +2343,138 @@
     "source": "Crystal Ballroom",
     "source_url": "https://www.crystalballroompdx.com/",
     "description": "Six McMenamins bands battle it out to see which one will take home the gold and which location will earn bragging rights. Your vote counts, so don’t miss out on…"
+  },
+  {
+    "id": "battle-of-the-mcmenamins-bands-20270108",
+    "title": "Battle of the McMenamins Bands",
+    "date": "2027-01-08",
+    "time": "7:00 PM",
+    "venue": "McMenamins Crystal Ballroom",
+    "category": "Music",
+    "categories": [
+      "Music"
+    ],
+    "adult": false,
+    "tags": [
+      "Music"
+    ],
+    "event_url": "",
+    "ticket_url": "https://portlandevents.org/tickets/battle-of-the-mcmenamins-bands-portland-mcmenamins-crystal-ballroom-friday-january-8-2027-7-00-pm/",
+    "source": "Portland Events",
+    "source_url": "https://portlandevents.org/calendar/",
+    "description": "Concert: Battle of the McMenamins Bands at McMenamins Crystal Ballroom in Portland, OR on Fri, January 8, 2027 at 7:00 PM."
+  },
+  {
+    "id": "brad-williams-20270108",
+    "title": "Brad Williams",
+    "date": "2027-01-08",
+    "time": "7:00 PM",
+    "venue": "Arlene Schnitzer Concert Hall",
+    "category": "Music",
+    "categories": [
+      "Music",
+      "Comedy"
+    ],
+    "adult": false,
+    "tags": [
+      "Music",
+      "Comedy"
+    ],
+    "event_url": "",
+    "ticket_url": "https://portlandevents.org/tickets/brad-williams-portland-friday-january-8-2027-700-pm/",
+    "source": "Portland Events",
+    "source_url": "https://portlandevents.org/calendar/",
+    "description": "Comedy show: Brad Williams at Arlene Schnitzer Concert Hall in Portland, OR on Fri, January 8, 2027 at 7:00 PM."
+  },
+  {
+    "id": "not-lenny-20270108",
+    "title": "Not Lenny",
+    "date": "2027-01-08",
+    "time": "7:00 PM",
+    "venue": "McMenamins Al's Den",
+    "category": "Music",
+    "categories": [
+      "Music"
+    ],
+    "adult": false,
+    "tags": [
+      "Music"
+    ],
+    "event_url": "",
+    "ticket_url": "https://portlandevents.org/tickets/not-lenny-portland-mcmenamins-als-den-friday-january-8-2027-7-00-pm/",
+    "source": "Portland Events",
+    "source_url": "https://portlandevents.org/calendar/",
+    "description": "Concert: Not Lenny at McMenamins Al's Den in Portland, OR on Fri, January 8, 2027 at 7:00 PM."
+  },
+  {
+    "id": "beauty-and-the-beast-20270108",
+    "title": "Beauty and The Beast",
+    "date": "2027-01-08",
+    "time": "7:30 PM",
+    "venue": "Keller Auditorium",
+    "category": "Other",
+    "categories": [
+      "Other"
+    ],
+    "adult": false,
+    "tags": [
+      "Other"
+    ],
+    "event_url": "",
+    "ticket_url": "https://portlandevents.org/tickets/beauty-and-the-beast-portland-friday-january-8-2027-730-pm/",
+    "source": "Portland Events",
+    "source_url": "https://portlandevents.org/calendar/",
+    "description": "Show: Beauty and The Beast at Keller Auditorium in Portland, OR on Fri, January 8, 2027 at 7:30 PM."
+  },
+  {
+    "id": "portland-speed-dating-43-55-age-group-20270108",
+    "title": "Portland Speed Dating (43-55 age group)",
+    "date": "2027-01-08",
+    "time": "See event",
+    "venue": "Portland Online Events",
+    "category": "Singles",
+    "categories": [
+      "Singles",
+      "Social"
+    ],
+    "adult": false,
+    "tags": [
+      "Singles",
+      "Social"
+    ],
+    "event_url": "https://www.eventbrite.com/e/portland-speed-dating-43-55-age-group-tickets-2006481315628",
+    "ticket_url": "",
+    "source": "Eventbrite Portland Singles",
+    "source_url": "https://www.eventbrite.com/d/or--portland/singles-events/",
+    "description": "Meet someone special and have fun connecting with new people!",
+    "endDate": "2027-01-08"
+  },
+  {
+    "id": "vancouver-bar-takeover-party-meet-new-people-in-person-at-loyal-legion-20270108",
+    "title": "VANCOUVER | Bar Takeover Party: Meet New People in Person | at Loyal Legion",
+    "date": "2027-01-08",
+    "time": "See event",
+    "venue": "Loyal Legion",
+    "category": "Singles",
+    "categories": [
+      "Singles",
+      "Social",
+      "Art",
+      "Outdoors"
+    ],
+    "adult": false,
+    "tags": [
+      "Singles",
+      "Art",
+      "Outdoors",
+      "Social"
+    ],
+    "event_url": "https://www.eventbrite.com/e/vancouver-bar-takeover-party-meet-new-people-in-person-at-loyal-legion-tickets-2006450243691",
+    "ticket_url": "",
+    "source": "Eventbrite Portland Speed Dating",
+    "source_url": "https://www.eventbrite.com/d/or--portland/speed-dating/",
+    "description": "Walk into a party. Know who's single and who's looking for friends. Stickers show who everyone wants to meet.",
+    "endDate": "2027-01-08"
   },
   {
     "id": "free-trivia-fridays-at-wonderwood-springs-20270109",
@@ -3519,6 +3137,55 @@
     "endDate": "2027-01-11"
   },
   {
+    "id": "stripparaoke-at-devils-point-20270111",
+    "title": "Stripparaoke at Devils Point",
+    "date": "2027-01-11",
+    "time": "5:00 AM",
+    "venue": "Devils Point",
+    "category": "Music",
+    "categories": [
+      "Music",
+      "Art",
+      "Sports",
+      "Nightlife",
+      "Outdoors"
+    ],
+    "adult": false,
+    "tags": [
+      "Music",
+      "Art",
+      "Sports",
+      "Nightlife",
+      "Outdoors"
+    ],
+    "event_url": "https://www.funpdx.com/e/stripparaoke-at-devils-point-2027-01-10/",
+    "ticket_url": "",
+    "source": "FunPDX Meet People",
+    "source_url": "https://www.funpdx.com/meet-people-portland",
+    "description": "The only-in-Portland original: karaoke shared with the stage's dancers, running since 2005 at this Foster-Powell punk dive/strip club. $5 cover. 21+.",
+    "endDate": "2027-01-11"
+  },
+  {
+    "id": "go-live-together-free-live-video-confidence-party-for-entrepreneurs-20270112",
+    "title": "Go Live Together - Free Live Video Confidence Party for Entrepreneurs",
+    "date": "2027-01-12",
+    "time": "1:00 PM",
+    "venue": "Portland",
+    "category": "Art",
+    "categories": [
+      "Art"
+    ],
+    "adult": false,
+    "tags": [
+      "Art"
+    ],
+    "event_url": "https://www.eventbrite.com/e/go-live-together-free-live-video-confidence-party-for-entrepreneurs-tickets-2008336870643",
+    "ticket_url": "https://www.eventbrite.com/e/go-live-together-free-live-video-confidence-party-for-entrepreneurs-tickets-2008336870643",
+    "source": "Eventbrite Portland Speed Dating",
+    "source_url": "https://www.eventbrite.com/d/or--portland/speed-dating/",
+    "description": "Get comfortable on live video with a group cheering you on. A free one-hour online party, Jan 12. Go live, or come watch and cheer."
+  },
+  {
     "id": "top-10-dating-tips-for-jumpstarting-your-dating-life-this-fall-20270112",
     "title": "Top 10 Dating Tips for Jumpstarting Your Dating Life this Fall!",
     "date": "2027-01-12",
@@ -3661,6 +3328,27 @@
     "description": ""
   },
   {
+    "id": "untapped-trivia-at-grand-fir-brewing-20270113",
+    "title": "Untapped Trivia at Grand Fir Brewing",
+    "date": "2027-01-13",
+    "time": "3:00 AM",
+    "venue": "Grand Fir Brewing",
+    "category": "Social",
+    "categories": [
+      "Social"
+    ],
+    "adult": false,
+    "tags": [
+      "Social"
+    ],
+    "event_url": "https://www.funpdx.com/e/untapped-trivia-at-grand-fir-brewing-2027-01-12/",
+    "ticket_url": "",
+    "source": "FunPDX Meet People",
+    "source_url": "https://www.funpdx.com/meet-people-portland",
+    "description": "Free pen-and-paper trivia every Tuesday at Grand Fir Brewing, the SE Stark Street brewpub from Brewmaster Whitney Burnside and Chef Doug Adams. Prizes for the top 3 teams.",
+    "endDate": "2027-01-13"
+  },
+  {
     "id": "special-event-olga-namer-20270113",
     "title": "Special Event: Olga Namer",
     "date": "2027-01-13",
@@ -3707,6 +3395,33 @@
     "source": "Meetup Portland Singles",
     "source_url": "https://www.meetup.com/find/?keywords=singles&location=us--or--portland",
     "description": "**This is not a free event. *[Grab your tickets here!](https://thecupidsociety.com/events)*** Wondering what 2027 will bring in for you? Leave it to the pr"
+  },
+  {
+    "id": "b-side-records-vintage-open-mic-all-ages-all-formats-20270114",
+    "title": "B-Side Records & Vintage Open Mic: All Ages, All Formats",
+    "date": "2027-01-14",
+    "time": "2:30 AM",
+    "venue": "B-Side Records & Vintage: Milwaukie",
+    "category": "Music",
+    "categories": [
+      "Music",
+      "Art",
+      "Comedy",
+      "Outdoors"
+    ],
+    "adult": false,
+    "tags": [
+      "Music",
+      "Art",
+      "Comedy",
+      "Outdoors"
+    ],
+    "event_url": "https://www.funpdx.com/e/b-side-records-and-vintage-open-mic-all-ages-all-2027-01-13/",
+    "ticket_url": "https://pdxparent.com/event-single/b-side-records-vintage-open-mic-all-ages-all-formats/2027-01-13/",
+    "source": "FunPDX Meet People",
+    "source_url": "https://www.funpdx.com/meet-people-portland",
+    "description": "Free! Weekly OPEN MIC for all ages and all formats. Youth musicians are encouraged to attend! Musicians, vocalists, comedians, poetry, spoken word, full bands, storytellers, and more! Join us for the B-Side Records & Vintage Open Mic at 6:30pm on Wednesdays ev",
+    "endDate": "2027-01-14"
   },
   {
     "id": "singles-energy-elixir-mixer-20270114",
@@ -4092,6 +3807,33 @@
     "source": "Crystal Ballroom",
     "source_url": "https://www.crystalballroompdx.com/",
     "description": "Saturday, January 16th at Crystal Ballroom in Portland, OR"
+  },
+  {
+    "id": "portland-free-bar-takeover-party-meet-new-people-in-person-20270116",
+    "title": "PORTLAND | Free Bar Takeover Party: Meet New People in Person",
+    "date": "2027-01-16",
+    "time": "See event",
+    "venue": "Jackie's",
+    "category": "Singles",
+    "categories": [
+      "Singles",
+      "Social",
+      "Art",
+      "Outdoors"
+    ],
+    "adult": false,
+    "tags": [
+      "Singles",
+      "Art",
+      "Outdoors",
+      "Social"
+    ],
+    "event_url": "https://www.eventbrite.com/e/portland-free-bar-takeover-party-meet-new-people-in-person-tickets-2008120150427",
+    "ticket_url": "",
+    "source": "Eventbrite Portland Singles",
+    "source_url": "https://www.eventbrite.com/d/or--portland/singles-events/",
+    "description": "Walk into a party. Know who's single and who's looking for friends. Stickers show who everyone wants to meet.",
+    "endDate": "2027-01-16"
   },
   {
     "id": "sapphic-singles-in-beaverton-20270116",
@@ -4494,6 +4236,31 @@
     "endDate": "2027-01-18"
   },
   {
+    "id": "conversational-lube-new-venue-ur-fav-live-comedy-dating-show-20270118",
+    "title": "Conversational Lube - *NEW VENUE!!!* ur fav LIVE comedy dating show!!",
+    "date": "2027-01-18",
+    "time": "See event",
+    "venue": "Shanghai Tunnel Bar",
+    "category": "Singles",
+    "categories": [
+      "Singles",
+      "Social",
+      "Comedy"
+    ],
+    "adult": false,
+    "tags": [
+      "Singles",
+      "Comedy",
+      "Social"
+    ],
+    "event_url": "https://www.eventbrite.com/e/conversational-lube-new-venue-ur-fav-live-comedy-dating-show-tickets-2007543628033",
+    "ticket_url": "",
+    "source": "Eventbrite Portland Speed Dating",
+    "source_url": "https://www.eventbrite.com/d/or--portland/speed-dating/",
+    "description": "CONVERSATIONAL LUBE: The first LIVE comedy dating show!! All for YOUR pleasure....",
+    "endDate": "2027-01-18"
+  },
+  {
     "id": "1-18-27-singles-speed-dating-sherwood-ages-45-60-20270119",
     "title": "1/18/27 Singles Speed Dating Sherwood!  (Ages 45-60)",
     "date": "2027-01-19",
@@ -4527,14 +4294,14 @@
     "venue": "Portland",
     "category": "Singles",
     "categories": [
+      "Art",
       "Singles",
-      "Social",
-      "Art"
+      "Social"
     ],
     "adult": false,
     "tags": [
-      "Singles",
       "Art",
+      "Singles",
       "Social"
     ],
     "event_url": "https://www.meetup.com/conscious-women-manifesting-abundance-portland/events/317917496/",
@@ -4571,23 +4338,43 @@
     "venue": "Portland",
     "category": "Singles",
     "categories": [
+      "Art",
       "Singles",
       "Social",
-      "Art",
       "Sports"
     ],
     "adult": false,
     "tags": [
-      "Singles",
       "Art",
-      "Sports",
-      "Social"
+      "Singles",
+      "Social",
+      "Sports"
     ],
     "event_url": "https://www.meetup.com/conscious-women-manifesting-abundance-portland/events/317917496/",
     "ticket_url": "",
     "source": "Meetup Portland Singles",
     "source_url": "https://www.meetup.com/find/?keywords=singles&location=us--or--portland",
     "description": "You know it's time to do something different to bring in your 'person'..? ⁣ You watch others find their partners and wonder when it is going to be your turn. ⁣ I've met and spoken to thousands of singles who are over being single, but unsure how to change thin"
+  },
+  {
+    "id": "karaoke-night-20270120",
+    "title": "Karaoke Night",
+    "date": "2027-01-20",
+    "time": "2:30 AM",
+    "venue": "Portland",
+    "category": "Music",
+    "categories": [
+      "Music"
+    ],
+    "adult": false,
+    "tags": [
+      "Music"
+    ],
+    "event_url": "https://www.meetup.com/pdx-poly-community/events/317730728/",
+    "ticket_url": "",
+    "source": "Meetup Portland Singles",
+    "source_url": "https://www.meetup.com/find/?keywords=singles&location=us--or--portland",
+    "description": ""
   },
   {
     "id": "special-event-kevin-james-thornton-20270120",
@@ -4650,17 +4437,17 @@
     "venue": "Paydirt",
     "category": "Singles",
     "categories": [
+      "Outdoors",
       "Singles",
       "Social",
-      "Sports",
-      "Outdoors"
+      "Sports"
     ],
     "adult": false,
     "tags": [
-      "Singles",
-      "Sports",
       "Outdoors",
-      "Social"
+      "Singles",
+      "Social",
+      "Sports"
     ],
     "event_url": "https://www.eventbrite.com/e/spark-sessions-modern-straight-speed-dating-ages-35-45-portland-or-tickets-2007339112321",
     "ticket_url": "",
@@ -4959,6 +4746,29 @@
     "description": "Sureni Weerasekera is a Sri Lankan-born, San Diego-raised, & New York-based stand-up comedian, actor, and writer. She was recently announced as a performer on 2024 Netflix is a Joke “Introducing…” showcase. She is known for her lighthearted, conversational ban"
   },
   {
+    "id": "sapphic-singles-at-peacock-20270124",
+    "title": "Sapphic Singles at Peacock",
+    "date": "2027-01-24",
+    "time": "See event",
+    "venue": "Peacock PDX",
+    "category": "Singles",
+    "categories": [
+      "Singles",
+      "Social"
+    ],
+    "adult": false,
+    "tags": [
+      "Singles",
+      "Social"
+    ],
+    "event_url": "https://www.eventbrite.com/e/sapphic-singles-at-peacock-registration-2008116994989",
+    "ticket_url": "",
+    "source": "Eventbrite Portland Singles",
+    "source_url": "https://www.eventbrite.com/d/or--portland/singles-events/",
+    "description": "Calling all single sapphics! Get ready to mingle, flirt, and connect at Sapphic Singles, the ultimate Queer event for meeting new people",
+    "endDate": "2027-02-06"
+  },
+  {
     "id": "special-event-eric-eaton-20270125",
     "title": "Special Event: Eric Eaton",
     "date": "2027-01-25",
@@ -5067,6 +4877,31 @@
     "source": "Meetup Portland Singles",
     "source_url": "https://www.meetup.com/find/?keywords=singles&location=us--or--portland",
     "description": "This event is for singles ages 30-45. To create the best possible matches and experience for everyone attending, registrations are limited to this age rang"
+  },
+  {
+    "id": "1-25-27-speed-dating-sherwood-ages-30-45-20270125",
+    "title": "1/25/27 Speed Dating Sherwood (Ages 30-45)",
+    "date": "2027-01-25",
+    "time": "See event",
+    "venue": "503 Uncorked",
+    "category": "Singles",
+    "categories": [
+      "Singles",
+      "Social",
+      "Sports"
+    ],
+    "adult": false,
+    "tags": [
+      "Singles",
+      "Sports",
+      "Social"
+    ],
+    "event_url": "https://www.eventbrite.com/e/12527-speed-dating-sherwood-ages-30-45-tickets-2005726276285",
+    "ticket_url": "",
+    "source": "Eventbrite Portland Speed Dating",
+    "source_url": "https://www.eventbrite.com/d/or--portland/speed-dating/",
+    "description": "Speed Dating for singles 30-45! Fun, laughter & meaningful connections in a warm, welcoming space. Hosted by Epiphany Match—save your spot!",
+    "endDate": "2027-01-25"
   },
   {
     "id": "1-25-27-singles-speed-dating-sherwood-ages-30-45-20270126",
@@ -5866,6 +5701,31 @@
     "description": ""
   },
   {
+    "id": "portland-kinky-speed-dating-mixer-sapphic-edition-20270206",
+    "title": "Portland Kinky Speed Dating Mixer: Sapphic Edition",
+    "date": "2027-02-06",
+    "time": "See event",
+    "venue": "CC Slaughters Nightclub and Lounge",
+    "category": "Singles",
+    "categories": [
+      "Singles",
+      "Social",
+      "Nightlife"
+    ],
+    "adult": false,
+    "tags": [
+      "Social",
+      "Singles",
+      "Nightlife"
+    ],
+    "event_url": "https://www.eventbrite.com/e/portland-kinky-speed-dating-mixer-sapphic-edition-tickets-2008381789998",
+    "ticket_url": "",
+    "source": "Eventbrite Portland Speed Dating",
+    "source_url": "https://www.eventbrite.com/d/or--portland/speed-dating/",
+    "description": "Get ready to meet like-minded sapphic singles for a fun, flirty, and kinky speed dating adventure!",
+    "endDate": "2027-02-06"
+  },
+  {
     "id": "special-event-martin-amini-20270207",
     "title": "Special Event: Martin Amini",
     "date": "2027-02-07",
@@ -6031,6 +5891,33 @@
     "description": "Luis Lopez is a stand up comedian in New York City. He’s a regular at several clubs around the city including New York Comedy Club, The Stand, and more. Luis was a 2023 Comic to Watch for New York Comedy Festival. He was a finalist in the New York Comedy Club "
   },
   {
+    "id": "portland-bar-takeover-party-meet-new-people-in-person-at-after-ours-20270211",
+    "title": "PORTLAND | Bar Takeover Party: Meet New People in Person | at After Ours",
+    "date": "2027-02-11",
+    "time": "See event",
+    "venue": "After Ours",
+    "category": "Singles",
+    "categories": [
+      "Singles",
+      "Social",
+      "Art",
+      "Outdoors"
+    ],
+    "adult": false,
+    "tags": [
+      "Singles",
+      "Art",
+      "Outdoors",
+      "Social"
+    ],
+    "event_url": "https://www.eventbrite.com/e/portland-bar-takeover-party-meet-new-people-in-person-at-after-ours-tickets-2006450405174",
+    "ticket_url": "",
+    "source": "Eventbrite Portland Speed Dating",
+    "source_url": "https://www.eventbrite.com/d/or--portland/speed-dating/",
+    "description": "Walk into a party. Know who's single and who's looking for friends. Stickers show who everyone wants to meet.",
+    "endDate": "2027-02-11"
+  },
+  {
     "id": "the-neon-room-at-helium-martin-urbano-20270212",
     "title": "The Neon Room at Helium: Martin Urbano",
     "date": "2027-02-12",
@@ -6091,6 +5978,29 @@
     "source": "Helium Comedy Portland",
     "source_url": "https://portland.heliumcomedy.com/",
     "description": "Bonnie McFarlane is a nationally touring comedian, writer, director, and podcast host known for her razor-sharp wit, fearless honesty, and unique voice in comedy. She has performed on some of the biggest stages in comedy, including \"The Late Show with Stephen "
+  },
+  {
+    "id": "valentine-s-speed-dating-beyond-small-talk-find-your-valentine-portlan-20270212",
+    "title": "Valentine's Speed Dating Beyond Small Talk | Find Your Valentine! | Portland | Tantra Speed Date®",
+    "date": "2027-02-12",
+    "time": "See event",
+    "venue": "Full Bodied Yoga",
+    "category": "Singles",
+    "categories": [
+      "Singles",
+      "Social"
+    ],
+    "adult": false,
+    "tags": [
+      "Singles",
+      "Social"
+    ],
+    "event_url": "https://www.eventbrite.com/e/valentines-speed-dating-beyond-small-talk-find-your-valentine-portland-tantra-speed-date-tickets-2007433944968",
+    "ticket_url": "",
+    "source": "Eventbrite Portland Singles",
+    "source_url": "https://www.eventbrite.com/d/or--portland/singles-events/",
+    "description": "Meet open-minded singles through guided connection exercises in Portland. Find Your Valentine!.",
+    "endDate": "2027-02-12"
   },
   {
     "id": "helium-presents-gareth-reynolds-20270213",
@@ -6221,6 +6131,33 @@
     "source_url": "https://www.eventbrite.com/d/or--portland/singles-events/",
     "description": "Find your Valentine 2027 with CitySwoon in Slabtown!",
     "endDate": "2027-02-13"
+  },
+  {
+    "id": "sapphic-singles-galentine-mixer-20270213",
+    "title": "Sapphic Singles Galentine Mixer",
+    "date": "2027-02-13",
+    "time": "See event",
+    "venue": "Peacock PDX",
+    "category": "Singles",
+    "categories": [
+      "Singles",
+      "Social",
+      "Music",
+      "Sports"
+    ],
+    "adult": false,
+    "tags": [
+      "Music",
+      "Social",
+      "Singles",
+      "Sports"
+    ],
+    "event_url": "https://www.eventbrite.com/e/sapphic-singles-galentine-mixer-registration-2008116632906",
+    "ticket_url": "",
+    "source": "Eventbrite Portland Singles",
+    "source_url": "https://www.eventbrite.com/d/or--portland/singles-events/",
+    "description": "Games, Music, Karaoke, Community, Romance and Vibes.",
+    "endDate": "2027-02-14"
   },
   {
     "id": "singles-on-the-loose-february-13th-20270213",
@@ -6390,6 +6327,33 @@
     "source": "Helium Comedy Portland",
     "source_url": "https://portland.heliumcomedy.com/",
     "description": "Valeria Vulpe is a Moldovan-born, London-based stand-up comedian making her U.S. West Coast headlining debut in February 2027. After earning degrees in mathematics from Grinnell College and the London School of Economics and spending a decade as a Data Scienti"
+  },
+  {
+    "id": "board-game-speed-dating-powell-s-city-of-books-portland-ages-25-39-20270218",
+    "title": "Board Game Speed Dating - Powell's City of Books - Portland - (Ages 25-39)",
+    "date": "2027-02-18",
+    "time": "See event",
+    "venue": "Powell's City of Books",
+    "category": "Singles",
+    "categories": [
+      "Singles",
+      "Social",
+      "Art",
+      "Sports"
+    ],
+    "adult": false,
+    "tags": [
+      "Social",
+      "Singles",
+      "Art",
+      "Sports"
+    ],
+    "event_url": "https://www.eventbrite.com/e/board-game-speed-dating-powells-city-of-books-portland-ages-25-39-tickets-2005996383182",
+    "ticket_url": "",
+    "source": "Eventbrite Portland Speed Dating",
+    "source_url": "https://www.eventbrite.com/d/or--portland/speed-dating/",
+    "description": "Finding someone can be painful. But board games are always awesome. So what if you combined board games and searching for a partner?",
+    "endDate": "2027-02-18"
   },
   {
     "id": "special-event-yurie-collins-20270219",
@@ -6649,6 +6613,31 @@
     "source": "Helium Comedy Portland",
     "source_url": "https://portland.heliumcomedy.com/",
     "description": "Alyce Chan is a nationally touring stand-up comedian, writer, and creator known for her sharp observational humor, dry wit, and hilariously unfiltered take on everyday life. She is the creator of the viral comedy series If Adults Acted Like Kids, which has rea"
+  },
+  {
+    "id": "midweek-matched-speed-dating-in-pearl-cityswoon-ages-38-52-20270224",
+    "title": "Midweek Matched Speed Dating in Pearl | CitySwoon | Ages 38-52",
+    "date": "2027-02-24",
+    "time": "See event",
+    "venue": "River Pig Portland",
+    "category": "Singles",
+    "categories": [
+      "Singles",
+      "Social",
+      "Sports"
+    ],
+    "adult": false,
+    "tags": [
+      "Singles",
+      "Sports",
+      "Social"
+    ],
+    "event_url": "https://www.eventbrite.com/e/midweek-matched-speed-dating-in-pearl-cityswoon-ages-38-52-tickets-2007757608053",
+    "ticket_url": "",
+    "source": "Eventbrite Portland Speed Dating",
+    "source_url": "https://www.eventbrite.com/d/or--portland/speed-dating/",
+    "description": "Matched Speed Dating returns to River Pig Saloon!",
+    "endDate": "2027-02-24"
   },
   {
     "id": "special-event-malik-elassal-20270225",
@@ -6941,6 +6930,29 @@
     "source": "Helium Comedy Portland",
     "source_url": "https://portland.heliumcomedy.com/",
     "description": "Justin Martindale is a New York City–based comedian, actor, writer, producer, and podcast host known for his razor-sharp wit, unapologetic humor, and distinctive take on pop culture. A longtime fixture of the Los Angeles comedy scene, Justin holds the distinct"
+  },
+  {
+    "id": "t4t-sapphic-singles-at-peacock-20270228",
+    "title": "T4T Sapphic Singles at Peacock",
+    "date": "2027-02-28",
+    "time": "See event",
+    "venue": "Peacock PDX",
+    "category": "Singles",
+    "categories": [
+      "Singles",
+      "Social"
+    ],
+    "adult": false,
+    "tags": [
+      "Singles",
+      "Social"
+    ],
+    "event_url": "https://www.eventbrite.com/e/t4t-sapphic-singles-at-peacock-registration-2008117454363",
+    "ticket_url": "",
+    "source": "Eventbrite Portland Singles",
+    "source_url": "https://www.eventbrite.com/d/or--portland/singles-events/",
+    "description": "Calling all single Trans Sapphics! Get ready to mingle, flirt, and connect at Sapphic Singles, the ultimate Queer dating event.",
+    "endDate": "2027-02-28"
   },
   {
     "id": "special-event-steve-wrigley-20270301",
